@@ -4,6 +4,8 @@ A reproducible price benchmark of virtual data room software. 40 products are pr
 
 Run read 2026-12-09, spec 3.2.0. Site: https://dataroombenchmark.com/
 
+Code: https://github.com/Zchensco/data-room-benchmark. Data DOI: [10.5281/zenodo.25126213](https://doi.org/10.5281/zenodo.25126213) (Zenodo)
+
 ## What is here
 
 | Path | What it holds |

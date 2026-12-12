@@ -8,6 +8,8 @@ authors:
 version: "3.2.0"
 date-released: 2026-12-09
 url: "https://dataroombenchmark.com/"
+repository-code: "https://github.com/Zchensco/data-room-benchmark"
+doi: "10.5281/zenodo.25126213"
 license: CC-BY-4.0
 keywords:
   - virtual data room
