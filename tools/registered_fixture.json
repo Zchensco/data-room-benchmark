@@ -1,0 +1,839 @@
+{
+ "note": "A made-up benchmark of five products and four scenarios in two sections. Every answer in 'expected' was worked out by hand. The tests in test_registered.py and test_registered.js run the registered methods on it, and the method pages show it as the worked example.",
+ "spec": {
+  "features": {
+   "F1_gated_link": "F1_gated_link",
+   "F2_viewer_analytics": "F2_viewer_analytics",
+   "F3_page_analytics": "F3_page_analytics",
+   "F4_nda_gate": "F4_nda_gate",
+   "F5_dynamic_watermark": "F5_dynamic_watermark",
+   "F6_revoke_expire": "F6_revoke_expire",
+   "F7_folder_permissions": "F7_folder_permissions"
+  },
+  "scenarios": [
+   {
+    "id": "X1",
+    "title": "One admin, one month",
+    "admins": 1,
+    "storage_gb": 1,
+    "months": 1,
+    "viewers": 10,
+    "documents": 10,
+    "requires": [
+     "F1_gated_link"
+    ]
+   },
+   {
+    "id": "X2",
+    "title": "Two admins, one month",
+    "admins": 2,
+    "storage_gb": 1,
+    "months": 1,
+    "viewers": 10,
+    "documents": 10,
+    "requires": [
+     "F1_gated_link"
+    ]
+   },
+   {
+    "id": "Y1",
+    "title": "One admin, a year, NDA before viewing",
+    "admins": 1,
+    "storage_gb": 1,
+    "months": 12,
+    "viewers": 10,
+    "documents": 10,
+    "requires": [
+     "F1_gated_link",
+     "F4_nda_gate"
+    ]
+   },
+   {
+    "id": "Y2",
+    "title": "Three admins, a year",
+    "admins": 3,
+    "storage_gb": 1,
+    "months": 12,
+    "viewers": 10,
+    "documents": 10,
+    "requires": [
+     "F1_gated_link"
+    ]
+   }
+  ],
+  "sections": [
+   {
+    "id": "short_deals",
+    "title": "Short deals",
+    "scenarios": [
+     "X1",
+     "X2"
+    ]
+   },
+   {
+    "id": "long_deals",
+    "title": "Long deals",
+    "scenarios": [
+     "Y1",
+     "Y2"
+    ]
+   }
+  ],
+  "profile": {
+   "fields": {
+    "Q1": "",
+    "Q2": "",
+    "Q3": "",
+    "Q4": ""
+   }
+  }
+ },
+ "data": {
+  "read_date": "2026-01-01",
+  "fx": {
+   "base": "USD",
+   "rates": {}
+  },
+  "vendors": [
+   {
+    "vendor": "Alpha",
+    "in_scope": true,
+    "price_state": "published",
+    "plans": [
+     {
+      "name": "Flat",
+      "billing": "monthly",
+      "price": 100,
+      "price_basis": "per_plan",
+      "seats_included": "unlimited",
+      "storage_gb": "unlimited",
+      "max_viewers": "unlimited",
+      "features": {
+       "F1_gated_link": {
+        "state": "yes"
+       },
+       "F2_viewer_analytics": {
+        "state": "not_stated"
+       },
+       "F3_page_analytics": {
+        "state": "not_stated"
+       },
+       "F4_nda_gate": {
+        "state": "yes"
+       },
+       "F5_dynamic_watermark": {
+        "state": "not_stated"
+       },
+       "F6_revoke_expire": {
+        "state": "not_stated"
+       },
+       "F7_folder_permissions": {
+        "state": "not_stated"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "vendor": "Beta",
+    "in_scope": true,
+    "price_state": "published",
+    "plans": [
+     {
+      "name": "Seat",
+      "billing": "monthly",
+      "price": 20,
+      "price_basis": "per_seat",
+      "storage_gb": "unlimited",
+      "max_viewers": "unlimited",
+      "features": {
+       "F1_gated_link": {
+        "state": "yes"
+       },
+       "F2_viewer_analytics": {
+        "state": "yes"
+       },
+       "F3_page_analytics": {
+        "state": "yes"
+       },
+       "F4_nda_gate": {
+        "state": "no"
+       },
+       "F5_dynamic_watermark": {
+        "state": "yes"
+       },
+       "F6_revoke_expire": {
+        "state": "yes"
+       },
+       "F7_folder_permissions": {
+        "state": "yes"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "vendor": "Gamma",
+    "in_scope": true,
+    "price_state": "mixed",
+    "plans": [
+     {
+      "name": "Free",
+      "billing": "monthly",
+      "price": 0,
+      "price_basis": "per_plan",
+      "seats_included": 1,
+      "storage_gb": 1,
+      "max_viewers": "unlimited",
+      "features": {
+       "F1_gated_link": {
+        "state": "yes"
+       },
+       "F2_viewer_analytics": {
+        "state": "not_stated"
+       },
+       "F3_page_analytics": {
+        "state": "not_stated"
+       },
+       "F4_nda_gate": {
+        "state": "not_stated"
+       },
+       "F5_dynamic_watermark": {
+        "state": "not_stated"
+       },
+       "F6_revoke_expire": {
+        "state": "not_stated"
+       },
+       "F7_folder_permissions": {
+        "state": "not_stated"
+       }
+      }
+     },
+     {
+      "name": "Team",
+      "billing": "monthly",
+      "price": 50,
+      "price_basis": "per_plan",
+      "seats_included": 2,
+      "extra_seat_price": 10,
+      "max_seats": 10,
+      "storage_gb": "not_stated",
+      "max_viewers": "not_stated",
+      "features": {
+       "F1_gated_link": {
+        "state": "yes"
+       },
+       "F2_viewer_analytics": {
+        "state": "not_stated"
+       },
+       "F3_page_analytics": {
+        "state": "not_stated"
+       },
+       "F4_nda_gate": {
+        "state": "yes"
+       },
+       "F5_dynamic_watermark": {
+        "state": "not_stated"
+       },
+       "F6_revoke_expire": {
+        "state": "not_stated"
+       },
+       "F7_folder_permissions": {
+        "state": "not_stated"
+       }
+      }
+     },
+     {
+      "name": "Enterprise",
+      "billing": "annual",
+      "price": null,
+      "sales_required": true,
+      "price_basis": "per_plan",
+      "seats_included": "not_stated",
+      "storage_gb": "not_stated",
+      "max_viewers": "not_stated",
+      "features": {
+       "F1_gated_link": {
+        "state": "not_stated"
+       },
+       "F2_viewer_analytics": {
+        "state": "not_stated"
+       },
+       "F3_page_analytics": {
+        "state": "not_stated"
+       },
+       "F4_nda_gate": {
+        "state": "not_stated"
+       },
+       "F5_dynamic_watermark": {
+        "state": "not_stated"
+       },
+       "F6_revoke_expire": {
+        "state": "not_stated"
+       },
+       "F7_folder_permissions": {
+        "state": "not_stated"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "vendor": "Delta",
+    "in_scope": true,
+    "price_state": "quote_only",
+    "plans": []
+   },
+   {
+    "vendor": "Epsilon",
+    "in_scope": true,
+    "price_state": "not_read",
+    "plans": [
+     {
+      "name": "Pro",
+      "billing": "monthly",
+      "price": 30,
+      "price_basis": "per_plan",
+      "seats_included": "unlimited",
+      "storage_gb": "unlimited",
+      "max_viewers": "unlimited",
+      "features": {
+       "F1_gated_link": {
+        "state": "yes"
+       },
+       "F2_viewer_analytics": {
+        "state": "yes"
+       },
+       "F3_page_analytics": {
+        "state": "yes"
+       },
+       "F4_nda_gate": {
+        "state": "yes"
+       },
+       "F5_dynamic_watermark": {
+        "state": "yes"
+       },
+       "F6_revoke_expire": {
+        "state": "yes"
+       },
+       "F7_folder_permissions": {
+        "state": "yes"
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "profile": {
+  "read_date": "2026-01-01",
+  "products": {
+   "Alpha": {
+    "profile": {
+     "Q1": {
+      "state": "yes"
+     },
+     "Q2": {
+      "state": "yes"
+     },
+     "Q3": {
+      "state": "no"
+     },
+     "Q4": {
+      "state": "not_stated"
+     }
+    }
+   },
+   "Beta": {
+    "profile": {
+     "Q1": {
+      "state": "yes"
+     },
+     "Q2": {
+      "state": "yes"
+     },
+     "Q3": {
+      "state": "yes"
+     },
+     "Q4": {
+      "state": "yes"
+     }
+    }
+   },
+   "Gamma": {
+    "profile": {
+     "Q1": {
+      "state": "yes"
+     },
+     "Q2": {
+      "state": "not_stated"
+     },
+     "Q3": {
+      "state": "not_stated"
+     },
+     "Q4": {
+      "state": "not_stated"
+     }
+    }
+   },
+   "Delta": {
+    "profile": {
+     "Q1": {
+      "state": "yes"
+     },
+     "Q2": {
+      "state": "yes"
+     },
+     "Q3": {
+      "state": "not_stated"
+     },
+     "Q4": {
+      "state": "not_stated"
+     }
+    }
+   },
+   "Epsilon": {
+    "profile": {
+     "Q1": {
+      "state": "not_stated"
+     },
+     "Q2": {
+      "state": "not_stated"
+     },
+     "Q3": {
+      "state": "not_stated"
+     },
+     "Q4": {
+      "state": "not_stated"
+     }
+    }
+   }
+  }
+ },
+ "expected": {
+  "totals": {
+   "Alpha": [
+    100,
+    100,
+    1200,
+    1200
+   ],
+   "Beta": [
+    20,
+    40,
+    null,
+    720
+   ],
+   "Gamma": [
+    0,
+    50,
+    600,
+    720
+   ]
+  },
+  "cost_points": {
+   "Alpha": [
+    20,
+    40,
+    50,
+    60
+   ],
+   "Beta": [
+    100,
+    100,
+    null,
+    100
+   ],
+   "Gamma": [
+    100,
+    80,
+    100,
+    100
+   ]
+  },
+  "worst_case": {
+   "all": {
+    "eligible": [
+     [
+      "Gamma",
+      1,
+      80,
+      "X2",
+      10,
+      "X2"
+     ],
+     [
+      "Alpha",
+      2,
+      20,
+      "X1",
+      600,
+      "Y1"
+     ]
+    ],
+    "not_eligible": [
+     [
+      "Beta",
+      3,
+      4,
+      100,
+      "X1"
+     ]
+    ]
+   },
+   "short_deals": {
+    "eligible": [
+     [
+      "Beta",
+      1,
+      100,
+      "X1",
+      20,
+      "X1"
+     ],
+     [
+      "Gamma",
+      2,
+      80,
+      "X2",
+      10,
+      "X2"
+     ],
+     [
+      "Alpha",
+      3,
+      20,
+      "X1",
+      100,
+      "X1"
+     ]
+    ],
+    "not_eligible": []
+   },
+   "long_deals": {
+    "eligible": [
+     [
+      "Gamma",
+      1,
+      100,
+      "Y1",
+      0,
+      "Y1"
+     ],
+     [
+      "Alpha",
+      2,
+      50,
+      "Y1",
+      600,
+      "Y1"
+     ]
+    ],
+    "not_eligible": [
+     [
+      "Beta",
+      1,
+      2,
+      100,
+      "Y2"
+     ]
+    ]
+   }
+  },
+  "capability": {
+   "Alpha": 50,
+   "Beta": 100,
+   "Gamma": 25
+  },
+  "resamples": [
+   {
+    "drawn": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "main": {
+     "Gamma": 1,
+     "Alpha": 2,
+     "Beta": 3
+    },
+    "index": {
+     "Beta": 1,
+     "Gamma": 2,
+     "Alpha": 3
+    },
+    "covered": {
+     "Alpha": 4,
+     "Beta": 3,
+     "Gamma": 4
+    },
+    "median": {
+     "Alpha": 650,
+     "Beta": 40,
+     "Gamma": 325
+    },
+    "index_value": {
+     "Alpha": 64.166667,
+     "Beta": 91.666667,
+     "Gamma": 73.333333
+    }
+   },
+   {
+    "drawn": [
+     2,
+     0,
+     2,
+     0
+    ],
+    "main": {
+     "Gamma": 1,
+     "Alpha": 2,
+     "Beta": 3
+    },
+    "index": {
+     "Beta": 1,
+     "Gamma": 2,
+     "Alpha": 3
+    },
+    "covered": {
+     "Alpha": 4,
+     "Beta": 2,
+     "Gamma": 4
+    },
+    "median": {
+     "Alpha": 650,
+     "Beta": 20,
+     "Gamma": 300
+    },
+    "index_value": {
+     "Alpha": 61.666667,
+     "Beta": 83.333333,
+     "Gamma": 75
+    }
+   },
+   {
+    "drawn": [
+     0,
+     0,
+     4,
+     0
+    ],
+    "main": {
+     "Gamma": 1,
+     "Alpha": 2,
+     "Beta": 3
+    },
+    "index": {
+     "Gamma": 1,
+     "Alpha": 2,
+     "Beta": 3
+    },
+    "covered": {
+     "Alpha": 4,
+     "Beta": 0,
+     "Gamma": 4
+    },
+    "median": {
+     "Alpha": 1200,
+     "Beta": null,
+     "Gamma": 600
+    },
+    "index_value": {
+     "Alpha": 66.666667,
+     "Beta": null,
+     "Gamma": 75
+    }
+   },
+   {
+    "drawn": [
+     0,
+     0,
+     0,
+     4
+    ],
+    "main": {
+     "Beta": 1,
+     "Gamma": 1,
+     "Alpha": 3
+    },
+    "index": {
+     "Beta": 1,
+     "Gamma": 2,
+     "Alpha": 3
+    },
+    "covered": {
+     "Alpha": 4,
+     "Beta": 4,
+     "Gamma": 4
+    },
+    "median": {
+     "Alpha": 1200,
+     "Beta": 720,
+     "Gamma": 720
+    },
+    "index_value": {
+     "Alpha": 70,
+     "Beta": 100,
+     "Gamma": 75
+    }
+   }
+  ],
+  "disclosure": {
+   "rated": [
+    [
+     "Beta",
+     1,
+     100,
+     1,
+     11,
+     11
+    ],
+    [
+     "Alpha",
+     2,
+     54.545455,
+     1,
+     6,
+     11
+    ],
+    [
+     "Gamma",
+     3,
+     27.272727,
+     3,
+     9,
+     33
+    ]
+   ],
+   "not_rated": [
+    [
+     "Delta",
+     "no_plans"
+    ],
+    [
+     "Epsilon",
+     "not_read"
+    ]
+   ],
+   "profile_items_stated": {
+    "Alpha": 3,
+    "Beta": 4,
+    "Gamma": 1,
+    "Delta": 2,
+    "Epsilon": 0
+   },
+   "price_published": {
+    "Alpha": "yes",
+    "Beta": "yes",
+    "Gamma": "yes",
+    "Delta": "no",
+    "Epsilon": "not_read"
+   }
+  },
+  "team_growth": {
+   "2": {
+    "totals": {
+     "Alpha": [
+      100,
+      100,
+      1200,
+      1200
+     ],
+     "Beta": [
+      40,
+      80,
+      null,
+      1440
+     ],
+     "Gamma": [
+      50,
+      70,
+      600,
+      1080
+     ]
+    },
+    "order": [
+     [
+      "Gamma",
+      1,
+      4,
+      335,
+      1.4,
+      0,
+      1
+     ],
+     [
+      "Alpha",
+      2,
+      4,
+      650,
+      1,
+      0,
+      0
+     ],
+     [
+      "Beta",
+      3,
+      3,
+      80,
+      2,
+      0,
+      0
+     ]
+    ]
+   },
+   "4": {
+    "totals": {
+     "Alpha": [
+      100,
+      100,
+      1200,
+      1200
+     ],
+     "Beta": [
+      80,
+      160,
+      null,
+      2880
+     ],
+     "Gamma": [
+      70,
+      110,
+      840,
+      null
+     ]
+    },
+    "order": [
+     [
+      "Alpha",
+      1,
+      4,
+      650,
+      1,
+      0,
+      0
+     ],
+     [
+      "Gamma",
+      2,
+      3,
+      110,
+      1.8,
+      1,
+      1
+     ],
+     [
+      "Beta",
+      3,
+      3,
+      160,
+      4,
+      0,
+      0
+     ]
+    ]
+   }
+  }
+ }
+}

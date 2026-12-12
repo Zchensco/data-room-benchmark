@@ -1,0 +1,177 @@
+{
+ "note": "Third-party reported contract prices for products that publish no price. Not scored. See spec.reported_prices.",
+ "read_date": "2026-12-09",
+ "sources": [
+  {
+   "name": "Vendr",
+   "url": "https://www.vendr.com/",
+   "basis": "Vendr is a software buying service. It says its figures come from purchases made through its platform."
+  }
+ ],
+ "entries": [
+  {
+   "vendor": "Datasite",
+   "source": "Vendr",
+   "url": "https://www.vendr.com/marketplace/datasite",
+   "read_date": "2026-12-09",
+   "source_updated": "",
+   "scope": "product",
+   "scope_note": "",
+   "figures": [
+    {
+     "metric": "median annual contract value",
+     "quote": "Median buyer pays $25,555 per year",
+     "value_usd": 25555
+    },
+    {
+     "metric": "lowest and highest annual contract value",
+     "quote": "Median: $25,555 $2,680 $46,300 Low High",
+     "low_usd": 2680,
+     "high_usd": 46300
+    }
+   ]
+  },
+  {
+   "vendor": "Datasite",
+   "source": "Vendr",
+   "url": "https://www.vendr.com/buyer-guides/datasite",
+   "read_date": "2026-12-09",
+   "source_updated": "",
+   "scope": "product",
+   "scope_note": "",
+   "figures": [
+    {
+     "metric": "average annual cost",
+     "quote": "The average cost for Datasite software is about $68,000 annually.",
+     "value_usd": 68000
+    },
+    {
+     "metric": "highest price",
+     "quote": "The maximum price for Datasite software is around $190,000.",
+     "high_usd": 190000
+    }
+   ]
+  },
+  {
+   "vendor": "DealRoom",
+   "source": "Vendr",
+   "url": "https://www.vendr.com/marketplace/dealroom",
+   "read_date": "2026-12-09",
+   "source_updated": "",
+   "scope": "product",
+   "scope_note": "",
+   "figures": [
+    {
+     "metric": "median annual contract value",
+     "quote": "Median buyer pays $35,677 per year",
+     "value_usd": 35677
+    },
+    {
+     "metric": "lowest and highest annual contract value",
+     "quote": "Median: $35,677 $28,958 $52,000 Low High",
+     "low_usd": 28958,
+     "high_usd": 52000
+    }
+   ]
+  },
+  {
+   "vendor": "DFIN",
+   "source": "Vendr",
+   "url": "https://www.vendr.com/marketplace/donnelley-financial-solutions",
+   "read_date": "2026-12-09",
+   "source_updated": "February 2026",
+   "scope": "company",
+   "scope_note": "All Donnelley Financial Solutions products, not the Venue data room alone.",
+   "figures": [
+    {
+     "metric": "median annual contract value",
+     "quote": "Median buyer pays $27,000 per year",
+     "value_usd": 27000
+    },
+    {
+     "metric": "lowest and highest annual contract value",
+     "quote": "Median: $27,000 $20,000 $61,781 Low High",
+     "low_usd": 20000,
+     "high_usd": 61781
+    }
+   ]
+  },
+  {
+   "vendor": "DFIN",
+   "source": "Vendr",
+   "url": "https://www.vendr.com/marketplace/donnelley-financial-solutions",
+   "read_date": "2026-12-09",
+   "source_updated": "February 2026",
+   "scope": "product",
+   "scope_note": "",
+   "figures": [
+    {
+     "metric": "starting range for a data room subscription, per year",
+     "quote": "Subscription models (for buyers with ongoing data room needs) typically start around $15,000–$40,000 annually",
+     "low_usd": 15000,
+     "high_usd": 40000
+    }
+   ]
+  },
+  {
+   "vendor": "Diligent",
+   "source": "Vendr",
+   "url": "https://www.vendr.com/marketplace/diligent",
+   "read_date": "2026-12-09",
+   "source_updated": "February 2026",
+   "scope": "company",
+   "scope_note": "All Diligent products. Most of them are board and governance software, not data rooms.",
+   "figures": [
+    {
+     "metric": "median annual contract value",
+     "quote": "Median buyer pays $28,775 per year Based on data from 78 purchases",
+     "value_usd": 28775,
+     "sample": 78
+    }
+   ]
+  },
+  {
+   "vendor": "Firmex",
+   "source": "Vendr",
+   "url": "https://www.vendr.com/buyer-guides/firmex",
+   "read_date": "2026-12-09",
+   "source_updated": "",
+   "scope": "product",
+   "scope_note": "",
+   "figures": [
+    {
+     "metric": "average annual cost",
+     "quote": "the average cost for Firmex software is about $7,800 annually.",
+     "value_usd": 7800
+    },
+    {
+     "metric": "highest price",
+     "quote": "the maximum price for Firmex software is around $10,000.",
+     "high_usd": 10000
+    }
+   ]
+  },
+  {
+   "vendor": "Intralinks",
+   "source": "Vendr",
+   "url": "https://www.vendr.com/marketplace/intralinks",
+   "read_date": "2026-12-09",
+   "source_updated": "February 2026",
+   "scope": "product",
+   "scope_note": "",
+   "figures": [
+    {
+     "metric": "median annual contract value",
+     "quote": "Median buyer pays $13,950 per year",
+     "value_usd": 13950
+    },
+    {
+     "metric": "lowest and highest annual contract value",
+     "quote": "Median: $13,950 $10,000 $150,803 Low High",
+     "low_usd": 10000,
+     "high_usd": 150803
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,978 @@
+{
+ "name": "data-room-benchmark",
+ "title": "Data Room Benchmark: prices of 40 virtual data room products across 37 deal scenarios",
+ "description": "A reproducible price benchmark of virtual data room software. 40 products are priced for 37 defined deal scenarios in 7 sections (startup fundraising, mergers and acquisitions, private funds, real estate and others) using only prices and limits published on each vendor's own website. Every number carries the vendor's quote, the URL and the read date. The rules are fixed in a versioned spec before scoring, and the scorer is included.",
+ "version": "3.2.0",
+ "created": "2026-12-09",
+ "homepage": "https://dataroombenchmark.com/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "keywords": [
+  "virtual data room",
+  "data room pricing",
+  "software pricing",
+  "benchmark",
+  "due diligence",
+  "mergers and acquisitions",
+  "startup fundraising",
+  "public procurement"
+ ],
+ "contributors": [
+  {
+   "title": "Data Room Benchmark",
+   "role": "author",
+   "path": "https://dataroombenchmark.com/"
+  }
+ ],
+ "resources": [
+  {
+   "name": "vendor-summary",
+   "path": "results/vendor_summary.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "One row per product: scenarios covered, median, lowest and highest total, coverage by section and by fundraising stage, pricing model.",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "string"
+     },
+     {
+      "name": "vendor",
+      "type": "string"
+     },
+     {
+      "name": "covered",
+      "type": "string"
+     },
+     {
+      "name": "scenarios",
+      "type": "string"
+     },
+     {
+      "name": "coverage_rate",
+      "type": "string"
+     },
+     {
+      "name": "median_total_usd",
+      "type": "string"
+     },
+     {
+      "name": "min_total_usd",
+      "type": "string"
+     },
+     {
+      "name": "max_total_usd",
+      "type": "string"
+     },
+     {
+      "name": "pre_seed_covered",
+      "type": "string"
+     },
+     {
+      "name": "pre_seed_lowest_usd",
+      "type": "string"
+     },
+     {
+      "name": "seed_covered",
+      "type": "string"
+     },
+     {
+      "name": "seed_lowest_usd",
+      "type": "string"
+     },
+     {
+      "name": "series_a_plus_covered",
+      "type": "string"
+     },
+     {
+      "name": "series_a_plus_lowest_usd",
+      "type": "string"
+     },
+     {
+      "name": "fundraising_covered",
+      "type": "string"
+     },
+     {
+      "name": "fundraising_median_usd",
+      "type": "string"
+     },
+     {
+      "name": "mergers_acquisitions_covered",
+      "type": "string"
+     },
+     {
+      "name": "mergers_acquisitions_median_usd",
+      "type": "string"
+     },
+     {
+      "name": "private_funds_covered",
+      "type": "string"
+     },
+     {
+      "name": "private_funds_median_usd",
+      "type": "string"
+     },
+     {
+      "name": "real_estate_covered",
+      "type": "string"
+     },
+     {
+      "name": "real_estate_median_usd",
+      "type": "string"
+     },
+     {
+      "name": "lending_restructuring_covered",
+      "type": "string"
+     },
+     {
+      "name": "lending_restructuring_median_usd",
+      "type": "string"
+     },
+     {
+      "name": "licensing_covered",
+      "type": "string"
+     },
+     {
+      "name": "licensing_median_usd",
+      "type": "string"
+     },
+     {
+      "name": "legal_audit_board_covered",
+      "type": "string"
+     },
+     {
+      "name": "legal_audit_board_median_usd",
+      "type": "string"
+     },
+     {
+      "name": "price_state",
+      "type": "string"
+     },
+     {
+      "name": "pricing_model",
+      "type": "string"
+     },
+     {
+      "name": "open_source",
+      "type": "string"
+     },
+     {
+      "name": "free_plan",
+      "type": "string"
+     },
+     {
+      "name": "covered_scenarios",
+      "type": "string"
+     },
+     {
+      "name": "pricing_url",
+      "type": "string"
+     },
+     {
+      "name": "read_date",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "scenario-results",
+   "path": "results/scenario_results.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "One row per product per scenario: covered or not, plan, billing, total, or the first rule missed.",
+   "schema": {
+    "fields": [
+     {
+      "name": "scenario",
+      "type": "string"
+     },
+     {
+      "name": "scenario_title",
+      "type": "string"
+     },
+     {
+      "name": "vendor",
+      "type": "string"
+     },
+     {
+      "name": "covered",
+      "type": "string"
+     },
+     {
+      "name": "total_usd",
+      "type": "string"
+     },
+     {
+      "name": "plan",
+      "type": "string"
+     },
+     {
+      "name": "billing",
+      "type": "string"
+     },
+     {
+      "name": "seats",
+      "type": "string"
+     },
+     {
+      "name": "billed_months",
+      "type": "string"
+     },
+     {
+      "name": "currency",
+      "type": "string"
+     },
+     {
+      "name": "total_native",
+      "type": "string"
+     },
+     {
+      "name": "flags",
+      "type": "string"
+     },
+     {
+      "name": "not_covered_reason",
+      "type": "string"
+     },
+     {
+      "name": "pricing_url",
+      "type": "string"
+     },
+     {
+      "name": "read_date",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "evidence",
+   "path": "results/evidence.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Every price, limit and feature item with the vendor's quote, URL, read date and whether the quote was found in the saved page.",
+   "schema": {
+    "fields": [
+     {
+      "name": "vendor",
+      "type": "string"
+     },
+     {
+      "name": "plan",
+      "type": "string"
+     },
+     {
+      "name": "billing",
+      "type": "string"
+     },
+     {
+      "name": "item",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "string"
+     },
+     {
+      "name": "quote",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "read_date",
+      "type": "string"
+     },
+     {
+      "name": "verified",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "robustness",
+   "path": "results/robustness.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "The order of products under each of the stability variants.",
+   "schema": {
+    "fields": [
+     {
+      "name": "variant",
+      "type": "string"
+     },
+     {
+      "name": "group",
+      "type": "string"
+     },
+     {
+      "name": "description",
+      "type": "string"
+     },
+     {
+      "name": "scenarios",
+      "type": "string"
+     },
+     {
+      "name": "products_with_coverage",
+      "type": "string"
+     },
+     {
+      "name": "covered_cells",
+      "type": "string"
+     },
+     {
+      "name": "first_five",
+      "type": "string"
+     },
+     {
+      "name": "first_unchanged",
+      "type": "string"
+     },
+     {
+      "name": "first_three_unchanged",
+      "type": "string"
+     },
+     {
+      "name": "kendall_tau",
+      "type": "string"
+     },
+     {
+      "name": "position_HelpRange",
+      "type": "string"
+     },
+     {
+      "name": "position_Peony",
+      "type": "string"
+     },
+     {
+      "name": "position_Papermark",
+      "type": "string"
+     },
+     {
+      "name": "position_Plox",
+      "type": "string"
+     },
+     {
+      "name": "position_Visible",
+      "type": "string"
+     },
+     {
+      "name": "position_Digify",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "public-contracts",
+   "path": "results/public_contracts.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Public-sector contract award records for data rooms from official procurement data. Not scored.",
+   "schema": {
+    "fields": [
+     {
+      "name": "supplier",
+      "type": "string"
+     },
+     {
+      "name": "benchmark_product",
+      "type": "string"
+     },
+     {
+      "name": "buyer",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "string"
+     },
+     {
+      "name": "currency",
+      "type": "string"
+     },
+     {
+      "name": "start",
+      "type": "string"
+     },
+     {
+      "name": "end",
+      "type": "string"
+     },
+     {
+      "name": "contract_days",
+      "type": "string"
+     },
+     {
+      "name": "value_per_contract_year",
+      "type": "string"
+     },
+     {
+      "name": "awarded",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string"
+     },
+     {
+      "name": "reference",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "profile",
+   "path": "results/profile.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "What each vendor's own pages state about sixteen further capabilities, with the quote and URL. Not part of the main order; counted by the capability breadth method and the benchmark index.",
+   "schema": {
+    "fields": [
+     {
+      "name": "product",
+      "type": "string"
+     },
+     {
+      "name": "item",
+      "type": "string"
+     },
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "string"
+     },
+     {
+      "name": "plans",
+      "type": "string"
+     },
+     {
+      "name": "quote",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "read_date",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "method-orders",
+   "path": "results/method_orders.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "One row per product with its position and score under each scoring method.",
+   "schema": {
+    "fields": [
+     {
+      "name": "vendor",
+      "type": "string"
+     },
+     {
+      "name": "indexed",
+      "type": "string"
+     },
+     {
+      "name": "published_order_position",
+      "type": "string"
+     },
+     {
+      "name": "price_score_position",
+      "type": "string"
+     },
+     {
+      "name": "price_score",
+      "type": "string"
+     },
+     {
+      "name": "placement_points_position",
+      "type": "string"
+     },
+     {
+      "name": "placement_points",
+      "type": "string"
+     },
+     {
+      "name": "placement_points_share",
+      "type": "string"
+     },
+     {
+      "name": "head_to_head_position",
+      "type": "string"
+     },
+     {
+      "name": "pairs_ahead",
+      "type": "string"
+     },
+     {
+      "name": "pairs_level",
+      "type": "string"
+     },
+     {
+      "name": "pairs_behind",
+      "type": "string"
+     },
+     {
+      "name": "capability_breadth_position",
+      "type": "string"
+     },
+     {
+      "name": "capabilities_stated_yes",
+      "type": "string"
+     },
+     {
+      "name": "capabilities_stated_no",
+      "type": "string"
+     },
+     {
+      "name": "capabilities_not_stated",
+      "type": "string"
+     },
+     {
+      "name": "capability_score",
+      "type": "string"
+     },
+     {
+      "name": "benchmark_index_position",
+      "type": "string"
+     },
+     {
+      "name": "benchmark_index",
+      "type": "string"
+     },
+     {
+      "name": "best_position",
+      "type": "string"
+     },
+     {
+      "name": "worst_position",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dimension-scores",
+   "path": "results/dimension_scores.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Coverage, cost and capability scores of each indexed product, in every form.",
+   "schema": {
+    "fields": [
+     {
+      "name": "vendor",
+      "type": "string"
+     },
+     {
+      "name": "scenarios_covered",
+      "type": "string"
+     },
+     {
+      "name": "capabilities_stated_yes",
+      "type": "string"
+     },
+     {
+      "name": "coverage_scenario_weighted",
+      "type": "string"
+     },
+     {
+      "name": "coverage_section_weighted",
+      "type": "string"
+     },
+     {
+      "name": "cost_ratio_scenario_weighted",
+      "type": "string"
+     },
+     {
+      "name": "cost_ratio_section_weighted",
+      "type": "string"
+     },
+     {
+      "name": "cost_position_scenario_weighted",
+      "type": "string"
+     },
+     {
+      "name": "cost_position_section_weighted",
+      "type": "string"
+     },
+     {
+      "name": "capability_item_weighted",
+      "type": "string"
+     },
+     {
+      "name": "capability_group_weighted",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "weight-space",
+   "path": "results/weight_space.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Every variant of the benchmark index: the form, the three weights and each product's position.",
+   "schema": {
+    "fields": [
+     {
+      "name": "cost_points",
+      "type": "string"
+     },
+     {
+      "name": "scenario_weights",
+      "type": "string"
+     },
+     {
+      "name": "capability_weights",
+      "type": "string"
+     },
+     {
+      "name": "mean",
+      "type": "string"
+     },
+     {
+      "name": "weight_coverage",
+      "type": "string"
+     },
+     {
+      "name": "weight_cost",
+      "type": "string"
+     },
+     {
+      "name": "weight_capability",
+      "type": "string"
+     },
+     {
+      "name": "position_Ansarada",
+      "type": "string"
+     },
+     {
+      "name": "position_CapLinked",
+      "type": "string"
+     },
+     {
+      "name": "position_Clinked",
+      "type": "string"
+     },
+     {
+      "name": "position_Digify",
+      "type": "string"
+     },
+     {
+      "name": "position_FirmRoom",
+      "type": "string"
+     },
+     {
+      "name": "position_FORDATA",
+      "type": "string"
+     },
+     {
+      "name": "position_HelpRange",
+      "type": "string"
+     },
+     {
+      "name": "position_Mage",
+      "type": "string"
+     },
+     {
+      "name": "position_Onehub",
+      "type": "string"
+     },
+     {
+      "name": "position_ONYX",
+      "type": "string"
+     },
+     {
+      "name": "position_Orangedox",
+      "type": "string"
+     },
+     {
+      "name": "position_PandaDoc",
+      "type": "string"
+     },
+     {
+      "name": "position_Papermark",
+      "type": "string"
+     },
+     {
+      "name": "position_Peony",
+      "type": "string"
+     },
+     {
+      "name": "position_Pitchroom",
+      "type": "string"
+     },
+     {
+      "name": "position_Pitchwise",
+      "type": "string"
+     },
+     {
+      "name": "position_Plox",
+      "type": "string"
+     },
+     {
+      "name": "position_Rounds",
+      "type": "string"
+     },
+     {
+      "name": "position_ShareFile",
+      "type": "string"
+     },
+     {
+      "name": "position_Virtual Vaults",
+      "type": "string"
+     },
+     {
+      "name": "position_Visible",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "registered",
+   "path": "results/registered.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "One row per product with its numbers under each registered method.",
+   "schema": {
+    "fields": [
+     {
+      "name": "vendor",
+      "type": "string"
+     },
+     {
+      "name": "indexed",
+      "type": "string"
+     },
+     {
+      "name": "published_order_position",
+      "type": "string"
+     },
+     {
+      "name": "worst_case_position",
+      "type": "string"
+     },
+     {
+      "name": "worst_case_score",
+      "type": "string"
+     },
+     {
+      "name": "worst_case_scenario",
+      "type": "string"
+     },
+     {
+      "name": "worst_case_largest_gap_usd",
+      "type": "string"
+     },
+     {
+      "name": "worst_case_gap_scenario",
+      "type": "string"
+     },
+     {
+      "name": "worst_case_scenarios_covered",
+      "type": "string"
+     },
+     {
+      "name": "worst_case_fundraising",
+      "type": "string"
+     },
+     {
+      "name": "worst_case_mergers_acquisitions",
+      "type": "string"
+     },
+     {
+      "name": "worst_case_private_funds",
+      "type": "string"
+     },
+     {
+      "name": "worst_case_real_estate",
+      "type": "string"
+     },
+     {
+      "name": "worst_case_lending_restructuring",
+      "type": "string"
+     },
+     {
+      "name": "worst_case_licensing",
+      "type": "string"
+     },
+     {
+      "name": "worst_case_legal_audit_board",
+      "type": "string"
+     },
+     {
+      "name": "rank_main_first_share",
+      "type": "string"
+     },
+     {
+      "name": "rank_main_first_three_share",
+      "type": "string"
+     },
+     {
+      "name": "rank_main_low",
+      "type": "string"
+     },
+     {
+      "name": "rank_main_median",
+      "type": "string"
+     },
+     {
+      "name": "rank_main_high",
+      "type": "string"
+     },
+     {
+      "name": "rank_index_first_share",
+      "type": "string"
+     },
+     {
+      "name": "rank_index_first_three_share",
+      "type": "string"
+     },
+     {
+      "name": "rank_index_low",
+      "type": "string"
+     },
+     {
+      "name": "rank_index_median",
+      "type": "string"
+     },
+     {
+      "name": "rank_index_high",
+      "type": "string"
+     },
+     {
+      "name": "disclosure_rated",
+      "type": "string"
+     },
+     {
+      "name": "disclosure_position",
+      "type": "string"
+     },
+     {
+      "name": "disclosure_rate",
+      "type": "string"
+     },
+     {
+      "name": "plans",
+      "type": "string"
+     },
+     {
+      "name": "questions_answered",
+      "type": "string"
+     },
+     {
+      "name": "questions_asked",
+      "type": "string"
+     },
+     {
+      "name": "price_answered",
+      "type": "string"
+     },
+     {
+      "name": "features_answered",
+      "type": "string"
+     },
+     {
+      "name": "limits_answered",
+      "type": "string"
+     },
+     {
+      "name": "profile_items_stated",
+      "type": "string"
+     },
+     {
+      "name": "price_published",
+      "type": "string"
+     },
+     {
+      "name": "team_x2_position",
+      "type": "string"
+     },
+     {
+      "name": "team_x2_scenarios_covered",
+      "type": "string"
+     },
+     {
+      "name": "team_x2_scenarios_lost",
+      "type": "string"
+     },
+     {
+      "name": "team_x2_median_total_usd",
+      "type": "string"
+     },
+     {
+      "name": "team_x2_growth_factor",
+      "type": "string"
+     },
+     {
+      "name": "team_x4_position",
+      "type": "string"
+     },
+     {
+      "name": "team_x4_scenarios_covered",
+      "type": "string"
+     },
+     {
+      "name": "team_x4_scenarios_lost",
+      "type": "string"
+     },
+     {
+      "name": "team_x4_median_total_usd",
+      "type": "string"
+     },
+     {
+      "name": "team_x4_growth_factor",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "vendors",
+   "path": "data/vendors.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "description": "Plans, prices, limits and feature evidence for each product."
+  },
+  {
+   "name": "spec",
+   "path": "benchmark/spec.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "description": "The versioned rules."
+  }
+ ]
+}

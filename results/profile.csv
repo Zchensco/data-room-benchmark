@@ -1,0 +1,641 @@
+product,item,state,value,plans,quote,url,read_date
+Ansarada,P01_qa_workflow,yes,Q&A workflows for bidder questions and responses,,AI-powered Q&A. Manage bidder questions and responses with AI-supported Q&A workflows.,https://www.ansarada.com/article/pricing-guide,2026-12-09
+Ansarada,P02_audit_log,yes,"audit logs; every click, view and download monitored",,"User activity compliance is tracked in real time through audit logs, and AI analytics monitor every click, view and download to ensure full transparency.",https://www.ansarada.com/data-room,2026-12-09
+Ansarada,P03_sso,yes,SSO,,"Ansarada supports SSO and provides MFA options, including authenticator based MFA.",https://www.ansarada.com/data-room,2026-12-09
+Ansarada,P04_two_factor,yes,"MFA, including authenticator based MFA",,"Ansarada supports SSO and provides MFA options, including authenticator based MFA.",https://www.ansarada.com/data-room,2026-12-09
+Ansarada,P05_esignature,not_stated,,,,,2026-12-09
+Ansarada,P06_ai_features,yes,"AiDA (questions over documents, summaries, risk identification); the site also names AI-Sort and AI-Redact",,"AiDA works with deal content inside Ansarada — ask questions in natural language, surface relevant information, summarise documents and identify potential risks, all within the flow of your data room.",https://www.ansarada.com/data-room/mcp,2026-12-09
+Ansarada,P07_redaction,yes,AI-Redact,,AI-Redact is an Ansarada Intelligence capability that helps teams identify and redact sensitive information in documents before disclosure.,https://www.ansarada.com/data-room/ai-redaction,2026-12-09
+Ansarada,P08_bulk_upload_index,yes,bulk upload; AI-Sort automatically indexes and categorises files,,"Bulk upload PDFs, Word, Excel and more, then let AI-Sort automatically index and categorise every file by deal relevance.",https://www.ansarada.com/data-room,2026-12-09
+Ansarada,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Ansarada,P10_view_only,yes,downloads and printing can be restricted,,You can restrict downloads and printing and apply dynamic watermarks to deter leaks.,https://www.ansarada.com/data-room,2026-12-09
+Ansarada,P11_certifications,yes,ISO/IEC 27001:2022 certified ISMS; SOC 2 attestation,,"Our security programme is built around an ISO/IEC 27001:2022 certified Information Security Management System (ISMS) covering our operations, products and supporting services, alongside SOC 2 attestation and alignment with GDPR and the Australian Privacy Principles.",https://www.ansarada.com/trust-centre,2026-12-09
+Ansarada,P12_data_residency,yes,"customer selects the document storage region when creating a data room; the page lists regions including Australia, Canada, Germany, Ireland, Singapore, Switzerland, United Kingdom and United States",,Customers select their document storage region when creating a data room. Documents remain in the selected region.,https://www.ansarada.com/trust-centre,2026-12-09
+Ansarada,P13_free_trial,yes,"free until the room goes live or 90 days after creation, whichever comes first",,"Setting up and preparing a virtual data room is free. Payment only begins when the deal goes live, which means inviting an external guest user, or 90 days after the room is created, whichever comes first.",https://www.ansarada.com/article/pricing-guide,2026-12-09
+Ansarada,P14_support,yes,"24/7; email, chat and phone",,"24/7 customer support. Email, chat and phone support across global time zones.",https://www.ansarada.com/article/pricing-guide,2026-12-09
+Ansarada,P15_api_integrations,yes,"Ansarada MCP server; Claude, ChatGPT and other MCP-compatible assistants",,"Ansarada MCP can be used with Claude, ChatGPT or another MCP-compatible AI assistant.",https://www.ansarada.com/data-room/mcp,2026-12-09
+Ansarada,P16_custom_branding,not_stated,,,,,2026-12-09
+Brainloop,P01_qa_workflow,yes,integrated Q&A module,,"Integrated Q&A module for fast, structured responses to a wide range of questions",https://brainloop.com/en/solutions/brainloop-dealroom/,2026-12-09
+Brainloop,P02_audit_log,yes,audit trail of all activities,,The virtual dataroom solution with a leading security architecture and a audit trail of all activities.,https://brainloop.com/en/solutions/brainloop-dealroom/,2026-12-09
+Brainloop,P03_sso,not_stated,,,,,2026-12-09
+Brainloop,P04_two_factor,yes,two-factor authentication,,"two-factor authentication, complete encryption at highest standards at rest, transit and on mobile devices (apps/client), integration of Information Rights Management (IRM)",https://brainloop.com/en/solutions/brainloop-dealroom/,2026-12-09
+Brainloop,P05_esignature,not_stated,,,,,2026-12-09
+Brainloop,P06_ai_features,not_stated,,,,,2026-12-09
+Brainloop,P07_redaction,not_stated,,,,,2026-12-09
+Brainloop,P08_bulk_upload_index,yes,automatic indexing of dataroom content,,Automatic indexing of dataroom content with easy adaptation of document structure,https://brainloop.com/en/solutions/brainloop-dealroom/,2026-12-09
+Brainloop,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Brainloop,P10_view_only,not_stated,,,,,2026-12-09
+Brainloop,P11_certifications,yes,BSI C5:2020; the same page also names ISO 27001 certification,,"Brainloop services ""Brainloop Dataroom Services"" and ""Brainloop MeetingSuite"" have been successfully certified according to the BSI C5:2020 standard criteria catalog since 2022.",https://www.brainloop.com/en-gb/it-security/,2026-12-09
+Brainloop,P12_data_residency,yes,"Germany, Austria, Switzerland",,"Brainloop offers best-in-class security and the choice of hosting customer data in Germany, Austria and Switzerland.",https://www.brainloop.com/en-gb/free-trial/,2026-12-09
+Brainloop,P13_free_trial,yes,length not stated,,Sign up for a free trial,https://www.brainloop.com/en-gb/free-trial/,2026-12-09
+Brainloop,P14_support,yes,24/7 user support via Customer Service Portal,,24/7 user support via our Customer Service Portal,https://www.brainloop.com/en-gb/services-support/,2026-12-09
+Brainloop,P15_api_integrations,yes,"web services interface; Adobe LiveCycle Rights Management, Microsoft Rights Management",,"We can also help if you need to structure and install customised solutions using a web services interface and/or integrate third-party software, such as Adobe LiveCycle Rights Management and Microsoft Rights Management.",https://www.brainloop.com/en-gb/services-support/,2026-12-09
+Brainloop,P16_custom_branding,not_stated,,,,,2026-12-09
+CapLinked,P01_qa_workflow,yes,EZ Q&A tool,,"CapLinked's EZ Q&A tool streamlines communication by allowing users to ask and answer questions directly within the platform, ensuring all inquiries are addressed promptly and transparently.",https://www.caplinked.com/features/,2026-12-09
+CapLinked,P02_audit_log,yes,"audit trail of logins, views, downloads, uploads and edits; admin reports",,"CapLinked maintains a detailed audit trail, including user logins, document views, downloads, uploads, and edits. Admins can generate detailed reports to monitor activity in real time.",https://www.caplinked.com/security/,2026-12-09
+CapLinked,P03_sso,yes,SAML-based SSO,Enterprise Plan,"Enterprise-Grade Security with advanced IP whitelisting, real-time virus scanning, and secure SAML-based SSO.",https://www.caplinked.com/pricing/,2026-12-09
+CapLinked,P04_two_factor,yes,two-factor authentication (2FA),,"CapLinked’s VDR employs 256-bit encryption, two-factor authentication (2FA), custom permission settings, and activity monitoring tools to safeguard your documents.",https://www.caplinked.com/features/,2026-12-09
+CapLinked,P05_esignature,yes,electronic signatures,,Electronic Signatures,https://www.caplinked.com/pricing/,2026-12-09
+CapLinked,P06_ai_features,not_stated,,,,,2026-12-09
+CapLinked,P07_redaction,yes,PDF redaction tool,Enterprise Plan,"Advanced Tools like PDF editing, redaction, and robust permission controls.",https://www.caplinked.com/pricing/,2026-12-09
+CapLinked,P08_bulk_upload_index,yes,"bulk upload; the pricing table also lists Automatic File Indexing, Drag and Drop Upload and Desktop Bulk Uploader",,"Upload files in bulk, organize documents into customizable folders, and streamline workflows with our user-friendly interface",https://www.caplinked.com/features/,2026-12-09
+CapLinked,P09_screenshot_protection,not_stated,,,,,2026-12-09
+CapLinked,P10_view_only,yes,view-only access,,View-only Access,https://www.caplinked.com/pricing/,2026-12-09
+CapLinked,P11_certifications,not_stated,,,,https://www.caplinked.com/security/,2026-12-09
+CapLinked,P12_data_residency,not_stated,,,,,2026-12-09
+CapLinked,P13_free_trial,yes,14 days,Team Plan,Our free 14-day trial gives you complete access to all features in the Team Plan.,https://www.caplinked.com/pricing/,2026-12-09
+CapLinked,P14_support,yes,unlimited support and training (Team); 24/7 priority support with a dedicated account manager (Enterprise),Team Plan: unlimited support and training. Enterprise Plan: 24/7 priority support,"The Team Plan includes unlimited support and training, while the Enterprise Plan offers 24/7 priority support with a dedicated account manager.",https://www.caplinked.com/pricing/,2026-12-09
+CapLinked,P15_api_integrations,yes,"Salesforce, Google Drive, Dropbox, OneDrive, Box; custom API integrations",Custom API integrations: Enterprise users,"CapLinked integrates with Salesforce, Google Drive, Dropbox, OneDrive, Box, and identity providers that support SAML/SSO protocols. Custom API integrations are also available for Enterprise users.",https://www.caplinked.com/pricing/,2026-12-09
+CapLinked,P16_custom_branding,yes,"custom branding, login page and invitations",,Custom Branding / Login Page / Invitations,https://www.caplinked.com/pricing/,2026-12-09
+Carta,P01_qa_workflow,not_stated,,,,,2026-12-09
+Carta,P02_audit_log,yes,"History tab listing each document viewed, the viewer and access details",,"tab to view data room activity, with a line corresponding to each document viewed, along with the viewer and access details.",https://support.carta.com/kb/guide/en/how-to-set-up-and-manage-company-data-rooms-8gIre2wO87/Steps/3724883,2026-12-09
+Carta,P03_sso,not_stated,,,,,2026-12-09
+Carta,P04_two_factor,yes,2FA via authenticator app or SMS,,Carta provides two-factor authentication (2FA) to protect users.,https://support.carta.com/kb/guide/en/what-are-cartas-security-procedures-gUDRuq9U9N/Steps/3735441,2026-12-09
+Carta,P05_esignature,not_stated,,,,,2026-12-09
+Carta,P06_ai_features,not_stated,,,,,2026-12-09
+Carta,P07_redaction,not_stated,,,,,2026-12-09
+Carta,P08_bulk_upload_index,yes,zip upload of a folder structure and files,,"Alternatively, you can upload a zip file containing the data room's folder structure and files.",https://support.carta.com/kb/guide/en/how-to-set-up-and-manage-company-data-rooms-8gIre2wO87/Steps/3724883,2026-12-09
+Carta,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Carta,P10_view_only,not_stated,,,,,2026-12-09
+Carta,P11_certifications,yes,SOC reports; ISO certification,,"For access to our SOC reports, ISO certification, as well as additional security collateral, click the link below.",https://support.carta.com/kb/guide/en/what-are-cartas-security-procedures-gUDRuq9U9N/Steps/3735441,2026-12-09
+Carta,P12_data_residency,yes,United States,,"Our server instances are hosted in a virtual private cloud, using only data centers located in the United States.",https://support.carta.com/kb/guide/en/what-are-cartas-security-procedures-gUDRuq9U9N/Steps/3735441,2026-12-09
+Carta,P13_free_trial,not_stated,,,,,2026-12-09
+Carta,P14_support,yes,"chat, email and phone; phone lines Monday through Friday, 6 AM to 5 PM Pacific",,"logged-in users can get AI-driven support and connect with us via chat, email, or phone through",https://support.carta.com/kb/guide/en/how-to-contact-carta-guEh25yH5d/Steps/3724418,2026-12-09
+Carta,P15_api_integrations,not_stated,,,,,2026-12-09
+Carta,P16_custom_branding,not_stated,,,,,2026-12-09
+Clinked,P01_qa_workflow,yes,structured Q&A with trackable responses,,"Structured Q&A lets buyers and investors submit questions about the documents and receive trackable responses, reducing friction and keeping momentum on your side.",https://www.clinked.com/virtual-data-room,2026-12-09
+Clinked,P02_audit_log,yes,detailed audit trails,,"This ensures only authorised individuals can view, download, or edit specific files, while detailed audit trails show exactly who has accessed or interacted with data inside your online data room.",https://www.clinked.com/virtual-data-room,2026-12-09
+Clinked,P03_sso,yes,"Google, LinkedIn and SAML-based identity providers",The Virtual Data Room plan card on the pricing page lists 'SSO & SLA Options'.,"SSO support for Google, LinkedIn, and SAML-based identity providers helps simplify access, reduce password fatigue, and make onboarding easier for both teams and clients.",https://www.clinked.com/features/single-sign-on,2026-12-09
+Clinked,P04_two_factor,yes,2FA,,"Granular permission settings define who can view, download, edit, or delete, supported by user roles, strong passwords, and 2FA, so access stays tight at every stage.",https://www.clinked.com/virtual-data-room,2026-12-09
+Clinked,P05_esignature,yes,through the DocuSign integration,,Send documents for signature directly from Clinked with DocuSign.,https://www.clinked.com/feature-categories/integrations-native,2026-12-09
+Clinked,P06_ai_features,not_stated,,,,,2026-12-09
+Clinked,P07_redaction,yes,redaction with a black box or text label,,"Cover commercially sensitive details with a black box or swap them for a text label, keeping context intact while protecting what shouldn’t be seen.",https://www.clinked.com/virtual-data-room,2026-12-09
+Clinked,P08_bulk_upload_index,yes,bulk upload,,Bulk Upload,https://www.clinked.com/pricing,2026-12-09
+Clinked,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Clinked,P10_view_only,yes,per-file control over who can view and who can download,,"Decide exactly who can view, download, share, or edit each file.",https://www.clinked.com/virtual-data-room,2026-12-09
+Clinked,P11_certifications,yes,ISO 27001; SOC 2 Type II,,"ISO 27001 and SOC 2 Type II certified virtual data room software, ready for M&A, due diligence, and audit workflows, so you spend less time proving controls and more time moving the deal.",https://www.clinked.com/virtual-data-room,2026-12-09
+Clinked,P12_data_residency,yes,"AWS Ireland (EU), AWS Virginia (US)",,"Clinked’s servers are hosted in Amazon Web Services data centers, including AWS Ireland in the EU and AWS Virginia in the US.",https://www.clinked.com/frequently-asked-questions,2026-12-09
+Clinked,P13_free_trial,yes,length not stated,,You can start a free trial to explore Clinked or book a demo to discuss your requirements with our team.,https://www.clinked.com/frequently-asked-questions,2026-12-09
+Clinked,P14_support,not_stated,,,,,2026-12-09
+Clinked,P15_api_integrations,yes,"Google Workspace, Microsoft OneDrive, DocuSign, Adobe Acrobat Sign; Zapier",,"Native integrations include Google Workspace, Microsoft OneDrive, DocuSign and Adobe Acrobat Sign. Through Zapier, you can connect additional apps and automate workflows between them and Clinked.",https://www.clinked.com/frequently-asked-questions,2026-12-09
+Clinked,P16_custom_branding,yes,custom domain; white-label data room,,"With a custom domain and a fully white-label online data room, clients enter a virtual data room software that feels like it was built for them.",https://www.clinked.com/virtual-data-room,2026-12-09
+Datasite,P01_qa_workflow,yes,Q&A: track open questions and route them to an expert,,"Track open questions, route to the right expert, and keep a complete audit trail.",https://www.datasite.com/en/products/diligence,2026-12-09
+Datasite,P02_audit_log,not_stated,,,,,2026-12-09
+Datasite,P03_sso,yes,SSO at organization level,,Elect to set up single sign on (SSO) at an organization level to streamline and secure access to projects,https://www.datasite.com/en/company/why-datasite,2026-12-09
+Datasite,P04_two_factor,yes,multifactor authentication (MFA),,Opt for Multifactor Authentication (MFA) as an additional layer of identity verification to increase security,https://www.datasite.com/en/company/why-datasite,2026-12-09
+Datasite,P05_esignature,not_stated,,,,,2026-12-09
+Datasite,P06_ai_features,yes,Blueflame AI search; Redaction AI; AI-built index,,"Blueflame AI search: AI deal assistant for Q&A drafting, document navigation, and semantic search across your entire data room",https://www.datasite.com/en/products/diligence,2026-12-09
+Datasite,P07_redaction,yes,Redaction AI,,Redaction AI: Automated identification and redaction of 120+ types of PII and sensitive data,https://www.datasite.com/en/products/diligence,2026-12-09
+Datasite,P08_bulk_upload_index,yes,custom index built with Datasite AI,,"Build a custom index using Datasite AI, invite your deal team, and start uploading documents immediately.",https://www.datasite.com/en/products/diligence,2026-12-09
+Datasite,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Datasite,P10_view_only,not_stated,,,,,2026-12-09
+Datasite,P11_certifications,yes,"ISO/IEC 27001, ISO 27017, 27018, 27701, 42001 certified; SOC 2 Type II attestation",,"Datasite products are ISO/IEC 27001 certified since 2007, and are also ISO 27017, 27018, 27701, 42001 certified, and have SOC 2 Type II attestation.",https://www.datasite.com/en/company/why-datasite,2026-12-09
+Datasite,P12_data_residency,yes,"US, Germany, Australia",,"All customer files are only hosted in source regions with hosting centers in the US, Germany, and Australia",https://www.datasite.com/en/company/why-datasite,2026-12-09
+Datasite,P13_free_trial,yes,90 days,,"Start your new project in the most trusted virtual data room, free for 90 days.",https://www.datasite.com/en/products/diligence,2026-12-09
+Datasite,P14_support,yes,24/7/365; 20+ languages,,"Datasite Assist is your global support team, available 24/7/365 in 20+ languages.",https://www.datasite.com/en/products/diligence,2026-12-09
+Datasite,P15_api_integrations,yes,self-service Datasite APIs,,"The self-service Datasite APIs give you secure access to tools you can use to automate workflows, build customized solutions, and put the power of Datasite at the heart of your business.",https://www.datasite.com/en/resources/datasite-apis,2026-12-09
+Datasite,P16_custom_branding,not_stated,,,,,2026-12-09
+DealRoom,P01_qa_workflow,yes,collaborative Q&A,,Collaborative Q&A,https://dealroom.net/products/pricing,2026-12-09
+DealRoom,P02_audit_log,yes,"audit log of every action: uploads, views and downloads; visible to customer administrators",,"Yes, DealRoom keeps a detailed audit log of every action in the data room, including who uploaded, viewed or downloaded a document and when.",https://dealroom.net/product/virtual-data-room,2026-12-09
+DealRoom,P03_sso,yes,SSO (SAML 2.0),,Customers can enforce SSO (SAML 2.0) and MFA for their own organization.,https://dealroom.net/trust/overview,2026-12-09
+DealRoom,P04_two_factor,yes,multi-factor authentication,,"Security features, such as multi-factor authentication and customizable permissions, help ensure that the correct people have access to the data room.",https://dealroom.net/product/virtual-data-room,2026-12-09
+DealRoom,P05_esignature,not_stated,,,,,2026-12-09
+DealRoom,P06_ai_features,yes,DealRoom AI chat with cited answers; AI Document Organizer,The pricing page lists 'DealRoom AI for Diligence' and 'AI-powered document analysis & organization' as an add on.,DealRoom AI can chat across the whole room with cited answers.,https://dealroom.net/product/virtual-data-room,2026-12-09
+DealRoom,P07_redaction,not_stated,,,,,2026-12-09
+DealRoom,P08_bulk_upload_index,yes,bulk upload; drag-and-drop upload; AI Document Organizer suggests folders,,Bulk upload with AI Document Organizer suggests the right folder for messy seller uploads.,https://dealroom.net/product/virtual-data-room,2026-12-09
+DealRoom,P09_screenshot_protection,not_stated,,,,,2026-12-09
+DealRoom,P10_view_only,yes,restrictions on download and print,,"folder-level permissions per party, watermarking, restrictions on download and print, an audit trail of who viewed what and a request workflow that ties each file to a question. DealRoom's data room provides those controls",https://dealroom.net/product/virtual-data-room,2026-12-09
+DealRoom,P11_certifications,yes,SOC 2 Type II report,,"SOC 2 Type II report covering Security, based on an independent audit. ISO 27001 certification is in progress.",https://dealroom.net/trust/overview,2026-12-09
+DealRoom,P12_data_residency,yes,United States by default; other regions on request,,Hosted on AWS in the United States by default. Data residency in other regions and cloud providers is available on request.,https://dealroom.net/trust/overview,2026-12-09
+DealRoom,P13_free_trial,not_stated,,,,,2026-12-09
+DealRoom,P14_support,not_stated,,,,,2026-12-09
+DealRoom,P15_api_integrations,yes,"API (available on request); MCP server; the pricing page lists Outlook, Gmail, Pitchbook and Apollo integrations",API: available on request,Customers can access DealRoom programmatically through our API (available on request).,https://dealroom.net/trust/overview,2026-12-09
+DealRoom,P16_custom_branding,not_stated,,,,,2026-12-09
+DFIN,P01_qa_workflow,yes,Q&A management,,"Multi-project tools, secure sharing and Q&A management",https://www.dfinsolutions.com/en-gb/products/venue,2026-12-09
+DFIN,P02_audit_log,yes,built-in audit trails; activity tracking on documents,,"With advanced monitoring tools to track activity on confidential documents and built-in audit trails for full deal transparency, Venue makes every transaction as safe and secure as possible.",https://www.dfinsolutions.com/products/venue,2026-12-09
+DFIN,P03_sso,yes,single sign-on (SSO),,"It is SOC 2 Type II audited, ISO 27001:2022 certified, and supports multi-factor authentication (MFA), single sign-on (SSO), encrypted storage and granular permission controls.",https://www.dfinsolutions.com/en-gb/products/venue,2026-12-09
+DFIN,P04_two_factor,yes,multi-factor authentication (MFA),,"It is SOC 2 Type II audited, ISO 27001:2022 certified, and supports multi-factor authentication (MFA), single sign-on (SSO), encrypted storage and granular permission controls.",https://www.dfinsolutions.com/en-gb/products/venue,2026-12-09
+DFIN,P05_esignature,not_stated,,,,,2026-12-09
+DFIN,P06_ai_features,yes,AI Document Summaries; AI Document Translation; AI Redaction; MCP Connector,,"Venue AI Document Summaries can generate concise overviews of lengthy due diligence documents, helping users identify key information faster.",https://www.dfinsolutions.com/en-gb/products/venue,2026-12-09
+DFIN,P07_redaction,yes,AI Redaction,,"Identify and redact sensitive information in bulk, so teams can share with confidence while keeping the flexibility to revise redactions as needed.",https://www.dfinsolutions.com/products/venue,2026-12-09
+DFIN,P08_bulk_upload_index,not_stated,,,,,2026-12-09
+DFIN,P09_screenshot_protection,not_stated,,,,,2026-12-09
+DFIN,P10_view_only,yes,unauthorized downloading and printing can be prevented,,"This secure document sharing ensures you can prevent unauthorized downloading, printing, or viewing that can create unwanted complications.",https://www.dfinsolutions.com/products/venue,2026-12-09
+DFIN,P11_certifications,yes,SOC 2 Type II audited; ISO 27001:2022 certified,,"It is SOC 2 Type II audited, ISO 27001:2022 certified, and supports multi-factor authentication (MFA), single sign-on (SSO), encrypted storage and granular permission controls.",https://www.dfinsolutions.com/en-gb/products/venue,2026-12-09
+DFIN,P12_data_residency,not_stated,,,,,2026-12-09
+DFIN,P13_free_trial,not_stated,,,,,2026-12-09
+DFIN,P14_support,yes,24/7/365,,Our live deal experts are available 24/7/365 to assist whenever you have questions or concerns.,https://www.dfinsolutions.com/products/venue,2026-12-09
+DFIN,P15_api_integrations,yes,Venue MCP Connector; Microsoft Copilot,,"The Venue MCP Connector enables organizations to connect approved AI assistants, including Microsoft Copilot, directly to live Venue virtual data rooms through a secure, hosted Model Context Protocol (MCP) gateway.",https://www.dfinsolutions.com/knowledge-hub/newsroom/dfin-announces-venue-mcp-connector,2026-12-09
+DFIN,P16_custom_branding,not_stated,,,,,2026-12-09
+Digify,P01_qa_workflow,yes,,,"Keep questions in one place. Control who can ask, who can see answers, and export for diligence records.",https://digify.com/features.html,2026-12-09
+Digify,P02_audit_log,yes,,all paid plans,"You can export your data room's activity log in an Excel file (.xlsx), which will list each activity (e.g. browse, view, add, print, download) and its corresponding details",https://help.digify.com/en/articles/1005560-data-room-analytics-activity-log,2026-12-09
+Digify,P03_sso,yes,"SSO & SAML; Okta, Azure AD, OneLogin",,"Connect Okta, Azure AD, OneLogin, and more. Enforce corporate policies with centralized auth.",https://digify.com/features.html,2026-12-09
+Digify,P04_two_factor,yes,,,Enforce 2FA For Team Members,https://digify.com/pricing/main-JKL7XRKG.js,2026-12-09
+Digify,P05_esignature,not_stated,,,,,2026-12-09
+Digify,P06_ai_features,not_stated,,,,,2026-12-09
+Digify,P07_redaction,not_stated,,,,,2026-12-09
+Digify,P08_bulk_upload_index,yes,,,Drag-and-Drop Bulk File Upload,https://digify.com/pricing/main-JKL7XRKG.js,2026-12-09
+Digify,P09_screenshot_protection,yes,Screenshield; screenshot protection via key detection,,"Screenshield is a focused viewing window with viewer‑specific overlays, so captured images are less useful. Screenshot protection via key detection is also available.",https://digify.com/features.html,2026-12-09
+Digify,P10_view_only,yes,,,"Disable copy, print, and downloads when required. Enforce view‑only access without extra plugins.",https://digify.com/features.html,2026-12-09
+Digify,P11_certifications,yes,ISO 27001 certified; compliant with GDPR and HIPAA,,Digify is ISO 27001 certified and compliant with GDPR and HIPAA.,https://digify.com/,2026-12-09
+Digify,P12_data_residency,yes,"US, EU, Canada, Australia, UAE, Indonesia, India, Singapore, London and Ireland",,"Store your files in the region that suits your compliance needs. US, EU, Canada, Australia, UAE, Indonesia, India, Singapore, London and Ireland are available.",https://digify.com/features.html,2026-12-09
+Digify,P13_free_trial,yes,,,Try Digify for free today No credit card required,https://digify.com/features.html,2026-12-09
+Digify,P14_support,yes,"24/7; chat, email, phone",,"We offer professional support across all time zones over chat, email, or phone 24/7.",https://digify.com/pricing/main-JKL7XRKG.js,2026-12-09
+Digify,P15_api_integrations,yes,"API; Box, Google Drive, Dropbox, OneDrive, Salesforce, HubSpot, Zapier",,"Connect Box, Google Drive, Dropbox, OneDrive. Track in Salesforce and HubSpot. Automate with Zapier or our API.",https://digify.com/features.html,2026-12-09
+Digify,P16_custom_branding,yes,branding and custom URL,,"Customize the URL and change the branding of the landing pages, the viewer UI and emails for a seamless brand experience.",https://digify.com/features.html,2026-12-09
+Diligent,P01_qa_workflow,not_stated,,,,,2026-12-09
+Diligent,P02_audit_log,yes,,,Enhanced visibility with audit history and permissions control,https://www.diligent.com/resources/case-studies/diligent-virtual-data-rooms,2026-12-09
+Diligent,P03_sso,not_stated,,,,,2026-12-09
+Diligent,P04_two_factor,not_stated,,,,,2026-12-09
+Diligent,P05_esignature,not_stated,,,,,2026-12-09
+Diligent,P06_ai_features,not_stated,,,,,2026-12-09
+Diligent,P07_redaction,not_stated,,,,,2026-12-09
+Diligent,P08_bulk_upload_index,not_stated,,,,,2026-12-09
+Diligent,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Diligent,P10_view_only,not_stated,,,,,2026-12-09
+Diligent,P11_certifications,yes,ISO 27001,,Collaborate with confidence thanks to Diligent’s ISO 27001 information security certification and 256-bit AES-GCM data encryption.,https://www.diligent.com/features/boards/boards-secure-collaboration,2026-12-09
+Diligent,P12_data_residency,not_stated,,,,,2026-12-09
+Diligent,P13_free_trial,not_stated,,,,,2026-12-09
+Diligent,P14_support,not_stated,,,,,2026-12-09
+Diligent,P15_api_integrations,yes,Outlook; Windows integration,,Send secure links via Outlook and edit documents offline in your data room through a secure Windows integration.,https://www.diligent.com/features/boards/boards-secure-collaboration,2026-12-09
+Diligent,P16_custom_branding,not_stated,,,,,2026-12-09
+Dillien,P01_qa_workflow,yes,,,"A question is anchored to the file it concerns, not to a thread. Raise a task against a question and assign it, so nothing sits unanswered because no one was named.",https://dillien.com/data-room/features,2026-12-09
+Dillien,P02_audit_log,yes,,,"Activity log Full, exportable",https://dillien.com/data-room/features,2026-12-09
+Dillien,P03_sso,not_stated,,,,,2026-12-09
+Dillien,P04_two_factor,yes,by email; passkeys optional,,"Two-factor authentication by email on every account, with passkeys as an option",https://dillien.com/,2026-12-09
+Dillien,P05_esignature,not_stated,,,,,2026-12-09
+Dillien,P06_ai_features,yes,,,"Ask a connected assistant which customer contracts carry change-of-control or exclusivity terms. It answers from the documents in this room, names every source, and can see which requests are still open.",https://dillien.com/data-room/fundraising,2026-12-09
+Dillien,P07_redaction,not_stated,,,,,2026-12-09
+Dillien,P08_bulk_upload_index,yes,,,"Automatic indexing and numbering ✓ Yes Bulk actions Upload, delete, move, assign as tasks",https://dillien.com/data-room/features,2026-12-09
+Dillien,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Dillien,P10_view_only,yes,,,"What can be restricted View, download, manage items, Q&A, read findings, write findings",https://dillien.com/data-room/features,2026-12-09
+Dillien,P11_certifications,yes,"ISO 27001:2022, GDPR",,"Certifications ISO 27001:2022, GDPR",https://dillien.com/data-room/features,2026-12-09
+Dillien,P12_data_residency,yes,EU,,Data residency EU,https://dillien.com/data-room/features,2026-12-09
+Dillien,P13_free_trial,yes,,,"Yes, we provide demos and can arrange trial access if needed.",https://dillien.com/pricing,2026-12-09
+Dillien,P14_support,yes,"email, response 15 minutes; English or Norwegian",,Support email response 15 minutes Support languages English or Norwegian,https://dillien.com/data-room/features,2026-12-09
+Dillien,P15_api_integrations,yes,"ChatGPT, Claude, Microsoft 365 Copilot, Saga, Harvey, Jurimesh",,"ChatGPT Connects through the Dillien MCP server as the Dillien VDR plugin. It reads the room live and read-only, with the user’s own Dillien login.",https://dillien.com/data-room/ai,2026-12-09
+Dillien,P16_custom_branding,not_stated,,,,,2026-12-09
+DocSend,P01_qa_workflow,yes,,Advanced Data Room customers,The Q&A feature allows visitors to submit questions about content directly within a shared DocSend space. Admins and collaborators can manage these questions by accessing the Q&A tab within the Space.,https://help.dropbox.com/organize/dropbox-docsend-qa-feature,2026-12-09
+DocSend,P02_audit_log,yes,,Advanced Data Rooms,"Audit logs. View, filter, and export logs of all visitor activity to monitor your data's security.",https://help.dropbox.com/plans/dropbox-docsend-advanced-data-rooms-plan,2026-12-09
+DocSend,P03_sso,yes,"SAML 2.0; Okta, OneLogin, Entra ID","Enterprise plan or add-on, contact Sales for availability","DocSend offers the option to log in securely through Okta, OneLogin, or Entra ID via SAML 2.0.",https://help.dropbox.com/account-access/dropbox-docsend-single-sign-on-sso,2026-12-09
+DocSend,P04_two_factor,not_stated,,,,,2026-12-09
+DocSend,P05_esignature,yes,,,Finalize contracts with eSignature,https://help.dropbox.com/plans/what-is-dropbox-docsend,2026-12-09
+DocSend,P06_ai_features,yes,AI organize,,How to use AI organize on Dropbox DocSend,https://help.dropbox.com/docsend,2026-12-09
+DocSend,P07_redaction,not_stated,,,,,2026-12-09
+DocSend,P08_bulk_upload_index,yes,,Advanced Data Rooms,"Upon enabling, DocSend will automatically index all of your files and folders in a numerical structure.",https://help.dropbox.com/plans/dropbox-docsend-advanced-data-rooms-plan,2026-12-09
+DocSend,P09_screenshot_protection,yes,,Advanced and Advanced Data Rooms plans,"Screenshot protection is a security setting that helps customers using Dropbox DocSend to monitor and discourage unauthorized screenshots, screen recordings, or content extraction.",https://help.dropbox.com/share/dropbox-docsend-screenshot-protection,2026-12-09
+DocSend,P10_view_only,yes,,"Standard, Advanced, Advanced Data Rooms",Allow downloads Toggling this setting controls whether members are or aren't allowed to download content within the Space.,https://help.dropbox.com/share/dropbox-docsend-link-settings-in-spaces,2026-12-09
+DocSend,P11_certifications,not_stated,,,,,2026-12-09
+DocSend,P12_data_residency,not_stated,,,,,2026-12-09
+DocSend,P13_free_trial,yes,14 days,,DocSend Advanced Data Rooms can be purchased at the end of your 14-day free trial.,https://help.dropbox.com/plans/dropbox-docsend-advanced-data-rooms-plan,2026-12-09
+DocSend,P14_support,not_stated,,,,,2026-12-09
+DocSend,P15_api_integrations,yes,"Zapier, Salesforce",,Zapier integration with Dropbox DocSend,https://help.dropbox.com/docsend,2026-12-09
+DocSend,P16_custom_branding,yes,"subdomain, site URL, logo, brand color","Standard, Advanced, Advanced Data Rooms, and Enterprise",DocSend’s custom branding options enable you to customize your links and document viewer to add a personal touch and professional polish to your shared DocSend content.,https://help.dropbox.com/account-settings/dropbox-docsend-custom-branding,2026-12-09
+Drooms,P01_qa_workflow,yes,,"Business, Enterprise","With Drooms, the Q&A workflow is fully integrated into the platform, allowing questions to be raised, assigned, approved, and answered securely within the data room.",https://drooms.com/faq/,2026-12-09
+Drooms,P02_audit_log,yes,,"Professional, Business, Enterprise","Choose from more than twelve reports to track every user action, visualise time spent on your documents and export the report to Excel.",https://drooms.com/pricing-hub/,2026-12-09
+Drooms,P03_sso,yes,SSO (Single Sign-On),Paid add-on on Business and Enterprise; not included on Starter and Professional,SSO (Single Sign-On) Access all Drooms products with a single login-ID and password.,https://drooms.com/pricing-hub/,2026-12-09
+Drooms,P04_two_factor,yes,security code via SMS,"Business, Enterprise",Add an additional level of security to access your data room using a security code sent via SMS.,https://drooms.com/pricing-hub/,2026-12-09
+Drooms,P05_esignature,not_stated,,,,,2026-12-09
+Drooms,P06_ai_features,yes,AI Assistant,"Professional, Business, Enterprise",Ask the AI Assistant questions across up to 20 documents simultaneously and get instant answers.,https://drooms.com/pricing-hub/,2026-12-09
+Drooms,P07_redaction,yes,,Starter and Professional limited to 20 pages; Business and Enterprise included,Our built-in redaction feature allows you to protect sensitive information without the need to run third-party software.,https://drooms.com/pricing-hub/,2026-12-09
+Drooms,P08_bulk_upload_index,yes,,all plans,Boost efficiency by quickly building your data room structure with batch uploads and automatic assignments of documents.,https://drooms.com/pricing-hub/,2026-12-09
+Drooms,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Drooms,P10_view_only,yes,,all plans,"Set user permissions right down to the document level to edit, view, print and save.",https://drooms.com/pricing-hub/,2026-12-09
+Drooms,P11_certifications,yes,"ISO 27001:2022, ISO 27018:2020",,We are also ISO 27001:2022 and ISO 27018:2020 certified and committed to continuously improving security and meeting all necessary regulations.,https://drooms.com/drooms-security/,2026-12-09
+Drooms,P12_data_residency,yes,Switzerland and Germany,,"Our privately owned, georedundant servers and data storage facilities in Switzerland and Germany offer maximum security and GDPR compliance, without third-party interference.",https://drooms.com/faq/,2026-12-09
+Drooms,P13_free_trial,not_stated,,,,,2026-12-09
+Drooms,P14_support,yes,"24/7/365; chat, email",all plans,Contact our team of experts via chat or email 24/7/365 in your native language.,https://drooms.com/pricing-hub/,2026-12-09
+Drooms,P15_api_integrations,not_stated,,,,,2026-12-09
+Drooms,P16_custom_branding,yes,company logo,Branding on all plans; 'Branding +' is a paid add-on on Business and Enterprise,Personalise projects with your company logo for an added touch of professionalism.,https://drooms.com/pricing-hub/,2026-12-09
+EthosData,P01_qa_workflow,yes,,,"Buyers submit questions inside the system. Questions are assigned, responses logged and timestamped.",https://www.ethosdata.com/due-diligence-data-room/,2026-12-09
+EthosData,P02_audit_log,yes,,,"Logs every view, download, and timestamp automatically across all users and sessions.",https://www.ethosdata.com/due-diligence-data-room/,2026-12-09
+EthosData,P03_sso,yes,,Enterprise,Single sign-on integration and an API integration add-on are both available on this tier once your requirements are confirmed with an Ideals specialist.,https://www.ethosdata.com/dataroom-pricing/,2026-12-09
+EthosData,P04_two_factor,yes,,,Two-factor authentication: Add an additional identity-verification step before participants can access the data room.,https://www.ethosdata.com/,2026-12-09
+EthosData,P05_esignature,yes,,Core and above,"The plan includes AI-powered redaction, eSignature, document versioning, a due diligence checklist, custom terms of access, standard Q&A management, and 24/7 multilingual support in more than 50 languages.",https://www.ethosdata.com/dataroom-pricing/,2026-12-09
+EthosData,P06_ai_features,yes,AI-powered redaction; AI chat with documents,AI-powered redaction from Core; AI chat with documents from Premier,"The plan adds advanced security settings, AI chat with documents, document translation, custom reporting on request, and a dedicated Premier service team.",https://www.ethosdata.com/dataroom-pricing/,2026-12-09
+EthosData,P07_redaction,yes,,Core and above,"The plan includes AI-powered redaction, eSignature, document versioning, a due diligence checklist, custom terms of access, standard Q&A management, and 24/7 multilingual support in more than 50 languages.",https://www.ethosdata.com/dataroom-pricing/,2026-12-09
+EthosData,P08_bulk_upload_index,yes,,,Bulk upload preserving your full folder structure,https://www.ethosdata.com/due-diligence-data-room/,2026-12-09
+EthosData,P09_screenshot_protection,yes,,,"Download, print, and screenshot restrictions per user",https://www.ethosdata.com/due-diligence-data-room/,2026-12-09
+EthosData,P10_view_only,yes,,,"Set granular permissions per user. Restrict downloads, printing, or viewing per document.",https://www.ethosdata.com/due-diligence-data-room/,2026-12-09
+EthosData,P11_certifications,not_stated,,,,https://www.ethosdata.com/dataroom-pricing/,2026-12-09
+EthosData,P12_data_residency,not_stated,,,,,2026-12-09
+EthosData,P13_free_trial,yes,,,Yes. A free trial with full functionality is available and does not require an initial payment.,https://www.ethosdata.com/dataroom-pricing/,2026-12-09
+EthosData,P14_support,yes,"all time zones; phone, email, live chat",,"Our global support team is available across all time zones via phone, email, and live chat to ensure uninterrupted use of your virtual data room.",https://www.ethosdata.com/,2026-12-09
+EthosData,P15_api_integrations,yes,API integration add-on,Enterprise,Single sign-on integration and an API integration add-on are both available on this tier once your requirements are confirmed with an Ideals specialist.,https://www.ethosdata.com/dataroom-pricing/,2026-12-09
+EthosData,P16_custom_branding,not_stated,,,,,2026-12-09
+Firmex,P01_qa_workflow,yes,,,"Streamline questions and answers with a purpose-built tool that lets you manage, route, and address multiple questions quickly.",https://www.firmex.com/virtual-data-room/,2026-12-09
+Firmex,P02_audit_log,yes,,,All communication with users and all data room activity are recorded in a full audit trail.,https://www.firmex.com/virtual-data-room/,2026-12-09
+Firmex,P03_sso,yes,,,Enable SSO to integrate a data room login with an existing identity provider for maximized user security.,https://www.firmex.com/virtual-data-room/security/,2026-12-09
+Firmex,P04_two_factor,yes,multi-factor authentication; password plus one-time pin (OTP),,"Reduce the risk of password theft by requiring users and administrators to login with two factors, such as a password plus a unique one-time pin (OTP).",https://www.firmex.com/virtual-data-room/security/,2026-12-09
+Firmex,P05_esignature,not_stated,,,,,2026-12-09
+Firmex,P06_ai_features,not_stated,,,,,2026-12-09
+Firmex,P07_redaction,yes,,,Reduce risk during diligence by redacting personally identifiable information on documents directly in the data room.,https://www.firmex.com/virtual-data-room/,2026-12-09
+Firmex,P08_bulk_upload_index,yes,,,Simply drag and drop up to 50 GB files or add them via Email In. Stay organized with automatic indexing.,https://www.firmex.com/virtual-data-room/,2026-12-09
+Firmex,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Firmex,P10_view_only,yes,,,"Disable the save, print, copy, and share actions",https://www.firmex.com/virtual-data-room/security/,2026-12-09
+Firmex,P11_certifications,yes,"HIPAA, SOC 2",,"The Firmex VDR also has several internationally recognized security certifications, including HIPAA and SOC 2.",https://www.firmex.com/virtual-data-room/,2026-12-09
+Firmex,P12_data_residency,yes,"Canada, the United States, the European Union (Germany)",,"With storage locations in Canada, the United States, and the European Union (Germany), you have the option to choose where your data room documents reside.",https://www.firmex.com/virtual-data-room/,2026-12-09
+Firmex,P13_free_trial,yes,,,"Contact our team for a live one-on-one demo, free trial, and pricing information.",https://www.firmex.com/virtual-data-room/,2026-12-09
+Firmex,P14_support,yes,24/7/365,,"Firmex support is available 24/7/365, including weekends and holidays.",https://www.firmex.com/virtual-data-room/,2026-12-09
+Firmex,P15_api_integrations,not_stated,,,,,2026-12-09
+Firmex,P16_custom_branding,yes,,,custom branding to make the site your own,https://www.firmex.com/virtual-data-room/,2026-12-09
+FirmRoom,P01_qa_workflow,not_stated,,,,,2026-12-09
+FirmRoom,P02_audit_log,yes,,,Track activity in your secure data room with audit trail reporting.,https://firmroom.com/security,2026-12-09
+FirmRoom,P03_sso,not_stated,,,,,2026-12-09
+FirmRoom,P04_two_factor,yes,,,Two-Factor Authentication (2FA) Adds an extra layer of protection to keep every account and workflow secure.,https://firmroom.com/,2026-12-09
+FirmRoom,P05_esignature,not_stated,,,,,2026-12-09
+FirmRoom,P06_ai_features,yes,FirmRoom MCP,,"FirmRoom MCP connects your data rooms to the AI tools your team already uses, including Claude, ChatGPT, Microsoft Copilot, Gemini, Manus and Harvey.",https://firmroom.com/,2026-12-09
+FirmRoom,P07_redaction,yes,Basic redaction,,Basic redaction Hide sensitive information instantly,https://firmroom.com/pricing,2026-12-09
+FirmRoom,P08_bulk_upload_index,yes,,,Bulk Upload & Drag & Drop Import entire folder structures in few clicks,https://firmroom.com/,2026-12-09
+FirmRoom,P09_screenshot_protection,not_stated,,,,,2026-12-09
+FirmRoom,P10_view_only,yes,,,"For sensitive documents, use view-only permissions so no unauthorized changes can be made.",https://firmroom.com/security,2026-12-09
+FirmRoom,P11_certifications,yes,SOC 2 Certified,,SOC 2 Certified Audited for strict data handling and system reliability.,https://firmroom.com/,2026-12-09
+FirmRoom,P12_data_residency,not_stated,,,,,2026-12-09
+FirmRoom,P13_free_trial,yes,14 days,,Experience all features free for 14 days,https://firmroom.com/pricing,2026-12-09
+FirmRoom,P14_support,yes,"24/7; message, call, email",,"24/7 Service and Support If you need us, we’re here. Message, call and email us whenever you need assistance.",https://firmroom.com/virtual-data-room,2026-12-09
+FirmRoom,P15_api_integrations,yes,"Claude, ChatGPT, Microsoft Copilot, Gemini, Manus, Harvey (via FirmRoom MCP)",,"FirmRoom MCP connects your data rooms to the AI tools your team already uses, including Claude, ChatGPT, Microsoft Copilot, Gemini, Manus and Harvey.",https://firmroom.com/,2026-12-09
+FirmRoom,P16_custom_branding,not_stated,,,,,2026-12-09
+FORDATA,P01_qa_workflow,yes,,"pricing page lists 'Q&A module for investors communication with investors' under BUSINESS; the LITE cart lists 'Q&A module' as an extra feature at € 60,00 a month","Thanks to built-in Q&A module easily manage a large number of questions from potential partners, investors",https://fordatagroup.com/virtual-data-room/,2026-12-09
+FORDATA,P02_audit_log,yes,,,"Detailed access history: who viewed, downloaded, or printed each document",https://fordatagroup.com/security/,2026-12-09
+FORDATA,P03_sso,yes,Microsoft Entra ID,available as part of a premium package,Single Sign-On (SSO) via Microsoft Entra ID — available as part of a premium package,https://fordatagroup.com/security/,2026-12-09
+FORDATA,P04_two_factor,yes,,"pricing page lists '2FA via app, email, or SMS (add-on)' under BUSINESS","Two-factor authentication (2FA) using SMS, email, or an authenticator app",https://fordatagroup.com/security/,2026-12-09
+FORDATA,P05_esignature,not_stated,,,,,2026-12-09
+FORDATA,P06_ai_features,yes,"AI Redaction tool, AI Translations","pricing page lists 'AI-powered redaction (add-on)' and 'AI document translation: side-by-side view, 59 languages (add-on)' under BUSINESS",AI-Powered Redaction tool is available in Fordata VDR.,https://fordatagroup.com/virtual-data-room/,2026-12-09
+FORDATA,P07_redaction,yes,,pricing page lists 'Basic redaction tool' and 'AI-powered redaction (add-on)' under BUSINESS,Use our powerful AI Redaction tool to increase accuracy up to 90% compared to manual work.,https://fordatagroup.com/virtual-data-room/,2026-12-09
+FORDATA,P08_bulk_upload_index,yes,,listed under 'Key LITE features',One-click full structure upload Auto-numbering of documents & folders,https://fordatagroup.com/pricing/,2026-12-09
+FORDATA,P09_screenshot_protection,yes,,listed under 'Key LITE features',Print screen lock,https://fordatagroup.com/pricing/,2026-12-09
+FORDATA,P10_view_only,yes,,listed under 'Key LITE features',"Three-level file permissions (view, save, print restrictions) Read-only access",https://fordatagroup.com/pricing/,2026-12-09
+FORDATA,P11_certifications,yes,"ISO/IEC 27001:2022, ISO 9001",,Fordata has held ISO/IEC 27001 certification for information security management since 2011,https://fordatagroup.com/security/,2026-12-09
+FORDATA,P12_data_residency,yes,European Union,,Both our primary and backup infrastructure are located within the European Union.,https://fordatagroup.com/security/,2026-12-09
+FORDATA,P13_free_trial,yes,14 days,,Your first 14 days are free of charge.,https://fordatagroup.com/pricing/,2026-12-09
+FORDATA,P14_support,yes,24/7/365,pricing page: LITE 'Technical support for users'; BUSINESS and ENTERPRISE (PRO) 'Dedicated 24/7 support',Did you know we’re available for you 24/7/365?,https://fordatagroup.com/fordata-competitive-advantage-customer-support/,2026-12-09
+FORDATA,P15_api_integrations,not_stated,,,,,2026-12-09
+FORDATA,P16_custom_branding,yes,,"LITE cart: extra feature at € 30,00 a month; pricing page lists 'Full system customization' and 'Dedicated VDR name & link' under BUSINESS","Dedicated name and link to the VDR and custom VDR branding (interface, watermarks, NDA page)",https://fordatagroup.com/cart/,2026-12-09
+HelpRange,P01_qa_workflow,yes,,Deal and up,"On Deal and up you also get Q&A and request lists – categories, assignees, approval before an answer goes out, publishing answers as FAQ, export.",https://www.helprange.com/faq,2026-12-09
+HelpRange,P02_audit_log,yes,,pricing page: 'Audit log CSV export with people and IP addresses Firm only',"Settings → More → Audit (administrators only) lists sign-ins and failed sign-ins, documents added, moved, renamed and deleted, deleted folders, data rooms and guests, changes to sharing and protection settings, roles and access, and exports",https://www.helprange.com/faq,2026-12-09
+HelpRange,P03_sso,yes,SAML 2.0 and OpenID Connect,Firm plan and the Deal Room Pass,Single sign-on (SSO) – SAML 2.0 and OpenID Connect,https://www.helprange.com/pricing,2026-12-09
+HelpRange,P04_two_factor,yes,,every plan,"Yes, on every plan. Turn on codes from an authenticator app (Google Authenticator, 1Password, Authy and others) under Security, or sign in with your Google account.",https://www.helprange.com/faq,2026-12-09
+HelpRange,P05_esignature,yes,,Pro and higher plans and in the free trial,"Upload a PDF and add the signers – in a set order if you want – and reviewers. Each signer confirms a one-time code from their e-mail, agrees to sign electronically and signs on a phone or computer, without an account.",https://www.helprange.com/faq,2026-12-09
+HelpRange,P06_ai_features,yes,"Ask AI document question answering, AI summaries, automatic redaction (AI)","Pro, Deal and Firm plans","The reader types a question and the AI answers only from that document, citing the page – in the language of the question.",https://www.helprange.com/faq,2026-12-09
+HelpRange,P07_redaction,yes,,"Part of Deal ($87 per team a month), Firm and the Deal Room Pass","HelpRange scans every document in a folder or data room for personal and financial data, you review the hits, and the text is removed from the file – not just covered.",https://www.helprange.com/feature-automatic-redaction,2026-12-09
+HelpRange,P08_bulk_upload_index,yes,,,Create a room and upload your folders – the index is numbered for you.,https://www.helprange.com/feature-virtual-data-room,2026-12-09
+HelpRange,P09_screenshot_protection,yes,,Screenshot mask and watermark: in Pro,"on phones and tablets HelpRange blocks screenshots – the document opens only in our app for iPhone, iPad and Android.",https://www.helprange.com/feature-documents-screenshot-prevention,2026-12-09
+HelpRange,P10_view_only,yes,,,Turn off “Allow download & print” and readers can only view the document in the HelpRange viewer – there is no file to save or print.,https://www.helprange.com/faq,2026-12-09
+HelpRange,P11_certifications,no,,,Do you have SOC 2 or ISO 27001? Not yet.,https://www.helprange.com/security,2026-12-09
+HelpRange,P12_data_residency,yes,"Frankfurt, Germany (AWS)",,"New uploads are stored in Amazon Web Services in Frankfurt, Germany.",https://www.helprange.com/faq,2026-12-09
+HelpRange,P13_free_trial,yes,14 days with a data room (at most 30 days); 3 days for links only,,"The trial lasts 14 days when you use a data room – it never ends sooner than 3 days after your first guest opens a document, at most 30 days – and 3 days for links only.",https://www.helprange.com/faq,2026-12-09
+HelpRange,P14_support,not_stated,,,,,2026-12-09
+HelpRange,P15_api_integrations,yes,"REST API; HubSpot, Pipedrive, Close CRM, Attio, Copper, Freshsales, Zapier, Make, n8n, Slack, Google Drive, Dropbox",Pro and up,"HelpRange integrates natively with HubSpot, Pipedrive, Close CRM, Attio, Copper and Freshsales (one API key, Pro and up): document opens and accepted offers become notes on the contact.",https://www.helprange.com/integrations,2026-12-09
+HelpRange,P16_custom_branding,yes,,From Pro; custom domain on the Firm plan,"From Pro you can use your team brand and accent colour, and give each room its own logo – shown on the room’s pages and e-mails instead of the team logo.",https://www.helprange.com/faq,2026-12-09
+iDeals,P01_qa_workflow,yes,,pricing page: 'Core plan includes: ... Standard Q&A management'; the comparison table shows 'Customizable Q&A workflows' with Advanced on two plans,"Assign questions Route questions to experts manually or automatically, based on categories",https://www.idealsvdr.com/streamlined-qa/,2026-12-09
+iDeals,P02_audit_log,yes,,,Comprehensive immutable audit trails Review every action for any user in the data room to the second,https://www.idealsvdr.com/virtual-data-room-security/,2026-12-09
+iDeals,P03_sso,yes,"SAML 2.0; Okta, Entra ID, Google Workspace",,Single sign-on Seamless identity management – one secure login gives access to all your projects,https://www.idealsvdr.com/virtual-data-room-security/,2026-12-09
+iDeals,P04_two_factor,yes,,,Two-factor verification Use a one-time code sent to a phone or generated by an authenticator app,https://www.idealsvdr.com/virtual-data-room-security/,2026-12-09
+iDeals,P05_esignature,yes,,pricing page: 'Core plan includes: ... eSignature',Electronic signature Sign and close deals within the data room,https://www.idealsvdr.com/virtual-data-room-pricing/,2026-12-09
+iDeals,P06_ai_features,yes,"AI-powered redaction, AI document search, MCP connector (Claude, Copilot)",,Our AI features run in the same certified environment as the rest of the Ideals platform.,https://www.idealsvdr.com/virtual-data-room-security/,2026-12-09
+iDeals,P07_redaction,yes,,pricing page: 'Core plan includes: ... AI-powered redaction',Intelligent redaction Use advanced AI assistance to streamline redaction and protect sensitive data before sharing documents with third parties,https://www.idealsvdr.com/virtual-data-room-security/,2026-12-09
+iDeals,P08_bulk_upload_index,yes,,,Upload documents in bulk at an unmatched speed of 1 GB in 25 seconds,https://www.idealsvdr.com/document-management/,2026-12-09
+iDeals,P09_screenshot_protection,yes,,,"Fence view Partially conceal documents to prevent security breaches through screen printing, screen capture or unauthorized viewing",https://www.idealsvdr.com/virtual-data-room-security/,2026-12-09
+iDeals,P10_view_only,not_stated,,,,,2026-12-09
+iDeals,P11_certifications,not_stated,,,,https://www.idealsvdr.com/virtual-data-room-pricing/,2026-12-09
+iDeals,P12_data_residency,yes,choice of location; 'Ideals data centers in 12 regions' (pricing table),,"Select your preferred data storage location – across multiple locations in Europe, Asia, Oceania, North and South America – to meet compliance needs and ensure optimal performance",https://www.idealsvdr.com/virtual-data-room-security/,2026-12-09
+iDeals,P13_free_trial,yes,length not stated,,Start free trial No initial payments needed. Full functionality.,https://www.idealsvdr.com/virtual-data-room-pricing/,2026-12-09
+iDeals,P14_support,yes,"24/7/365; email, live chat and phone","pricing table: Core '24/7 email, chat & phone'; Premier and Enterprise 'Premier: 24/7 email, chat & phone'","Enjoy 24/7/365 support in 10+ languages, live chat with 30 sec response, and comprehensive resources",https://www.idealsvdr.com/support/,2026-12-09
+iDeals,P15_api_integrations,yes,"API; n8n, Zapier, Microsoft SharePoint, Microsoft OneDrive, Okta, Entra ID, Google Workspace, Claude, ChatGPT, Microsoft Copilot",pricing table: 'API integration add-on Upon request Upon request',Ideals API Build tailored automations between Ideals and your team’s internal systems,https://www.idealsvdr.com/integrations/,2026-12-09
+iDeals,P16_custom_branding,yes,,"pricing table cells read 'Standard Advanced Full' across Core, Premier, Enterprise",Custom branding (corporate identity),https://www.idealsvdr.com/virtual-data-room-pricing/,2026-12-09
+Imprima,P01_qa_workflow,yes,,,Imprima’s Q&A module is designed to manage high volumes of buyer–seller questions efficiently within the Virtual Data Room.,https://www.imprima.com/virtual-data-room,2026-12-09
+Imprima,P02_audit_log,yes,,,Full Audit Trail 100% auditable trail for compliance on all user and administrator actions.,https://www.imprima.com/virtual-data-room/white-label-vdr,2026-12-09
+Imprima,P03_sso,yes,,,"When using an Imprima VDR, you can easily set up Single Sign On (SSO).",https://www.imprima.com/virtual-data-room/api-integration,2026-12-09
+Imprima,P04_two_factor,yes,,,"Imprima's 2-factor authentication – the most up to date and secure solution, driven by an Authenticator app.",https://www.imprima.com/virtual-data-room/security,2026-12-09
+Imprima,P05_esignature,not_stated,,,,,2026-12-09
+Imprima,P06_ai_features,yes,"Smart Index, Smart Redaction, Smart Summaries, Smart Review, Smart Translation, Smart Q&A",,Imprima VDR is enhanced with an in-built AI-powered VDR indexing and automated GDPR redaction tools,https://www.imprima.com/virtual-data-room,2026-12-09
+Imprima,P07_redaction,yes,,,It accurately identifies and redacts Personally Identifiable Information (PII) across documents in multiple languages,https://www.imprima.com/virtual-data-room/smart-redaction,2026-12-09
+Imprima,P08_bulk_upload_index,yes,,,Build your Data Room in minutes: simply Drag & Drop files and folders from your desktop into the VDR.,https://www.imprima.com/virtual-data-room,2026-12-09
+Imprima,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Imprima,P10_view_only,not_stated,,,,,2026-12-09
+Imprima,P11_certifications,yes,ISO 27001:2022,,Imprima’s Information Security and ISO 27001 certification covers our entire business.,https://www.imprima.com/virtual-data-room/security,2026-12-09
+Imprima,P12_data_residency,yes,European facilities ('EU-based data hosting'),,"At Imprima we host data in highly secure and accredited European facilites, ensuring compliance with GDPR regulations.",https://www.imprima.com/virtual-data-room/security,2026-12-09
+Imprima,P13_free_trial,yes,length not stated,,start free trial,https://www.imprima.com/virtual-data-room/smart-redaction,2026-12-09
+Imprima,P14_support,yes,24/7 support desk,,Always available: 24/7 support desk with assistance in your local language.,https://www.imprima.com/virtual-data-room,2026-12-09
+Imprima,P15_api_integrations,yes,API; SharePoint link,,Of course we provide an API which you can use to integrate the Imprima VDR with your document system.,https://www.imprima.com/virtual-data-room/api-integration,2026-12-09
+Imprima,P16_custom_branding,yes,,,VDR Branding Market your firm with a branded VDR while marketing your real estate portfolio.,https://www.imprima.com/virtual-data-room/white-label-vdr,2026-12-09
+Intralinks,P01_qa_workflow,yes,,,Leverage our powerful Q&A to bulk import questions while easily controlling priority and access levels,https://www.intralinks.com/products/virtual-data-room,2026-12-09
+Intralinks,P02_audit_log,yes,,,"Full audit trails of all user activity, with appropriate contexts for both regulatory inquiries and physical audits",https://www.intralinks.com/why-intralinks/security-trust,2026-12-09
+Intralinks,P03_sso,yes,,,"Risk-based, data-driven multifactor authentication (MFA) engine with channel-driven single sign-on (SSO)",https://www.intralinks.com/why-intralinks/security-trust,2026-12-09
+Intralinks,P04_two_factor,yes,,,"Risk-based, data-driven multifactor authentication (MFA) engine with channel-driven single sign-on (SSO)",https://www.intralinks.com/why-intralinks/security-trust,2026-12-09
+Intralinks,P05_esignature,not_stated,,,,,2026-12-09
+Intralinks,P06_ai_features,yes,"AI-powered PII and document redaction, DealCentre AI",,"Save time, money and maintain deal value with AI-assisted tools, preconfigured workflows and real-time insights",https://www.intralinks.com/products/virtual-data-room,2026-12-09
+Intralinks,P07_redaction,yes,,,Reduce risk with AI-powered PII and document redaction,https://www.intralinks.com/products/virtual-data-room,2026-12-09
+Intralinks,P08_bulk_upload_index,not_stated,,,,,2026-12-09
+Intralinks,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Intralinks,P10_view_only,not_stated,,,,,2026-12-09
+Intralinks,P11_certifications,yes,"ISO 27701, ISO 27001, AICPA SOC 1, AICPA SOC 2, AICPA SOC 3, ENS (ALTA)",,First VDR provider to achieve ISO 27701 certification —the highest standard in data privacy,https://www.intralinks.com/why-intralinks/security-trust,2026-12-09
+Intralinks,P12_data_residency,yes,in-region data storage and processing; regions not listed on the pages read,,Flexible architecture that enables in-region data storage and processing,https://www.intralinks.com/why-intralinks/security-trust,2026-12-09
+Intralinks,P13_free_trial,not_stated,,,,,2026-12-09
+Intralinks,P14_support,yes,24/7/365 in over 140 languages,,Get 24/7/365 support in over 140 languages through a single point of contact who knows your markets,https://www.intralinks.com/products/virtual-data-room,2026-12-09
+Intralinks,P15_api_integrations,yes,Intralinks APIs (Swagger documentation portal); CRM sync,,"Simplify access, integration, controls and publishing with Intralinks APIs.",https://www.intralinks.com/why-intralinks/apis-deployment,2026-12-09
+Intralinks,P16_custom_branding,not_stated,,,,,2026-12-09
+Locklizard,P01_qa_workflow,not_stated,,,,,2026-12-09
+Locklizard,P02_audit_log,yes,,the PDF tracking page ties tracking of opens and prints to Safeguard Enterprise,Log use for proof of when documents are viewed and printed,https://www.locklizard.com/secure-data-room/,2026-12-09
+Locklizard,P03_sso,not_stated,,,,,2026-12-09
+Locklizard,P04_two_factor,not_stated,,,,,2026-12-09
+Locklizard,P05_esignature,not_stated,,,,,2026-12-09
+Locklizard,P06_ai_features,not_stated,,,,,2026-12-09
+Locklizard,P07_redaction,not_stated,,,,,2026-12-09
+Locklizard,P08_bulk_upload_index,not_stated,,,,,2026-12-09
+Locklizard,P09_screenshot_protection,yes,,,Block screenshots – stops users from taking high-quality screen grabs using screen grabbing tools.,https://www.locklizard.com/secure-data-room/,2026-12-09
+Locklizard,P10_view_only,yes,,,Disable printing (or limit the number of prints).,https://www.locklizard.com/secure-data-room/,2026-12-09
+Locklizard,P11_certifications,not_stated,,,,,2026-12-09
+Locklizard,P12_data_residency,not_stated,,,,,2026-12-09
+Locklizard,P13_free_trial,yes,10 days,,Try our PDF DRM products free for 10 days,https://www.locklizard.com/drm-evals/,2026-12-09
+Locklizard,P14_support,yes,"Monday to Friday, 09:00 to 22:00 UK time; email",,"Support hours: Monday to Friday inclusive: UK, London GMT 09:00 – 22:00",https://www.locklizard.com/secure-data-room/,2026-12-09
+Locklizard,P15_api_integrations,yes,"Ecommerce API, Command Line",product add-ons,Ecommerce integration allows for full automation between your web sales process (payment system) and the issuing of licenses and document access.,https://www.locklizard.com/product-add-ons/,2026-12-09
+Locklizard,P16_custom_branding,yes,,product add-on ('Viewer own branding' on the purchase page); the Enterprise page says 'additional fee',Publishers can substitute their own branding/logo in place of the Locklizard logo displayed in the top right hand corner of the Windows Secure PDF Viewer toolbar and on the Web Viewer Dashboard and login screen.,https://www.locklizard.com/product-add-ons/,2026-12-09
+Mage,P01_qa_workflow,no,,,"There is no counterparty Q&A module, the buyer-and-seller question workflow that bankers administer a sell-side process on; Ask Mage answers from the room's documents for members only and guests never see it.",https://magelegal.com/llms-full.txt,2026-12-09
+Mage,P02_audit_log,not_stated,,,,,2026-12-09
+Mage,P03_sso,not_stated,,,,,2026-12-09
+Mage,P04_two_factor,not_stated,,,,,2026-12-09
+Mage,P05_esignature,not_stated,,,,,2026-12-09
+Mage,P06_ai_features,not_stated,,,,,2026-12-09
+Mage,P07_redaction,no,,,Mage has no redaction feature.,https://magelegal.com/llms-full.txt,2026-12-09
+Mage,P08_bulk_upload_index,yes,,,"Drop in files, whole folders, or a zip export from another data room. Mage unpacks archives, reads each document, and files everything into diligence folders with a numbered index your counsel will recognize.",https://magelegal.com/dataroom,2026-12-09
+Mage,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Mage,P10_view_only,yes,,,"Invitations mint one personalized link per recipient, scoped to the room, a folder, or one document, view-only by default, with printing gated separately from download.",https://magelegal.com/blog/what-is-a-virtual-data-room,2026-12-09
+Mage,P11_certifications,yes,SOC 2 Type II,,Mage is SOC 2 Type II certified.,https://magelegal.com/dataroom,2026-12-09
+Mage,P12_data_residency,not_stated,,,,,2026-12-09
+Mage,P13_free_trial,not_stated,,,,,2026-12-09
+Mage,P14_support,not_stated,,,,,2026-12-09
+Mage,P15_api_integrations,yes,"CLI, MCP server and API keys; Google Drive, Microsoft OneDrive, Dropbox, Box, Common Paper, DocSend import",,"Connect Google Drive, Microsoft OneDrive, Dropbox, or Box and choose a folder.",https://magelegal.com/dataroom,2026-12-09
+Mage,P16_custom_branding,not_stated,,,,,2026-12-09
+Onehub,P01_qa_workflow,not_stated,,,,,2026-12-09
+Onehub,P02_audit_log,yes,,"Audit Trails is listed under Advanced, Data Room Edition and Enterprise Edition on the pricing page, not under Standard",See exactly who has accessed your content and when. Export all activity events to analyze in Excel or other tools.,https://www.onehub.com/features-index,2026-12-09
+Onehub,P03_sso,not_stated,,,,,2026-12-09
+Onehub,P04_two_factor,yes,,"Enforce Two-Factor Authentication is listed under Advanced, Data Room Edition and Enterprise Edition on the pricing page",Add an extra layer of security to accounts by requiring a unique code from a verified device be inputted at sign in.,https://www.onehub.com/features-index,2026-12-09
+Onehub,P05_esignature,yes,DocuSign integration,"DocuSign Integration is listed under Advanced, Data Room Edition and Enterprise Edition on the pricing page",Onehub connects you directly to DocuSign so you can easily send documents saved in your Workspaces out for e-signature.,https://www.onehub.com/features-index,2026-12-09
+Onehub,P06_ai_features,not_stated,,,,,2026-12-09
+Onehub,P07_redaction,not_stated,,,,,2026-12-09
+Onehub,P08_bulk_upload_index,yes,,Automatic Indexing is listed under Data Room Edition and Enterprise Edition on the pricing page,Add numerical indexing to every folder and file in your Workspace to create simple references to complex file structures for due diligence.,https://www.onehub.com/features-index,2026-12-09
+Onehub,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Onehub,P10_view_only,yes,,,"Assign narrowly defined roles as needed, limiting access to your files with strict permissions such as Downloader, Printer, and Viewer.",https://www.onehub.com/features-index,2026-12-09
+Onehub,P11_certifications,not_stated,,,,,2026-12-09
+Onehub,P12_data_residency,not_stated,,,,,2026-12-09
+Onehub,P13_free_trial,yes,14 days,"shown under Standard, Advanced and Data Room Edition",start a 14-day free trial,https://www.onehub.com/pricing,2026-12-09
+Onehub,P14_support,yes,24/7 by phone and email,,contact the Onehub support team 24/7 via phone at (877) 644-7774 or via email at,https://www.onehub.com/pricing,2026-12-09
+Onehub,P15_api_integrations,yes,"REST API; DocuSign, Microsoft Office Online, Google Drive",,The Onehub API enables developers to access data from the Onehub Service on behalf of a client.,https://developer.onehub.com/,2026-12-09
+Onehub,P16_custom_branding,yes,,"Custom Branding on every plan; Custom Domain & White Label: Not available on Standard, $100 per month add-on on Advanced, No additional cost on Data Room Edition and Enterprise Edition",Upload your company logo and pair it with a custom color to create a truly branded experience.,https://www.onehub.com/features-index,2026-12-09
+ONLYOFFICE,P01_qa_workflow,not_stated,,,,,2026-12-09
+ONLYOFFICE,P02_audit_log,yes,,,"Audit reports can be generated and exported, including in Virtual Data Rooms for compliance workflows.",https://www.onlyoffice.com/security,2026-12-09
+ONLYOFFICE,P03_sso,yes,"SAML; AD FS, OneLogin, Shibboleth, Authentik",,"Rooms supports SAML-based SSO and integrates with identity providers such as AD FS, OneLogin, Shibboleth, and Authentik.",https://www.onlyoffice.com/rooms,2026-12-09
+ONLYOFFICE,P04_two_factor,yes,authenticator apps,,This section allows you to turn on two-factor authentication with authenticator apps for more secure access.,https://helpcenter.onlyoffice.com/docspace/configuration/configuring-workspace-settings/docspace-security-settings,2026-12-09
+ONLYOFFICE,P05_esignature,not_stated,,,,,2026-12-09
+ONLYOFFICE,P06_ai_features,yes,Summarize large document sets; Extract key insights from confidential files; Search across structured data rooms; Automate document preparation and organization,,"With ONLYOFFICE AI tools, MCP capabilities, and support for multiple AI providers, you can choose the model that fits your security, compliance, and performance requirements including cloud-based and self-hosted options.",https://www.onlyoffice.com/virtual-data-rooms,2026-12-09
+ONLYOFFICE,P07_redaction,not_stated,,,,,2026-12-09
+ONLYOFFICE,P08_bulk_upload_index,yes,automatic indexing by serial number; Upload files / Upload folder,,Enable automatic indexing to index files and folders by serial number.,https://helpcenter.onlyoffice.com/docspace/administration/managing-rooms/docspace-virtual-data-rooms,2026-12-09
+ONLYOFFICE,P09_screenshot_protection,not_stated,,,,,2026-12-09
+ONLYOFFICE,P10_view_only,yes,,,"You can restrict viewing, editing, downloading, copying, and set time-based access limits.",https://www.onlyoffice.com/virtual-data-rooms,2026-12-09
+ONLYOFFICE,P11_certifications,not_stated,,,,,2026-12-09
+ONLYOFFICE,P12_data_residency,not_stated,,,,,2026-12-09
+ONLYOFFICE,P13_free_trial,not_stated,,,,,2026-12-09
+ONLYOFFICE,P14_support,yes,Community support; Email support; response time '48 business hours',Email support and the response time are marked for Business and above in the page script; Community support on every plan,Email support,https://www.onlyoffice.com/pricing,2026-12-09
+ONLYOFFICE,P15_api_integrations,yes,API; MCP server; plugins; connectors,,ONLYOFFICE Rooms can be integrated into third-party applications via API or embedded as a component.,https://www.onlyoffice.com/rooms,2026-12-09
+ONLYOFFICE,P16_custom_branding,yes,Branding; Custom domain name; 'Your branding & custom domain','Your branding & custom domain' is in the Business plan list in the page script,Custom domain name,https://www.onlyoffice.com/pricing,2026-12-09
+ONYX,P01_qa_workflow,yes,,,"Investors can drop questions directly on your documents, on specific pages, with full context. You get instant notifications. Turn common questions into a public FAQ to save yourself from answering the same thing 50 times.",https://onyxdataroom.com/assets/index-DMuVYsDe.js,2026-12-09
+ONYX,P02_audit_log,yes,,,Track every view and download,https://onyxdataroom.com/assets/index-DMuVYsDe.js,2026-12-09
+ONYX,P03_sso,not_stated,,,,,2026-12-09
+ONYX,P04_two_factor,not_stated,,,,,2026-12-09
+ONYX,P05_esignature,not_stated,,,,,2026-12-09
+ONYX,P06_ai_features,not_stated,,,,,2026-12-09
+ONYX,P07_redaction,not_stated,,,,,2026-12-09
+ONYX,P08_bulk_upload_index,yes,drag and drop of a folder structure; index numbering not stated,,Yes. Drag and drop your entire folder structure—ONYX keeps everything intact.,https://onyxdataroom.com/assets/index-DMuVYsDe.js,2026-12-09
+ONYX,P09_screenshot_protection,not_stated,,,,,2026-12-09
+ONYX,P10_view_only,yes,,,"Control who can view, download, or print your documents with granular access controls.",https://onyxdataroom.com/assets/index-DMuVYsDe.js,2026-12-09
+ONYX,P11_certifications,not_stated,,,,,2026-12-09
+ONYX,P12_data_residency,not_stated,,,,,2026-12-09
+ONYX,P13_free_trial,no,,,We only charge when you need more storage. No trials. No paywalls.,https://onyxdataroom.com/assets/index-DMuVYsDe.js,2026-12-09
+ONYX,P14_support,yes,"'real humans, not bots'; Priority support",Priority support is listed for Scale,"When you reach out, you'll get fast, thoughtful support from people who understand what a cap table is and why your data room matters.",https://onyxdataroom.com/assets/index-DMuVYsDe.js,2026-12-09
+ONYX,P15_api_integrations,not_stated,,,,,2026-12-09
+ONYX,P16_custom_branding,yes,"logo, colors",,Yes. Add your company logo and customize colors to match your brand.,https://onyxdataroom.com/assets/index-DMuVYsDe.js,2026-12-09
+Orangedox,P01_qa_workflow,not_stated,,,,,2026-12-09
+Orangedox,P02_audit_log,yes,,,"Your full audit trail is kept, including page-by-page viewing history, views and downloads, access requests, NDA acceptances and signing records.",https://www.orangedox.com/pricing,2026-12-09
+Orangedox,P03_sso,yes,"Google, Dropbox",,Login to Orangedox using your existing Google Drive or Dropbox account.,https://www.orangedox.com/pricing,2026-12-09
+Orangedox,P04_two_factor,not_stated,,,,,2026-12-09
+Orangedox,P05_esignature,yes,,'Document Signing' is listed on the Teams plan card,"Send Google Docs, Sheets, Slides, PDF, Word and PowerPoint files out for signature straight from your Google Drive or Dropbox.",https://www.orangedox.com/pricing,2026-12-09
+Orangedox,P06_ai_features,not_stated,,,,,2026-12-09
+Orangedox,P07_redaction,not_stated,,,,,2026-12-09
+Orangedox,P08_bulk_upload_index,not_stated,,,,,2026-12-09
+Orangedox,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Orangedox,P10_view_only,yes,,,"Enable view only access and prevent downloading, printing, or saving of your confidential documents.",https://www.orangedox.com/features/secure-sharing,2026-12-09
+Orangedox,P11_certifications,yes,CASA - AL1 Certified,,CASA - AL1 Certified Data protection with the Cloud Application Security Assessment (CASA) Assurance Level 1.,https://www.orangedox.com/security,2026-12-09
+Orangedox,P12_data_residency,not_stated,,,,,2026-12-09
+Orangedox,P13_free_trial,yes,14 days,,"Start a 14-day free trial, no credit card required.",https://www.orangedox.com/pricing,2026-12-09
+Orangedox,P14_support,yes,Help documentation; Email support; Onboarding support; Dedicated support rep; 'customer service 24 hours a day',Email support on any plan; 'Onboarding Support' on the Business and Teams cards; dedicated support rep for Teams plan customers,Reach the Orangedox support team directly by email on any plan.,https://www.orangedox.com/pricing,2026-12-09
+Orangedox,P15_api_integrations,yes,"Google Drive, Dropbox, Gmail (Google Workspace)",,We support a full integration with both Google Drive and Dropbox.,https://www.orangedox.com/features/secure-sharing,2026-12-09
+Orangedox,P16_custom_branding,yes,Remove Orangedox branding; Custom logo; Custom colours; Custom layout; Multiple branded viewers; Custom url for published files,'Custom Branding' on the Business and Teams cards (Starter card: 'No Custom Branding'); 'Multiple Branded Viewers' on Teams,Add your company logo to your data rooms and shared documents.,https://www.orangedox.com/pricing,2026-12-09
+PandaDoc,P01_qa_workflow,not_stated,,,,,2026-12-09
+PandaDoc,P02_audit_log,yes,,Rooms: Business and Enterprise,"Audit trail is a record of all actions performed in a room, including who performed an action, when it was performed, and what the action was.",https://support.pandadoc.com/en/articles/9714807-rooms-in-pandadoc-organize-and-collaborate-in-one-secure-space,2026-12-09
+PandaDoc,P03_sso,yes,"SAML 2.0; Okta, OneLogin, Microsoft AD FS",Enterprise plan; Business plan: available as a paid add-on ($20/month or $240/year per seat),"PandaDoc supports SSO via IdPs like Okta or OneLogin, using SAML 2.0 for secure, password-free, and fast access across domains.",https://support.pandadoc.com/en/articles/9715050-sso-implementation,2026-12-09
+PandaDoc,P04_two_factor,yes,authenticator app; SMS,"App authentication: all plans. SMS authentication: Starter, Business, and Enterprise plans",Enable 2FA on PandaDoc via app or SMS for added security.,https://support.pandadoc.com/en/articles/9715012-two-factor-authentication-2fa,2026-12-09
+PandaDoc,P05_esignature,yes,,,"If the participant is a signer on a document, they will see Sign now at the top of the page.",https://support.pandadoc.com/en/articles/9714807-rooms-in-pandadoc-organize-and-collaborate-in-one-secure-space,2026-12-09
+PandaDoc,P06_ai_features,yes,"AI Assistant: Search, Document Q&A","Starter, Business, and Enterprise","Ask it questions in plain language to find, understand, and organize your agreements",https://support.pandadoc.com/en/articles/11100873-pandadoc-ai-assistant,2026-12-09
+PandaDoc,P07_redaction,not_stated,,,,,2026-12-09
+PandaDoc,P08_bulk_upload_index,not_stated,,,,,2026-12-09
+PandaDoc,P09_screenshot_protection,not_stated,,,,,2026-12-09
+PandaDoc,P10_view_only,not_stated,,,,,2026-12-09
+PandaDoc,P11_certifications,yes,SOC 2 Type II certification; certified participation in the EU-U.S. Data Privacy Framework,,"It is backed by SOC 2 Type II certification, FIPS 186-5 cryptographic standards, and certified participation in the EU-U.S. Data Privacy Framework",https://support.pandadoc.com/en/articles/16640382-pandadoc-esignature-compliance,2026-12-09
+PandaDoc,P12_data_residency,yes,US servers; EU servers (pandadoc.eu accounts),,Key differences between EU server service versus US server,https://support.pandadoc.com/en/articles/9997637-pandadoc-eu-vs-us,2026-12-09
+PandaDoc,P13_free_trial,yes,14 days,,"From the moment you sign up, you can send up to 5 documents over the next 14 days.",https://support.pandadoc.com/en/articles/9715030-pandadoc-free-plan-guide,2026-12-09
+PandaDoc,P14_support,yes,support chat (Help > Contact Support),,Open the support chat in the lower-left corner and select Ask question.,https://support.pandadoc.com/en/articles/9715030-pandadoc-free-plan-guide,2026-12-09
+PandaDoc,P15_api_integrations,yes,"API; Webhooks; Zapier and Make; Salesforce, HubSpot, Dynamics365; Stripe","plan comparison lists API, Webhooks, Zapier and CRM integrations by plan","Only Salesforce, HubSpot, and Dynamics365 are supported on the EU servers",https://support.pandadoc.com/en/articles/9997637-pandadoc-eu-vs-us,2026-12-09
+PandaDoc,P16_custom_branding,yes,"room logo and description; workspace Branding (logo, brand colors)",Rooms: Business and Enterprise; Branding settings: Business and Enterprise plans,You can give the room a more personalized touch by uploading a logo image and adding a brief description to display in the room.,https://support.pandadoc.com/en/articles/9714807-rooms-in-pandadoc-organize-and-collaborate-in-one-secure-space,2026-12-09
+Papermark,P01_qa_workflow,yes,,,conversations are a feature in Papermark that allows viewers to ask questions about specific documents or the dataroom in general.,https://www.papermark.com/data-room-questions-and-answers,2026-12-09
+Papermark,P02_audit_log,yes,,,Export audit logs for compliance and reporting purposes,https://www.papermark.com/security,2026-12-09
+Papermark,P03_sso,yes,SAML,pricing comparison: 'Single Sign-On (SSO)' marked Enterprise,Enterprise single sign-on support with SAML for seamless and secure authentication.,https://www.papermark.com/security,2026-12-09
+Papermark,P04_two_factor,yes,,,2FA & SSO Advanced user security authentification,https://www.papermark.com/data-room,2026-12-09
+Papermark,P05_esignature,not_stated,,,,,2026-12-09
+Papermark,P06_ai_features,yes,"document question answering for visitors; AI room building; AI redaction; agents via MCP, API and CLI",,"Let investors and buyers ask your documents questions, build rooms in seconds, and run Papermark from Claude, ChatGPT or Perplexity.",https://www.papermark.com/ai,2026-12-09
+Papermark,P07_redaction,yes,manual and AI redaction,AI redaction is included on Data Rooms Premium,"Scan every page for personal data and your own custom terms, review each detection, and burn the accepted ones into a new version.",https://www.papermark.com/ai-redaction,2026-12-09
+Papermark,P08_bulk_upload_index,yes,Bulk upload; drag and drop; 'Files are automatically indexed for search',,Easy document upload with drag and drop,https://www.papermark.com/data-room,2026-12-09
+Papermark,P09_screenshot_protection,yes,,listed on the Business plan card,Protect your sensitive documents from unauthorized screenshots and screen captures with advanced security features.,https://www.papermark.com/screenshot-protection,2026-12-09
+Papermark,P10_view_only,yes,,,Allow/block document downloading,https://www.papermark.com/pricing,2026-12-09
+Papermark,P11_certifications,yes,SOC 2 Type II certification; ISO 27001,,"Papermark has achieved SOC 2 Type II certification, demonstrating our commitment to the highest standards of security, availability, and confidentiality.",https://www.papermark.com/security,2026-12-09
+Papermark,P12_data_residency,yes,"EU eu-central-1 (Frankfurt), hosted in Europe by default; US us-east-1 (N. Virginia)",'Choose your preferred hosting region via Enterprise plan',EU Region GDPR-compliant hosting in eu-central-1 (Frankfurt) for European customers requiring data residency.,https://www.papermark.com/security,2026-12-09
+Papermark,P13_free_trial,yes,7 days,button on the Data Rooms plan card,Start 7-day free trial,https://www.papermark.com/pricing,2026-12-09
+Papermark,P14_support,yes,24/7 Email support; Email support; 48h support; 24h support; dedicated support team (Enterprise),'24/7 Email support' is on the Data Rooms plan card,24/7 Email support,https://www.papermark.com/pricing,2026-12-09
+Papermark,P15_api_integrations,yes,"MCP, API, CLI; Webhooks","'Webhooks' and 'MCP, API, CLI' are on the Business plan card",Full API access for custom integrations and automation,https://www.papermark.com/security,2026-12-09
+Papermark,P16_custom_branding,yes,Custom branding; Custom domain for documents; Custom domain for data rooms; Full white-labeling,'Custom branding' on Pro; 'Custom domain for documents' on Business; 'Custom domain for data rooms' and 'Data Room branding' on Data Rooms; 'Full white-labeling' marked Enterprise,With Papermark you can have unlimited branded data rooms for your business.,https://www.papermark.com/data-room,2026-12-09
+Peony,P01_qa_workflow,yes,,"Basic Q&A: Data Room, Deal Team, Enterprise. Advanced Q&A module: Deal Team, Enterprise",viewers ask questions and your team replies inside the room.,https://www.peony.ink/pricing,2026-12-09
+Peony,P02_audit_log,yes,,"pricing comparison: 'Audit trail' included on Data Room, Deal Team, Enterprise","Every view, download, and access attempt is logged with timestamps, IP addresses, and device details.",https://www.peony.ink/features/security,2026-12-09
+Peony,P03_sso,yes,"SAML 2.0 (Okta, Azure AD, OneLogin, Ping); OAuth SSO (Google & Microsoft)",Enterprise,"Enterprise-grade Single Sign-On via SAML 2.0 — Okta, Azure AD, OneLogin, Ping, and any IdP your security team mandates.",https://www.peony.ink/pricing,2026-12-09
+Peony,P04_two_factor,yes,one-time code for viewers,,Two-factor authentication (2FA) requires viewers to verify their identity with a one-time code before they can access your documents.,https://www.peony.ink/features/2fa,2026-12-09
+Peony,P05_esignature,yes,,"pricing comparison: eSignature 3/month on Free, Unlimited on Business, Data Room, Deal Team, Enterprise","Built-in e-signatures let you send signature requests, track signing progress, and store executed documents — all inside Peony.",https://www.peony.ink/features/esignatures,2026-12-09
+Peony,P06_ai_features,yes,AI document Q&A; AI room generation,"AI document Q&A: Business, Data Room, Deal Team, Enterprise. AI room generation: Data Room, Deal Team, Enterprise",Ask questions across your shared documents and get instant AI answers.,https://www.peony.ink/pricing,2026-12-09
+Peony,P07_redaction,yes,,"Advanced Redaction: Deal Team, Enterprise","Permanently black out sensitive information — names, financials, dates — anywhere in your data room before you share it.",https://www.peony.ink/pricing,2026-12-09
+Peony,P08_bulk_upload_index,yes,Drag-and-drop bulk upload; Auto-indexing,"Bulk upload: Business, Data Room, Deal Team, Enterprise. Auto-indexing: Data Room, Deal Team, Enterprise",Automatically number and organize uploaded documents into a structured index for easy navigation.,https://www.peony.ink/pricing,2026-12-09
+Peony,P09_screenshot_protection,yes,Screenshot protection; Screenshield,"Screenshot protection: Business, Data Room, Deal Team, Enterprise. Screenshield: Data Room, Deal Team, Enterprise",Prevent viewers from taking screenshots of your documents. A visible overlay deters screen capture.,https://www.peony.ink/pricing,2026-12-09
+Peony,P10_view_only,yes,,"Download prevention: Business, Data Room, Deal Team, Enterprise",Completely disable file downloads so documents can only be viewed inside the secure viewer.,https://www.peony.ink/pricing,2026-12-09
+Peony,P11_certifications,not_stated,,,,,2026-12-09
+Peony,P12_data_residency,yes,United States (AWS us-east-1 region); custom data residency (e.g. EU server),Custom data residency (e.g. EU server): Enterprise,"Peony processes data in the United States (AWS us-east-1 region), with Vercel, Cloudflare, and Stripe as the other published sub-processors.",https://www.peony.ink/features/security,2026-12-09
+Peony,P13_free_trial,yes,7 days,Data Room,Start 7-day free trial,https://www.peony.ink/pricing,2026-12-09
+Peony,P14_support,yes,"Priority support; 'aims to reply within 12 hours, around the clock'; dedicated account manager","Priority support: Deal Team, Enterprise",Dedicated support queue with faster response times and direct access to senior support engineers.,https://www.peony.ink/pricing,2026-12-09
+Peony,P15_api_integrations,yes,API; native MCP connection (Enterprise); custom integrations,"'Each admin unlocks Redaction, Advanced Q&A, API, archive downloads, and integrations' is said of Deal Team; Enterprise adds a native MCP connection","Automate data room creation, user management, and document uploads, or call the API from your own agent built on Claude or ChatGPT.",https://www.peony.ink/pricing,2026-12-09
+Peony,P16_custom_branding,yes,,"Custom logo and background: Business, Data Room, Deal Team, Enterprise. Custom domain & branding: Data Room, Deal Team, Enterprise. Per data room domain & branding: Deal Team, Enterprise","Share documents from your own custom domain (e.g., docs.yourcompany.com), with full custom branding — logo, colors, and theme — across the viewer and link pages.",https://www.peony.ink/pricing,2026-12-09
+Pitchroom,P01_qa_workflow,not_stated,,,,,2026-12-09
+Pitchroom,P02_audit_log,yes,,data rooms are part of the Startup plan and above,"Every room keeps a record of what happened: who opened it, which files they viewed, and when.",https://www.pitchroom.net/platform/data-room,2026-12-09
+Pitchroom,P03_sso,not_stated,,,,,2026-12-09
+Pitchroom,P04_two_factor,not_stated,,,,,2026-12-09
+Pitchroom,P05_esignature,not_stated,,,,,2026-12-09
+Pitchroom,P06_ai_features,yes,AI investor search; AI assisted outreach,'AI investor search' on the Startup card; 'AI assisted outreach' on the Scaleup card,The AI scores and drafts. You decide who to contact.,https://www.pitchroom.net/pricing,2026-12-09
+Pitchroom,P07_redaction,not_stated,,,,,2026-12-09
+Pitchroom,P08_bulk_upload_index,not_stated,,,,,2026-12-09
+Pitchroom,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Pitchroom,P10_view_only,yes,,,"Keep documents view-only, or allow downloads when you choose to.",https://www.pitchroom.net/platform/data-room,2026-12-09
+Pitchroom,P11_certifications,not_stated,,,,,2026-12-09
+Pitchroom,P12_data_residency,yes,"EU: Scaleway in Amsterdam, DigitalOcean in Frankfurt",,The platform runs on Scaleway in Amsterdam and DigitalOcean in Frankfurt.,https://www.pitchroom.net/platform/security,2026-12-09
+Pitchroom,P13_free_trial,no,,,"No trial needed. The Free plan gives full access to core features with no time limit, so you can upgrade whenever your raise demands it.",https://www.pitchroom.net/faq,2026-12-09
+Pitchroom,P14_support,yes,Email; contact form; help center,,Send us an email directly at hi@pitchroom.net,https://www.pitchroom.net/support,2026-12-09
+Pitchroom,P15_api_integrations,yes,"MCP server, REST API, webhooks",Agent-mode add-on to any paid plan,"Agent-mode is a developer add-on that connects your own AI agents and workflows to Pitchroom through an MCP server, REST API, and webhooks.",https://www.pitchroom.net/faq,2026-12-09
+Pitchroom,P16_custom_branding,yes,,'Custom Domain' is on the Scaleup card; data rooms from Startup,"Add your logo and accent colour, and serve the room on your own custom domain so it feels like part of your company, not a third-party tool.",https://www.pitchroom.net/platform/data-room,2026-12-09
+Pitchwise,P01_qa_workflow,not_stated,,,,,2026-12-09
+Pitchwise,P02_audit_log,yes,,'Audit logs' is on the Teams plan card,"A complete, exportable record of everything that happened in your room.",https://www.pitchwise.se/data-rooms,2026-12-09
+Pitchwise,P03_sso,not_stated,,,,,2026-12-09
+Pitchwise,P04_two_factor,not_stated,,,,,2026-12-09
+Pitchwise,P05_esignature,not_stated,,,,,2026-12-09
+Pitchwise,P06_ai_features,not_stated,,,,,2026-12-09
+Pitchwise,P07_redaction,not_stated,,,,,2026-12-09
+Pitchwise,P08_bulk_upload_index,yes,drag and drop; bulk upload; index numbering not stated,pricing comparison: 'Bulk uploads' on Pro and Teams,"Drag and drop documents into folders, bulk upload entire packages, or import from Google Drive, OneDrive, and Dropbox.",https://www.pitchwise.se/data-rooms,2026-12-09
+Pitchwise,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Pitchwise,P10_view_only,yes,,'Disable downloads' is on the Starter card,"Gate by email, block domains, disable downloads and set expiry dates.",https://www.pitchwise.se,2026-12-09
+Pitchwise,P11_certifications,not_stated,,,,,2026-12-09
+Pitchwise,P12_data_residency,not_stated,,,,,2026-12-09
+Pitchwise,P13_free_trial,yes,,"button on the Starter, Pro and Teams cards",Start Free Trial,https://www.pitchwise.se/pricing,2026-12-09
+Pitchwise,P14_support,yes,Priority support,Teams,Priority supporty,https://www.pitchwise.se/pricing,2026-12-09
+Pitchwise,P15_api_integrations,yes,"import from Google Drive, OneDrive, Dropbox",pricing comparison: 'Upload from Cloud' from Starter,"Bulk upload entire packages or import from Google Drive, OneDrive, Dropbox.",https://www.pitchwise.se/data-rooms,2026-12-09
+Pitchwise,P16_custom_branding,yes,,'Custom branding' on the Pro card; 'Full custom branding' on the Teams card,"Custom URL slug, logo, and colours.",https://www.pitchwise.se/data-rooms,2026-12-09
+Plox,P01_qa_workflow,yes,,Data Rooms plan,"Yes. The Data Rooms plan includes a Q&A module, so parties can raise and track questions inside the room during due diligence without resorting to scattered email threads.",https://www.tryplox.com/data-rooms,2026-12-09
+Plox,P02_audit_log,yes,,,"a Plox data room adds file-level permissions, dynamic watermarking, verified-email and NDA gating, and a full audit trail of every view.",https://www.tryplox.com/data-rooms,2026-12-09
+Plox,P03_sso,not_stated,,,,,2026-12-09
+Plox,P04_two_factor,not_stated,,,,,2026-12-09
+Plox,P05_esignature,not_stated,,,,,2026-12-09
+Plox,P06_ai_features,yes,Plox AI (pitch deck metrics dashboard and summaries); Ploxie AI answers viewers' questions,,Plox AI is built directly into your data rooms to transform static pitch decks into actionable insights.,https://www.tryplox.com/docs/plox-ai,2026-12-09
+Plox,P07_redaction,not_stated,,,,,2026-12-09
+Plox,P08_bulk_upload_index,yes,bulk upload; 'file indexing' listed separately on the Data Rooms plan,Folders & bulk upload: Team and Data Rooms; 'Q&A module + file indexing': Data Rooms,1 data room with folders & bulk upload,https://www.tryplox.com/pricing,2026-12-09
+Plox,P09_screenshot_protection,yes,mobile screenshots blocked; desktop screenshots carry the watermark,"Team and above (listed under Team: 'Everything in Pro, plus')",Dynamic watermarking + screenshot protection,https://www.tryplox.com/pricing,2026-12-09
+Plox,P10_view_only,yes,,Pro and above,Require email & disable downloads,https://www.tryplox.com/pricing,2026-12-09
+Plox,P11_certifications,not_stated,,,,,2026-12-09
+Plox,P12_data_residency,not_stated,,,,,2026-12-09
+Plox,P13_free_trial,yes,14 days,,Every plan starts with a 14-day free trial.,https://www.tryplox.com/pricing,2026-12-09
+Plox,P14_support,yes,"email; pricing table lists Support as Email (Pro), Priority (Team), Priority + onboarding (Data Rooms)",Pro: Email; Team: Priority; Data Rooms: Priority + onboarding,Email our support team at rohan@tryplox.com,https://www.tryplox.com/docs/faq,2026-12-09
+Plox,P15_api_integrations,yes,"REST API (OAuth 2.0); integrations page lists Google Drive, Dropbox and Slack as Available",,"A REST API for documents, data rooms, and view-tracking — secured with OAuth 2.0.",https://www.tryplox.com/developers,2026-12-09
+Plox,P16_custom_branding,yes,,Pro and above; 'Custom domain for data rooms' listed under the Data Rooms plan,Custom branding & custom domain,https://www.tryplox.com/pricing,2026-12-09
+Rounds,P01_qa_workflow,not_stated,,,,,2026-12-09
+Rounds,P02_audit_log,not_stated,,,,,2026-12-09
+Rounds,P03_sso,not_stated,,,,,2026-12-09
+Rounds,P04_two_factor,not_stated,,,,,2026-12-09
+Rounds,P05_esignature,not_stated,,,,,2026-12-09
+Rounds,P06_ai_features,yes,"AI deck score, investor matching and drafted outreach emails",,"Your deck, profile and investor threads are sent to an AI model (Anthropic's Claude) to score your deck, match investors and draft your emails.",https://rounds.vc/privacy,2026-12-09
+Rounds,P07_redaction,not_stated,,,,,2026-12-09
+Rounds,P08_bulk_upload_index,not_stated,,,,,2026-12-09
+Rounds,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Rounds,P10_view_only,not_stated,,,,,2026-12-09
+Rounds,P11_certifications,not_stated,,,,,2026-12-09
+Rounds,P12_data_residency,not_stated,,,,,2026-12-09
+Rounds,P13_free_trial,yes,7 days,,"Outreach starts when you pick a plan, and the first 7 days are free.",https://rounds.vc/,2026-12-09
+Rounds,P14_support,yes,email (contact@rounds.vc); a person answers within one working day,,A person answers within one working day.,https://rounds.vc/support,2026-12-09
+Rounds,P15_api_integrations,yes,"MCP server (https://rounds.vc/mcp), ChatGPT plugin, Gmail and Outlook mailbox connection",,"You can run your raise from ChatGPT, Claude, Grok or any app that speaks MCP.",https://rounds.vc/support,2026-12-09
+Rounds,P16_custom_branding,not_stated,,,,,2026-12-09
+SecureDocs,P01_qa_workflow,yes,,,"Audit trail reporting, activity alerts, dashboards, and Q&A provide the visibility you need to gauge buyer or investor interest.",https://www.onit.com/products/clm/securedocs/,2026-12-09
+SecureDocs,P02_audit_log,yes,,,"Granular user permissions, watermarking, customizable NDAs, and an exportable activity log make it easy to manage sensitive information confidently.",https://www.onit.com/products/clm/securedocs/,2026-12-09
+SecureDocs,P03_sso,yes,SAML 2.0,,Single Sign-On (SSO) using the SAML 2.0 standard enables easy password management and eliminates the need to remember multiple logins.,https://www.onit.com/products/clm/securedocs/,2026-12-09
+SecureDocs,P04_two_factor,yes,text message code or authentication application (help desk section),,Multi-factor authentication keeps your secure data room safe and your confidential documents private by protecting against threats.,https://www.onit.com/products/clm/securedocs/,2026-12-09
+SecureDocs,P05_esignature,yes,,,Click ‘Send’ and the document will be routed to the appropriate parties for signature.,https://www.onit.com/products/clm/securedocs/,2026-12-09
+SecureDocs,P06_ai_features,not_stated,,,,,2026-12-09
+SecureDocs,P07_redaction,not_stated,,,,,2026-12-09
+SecureDocs,P08_bulk_upload_index,yes,drag-and-drop upload of folders; automatic index numbering not stated,,Documents and folders can be uploaded by drag and drop.,https://www.onit.com/products/clm/securedocs/,2026-12-09
+SecureDocs,P09_screenshot_protection,not_stated,,,,,2026-12-09
+SecureDocs,P10_view_only,yes,,,Downloading documents requires that you have download permission.,https://www.onit.com/products/clm/securedocs/,2026-12-09
+SecureDocs,P11_certifications,yes,"SOC 2, Type 2 audit",,"With a successful SOC 2 ®, Type 2 audit, SecureDocs adheres to one of the most stringent, industry-accepted auditing standards for service companies.",https://www.onit.com/products/clm/securedocs/,2026-12-09
+SecureDocs,P12_data_residency,yes,"United States, Ireland, Germany (choice of U.S. or Europe)",,"SecureDocs utilizes AWS data centers that are physically located in the United States, Ireland, and Germany, giving you the choice to have your data hosted in the U.S. or Europe.",https://www.onit.com/products/clm/securedocs/,2026-12-09
+SecureDocs,P13_free_trial,yes,14 days,,Get started today with a 14-day free trial and see how simple secure file sharing can be.,https://www.onit.com/products/clm/securedocs/,2026-12-09
+SecureDocs,P14_support,yes,24/7 support; phone 866.700.7975 and email listed in the help desk section,,"Flat-fee pricing starts at $250/month and includes unlimited users, unlimited documents, and 24/7 support.",https://www.onit.com/products/clm/securedocs/,2026-12-09
+SecureDocs,P15_api_integrations,not_stated,,,,,2026-12-09
+SecureDocs,P16_custom_branding,not_stated,,,,,2026-12-09
+ShareFile,P01_qa_workflow,yes,,Virtual Data Room plan,"Manage questions, responses, requests and clarifications inside the data room so every discussion stays connected to the right document folders.",https://www.sharefile.com/plans/sharefile-virtual-data-room,2026-12-09
+ShareFile,P02_audit_log,yes,,,"ShareFile VDR maintains a record of document activity, including views, downloads and other interactions so teams can reference what happened during a transaction.",https://www.sharefile.com/plans/sharefile-virtual-data-room,2026-12-09
+ShareFile,P03_sso,yes,Active Directory SSO,all plans including Virtual Data Room,Integrate ShareFile with Active Directory to enable single sign-on (SSO) for users with AD credentials.,https://www.sharefile.com/plans,2026-12-09
+ShareFile,P04_two_factor,yes,,all plans including Virtual Data Room,"Supports various two-factor and two-step authentication methods including forms and token-based authentication as well as SMS, voice and backup codes.",https://www.sharefile.com/plans,2026-12-09
+ShareFile,P05_esignature,yes,,"Premium, Enterprise and Virtual Data Room","Send up to 100,000 documents for e-signature per month, applied at the account level.",https://www.sharefile.com/plans,2026-12-09
+ShareFile,P06_ai_features,yes,"AI Document Assistant; AI file renaming, request list generation, secure share recommendations","Premium, Enterprise and Virtual Data Room","Use AI to summarize, extract key details, and answer questions about your documents—saving time and improving productivity.",https://www.sharefile.com/plans,2026-12-09
+ShareFile,P07_redaction,not_stated,,,,,2026-12-09
+ShareFile,P08_bulk_upload_index,not_stated,,,,,2026-12-09
+ShareFile,P09_screenshot_protection,not_stated,,,,,2026-12-09
+ShareFile,P10_view_only,yes,,all plans including Virtual Data Room,"Administrators can prevent users from downloading, editing, copying, or distributing documents with account wide controls.",https://www.sharefile.com/plans,2026-12-09
+ShareFile,P11_certifications,yes,"SOC 2 Type II, ISO 27001, ISO 27701",,"ShareFile software also maintains a disaster recovery plan, with SOC 2 Type II and ISO 27001 reports available in the ShareFile Trust Center",https://www.sharefile.com/product-feature/regulatory-compliance-support,2026-12-09
+ShareFile,P12_data_residency,yes,"AWS: United States, Canada, Germany, Ireland",,"Hosting runs on AWS in the United States, Canada, Germany and Ireland.",https://www.sharefile.com/product-feature/regulatory-compliance-support,2026-12-09
+ShareFile,P13_free_trial,yes,7 days,,You're Minutes Away from Your ShareFile 7 Day Free Trial!,https://www.sharefile.com/try/virtual-data-room-plan/email-address,2026-12-09
+ShareFile,P14_support,yes,Dedicated Support (Customer Care team); sales phone 1.800.441.3453 and live chat,all plans including Virtual Data Room,Speak with dedicated onboarding specialists on our Customer Care team for help with setup and support.,https://www.sharefile.com/plans,2026-12-09
+ShareFile,P15_api_integrations,yes,"Developer API; Outlook and Google Workspace plug-ins; connectors for SharePoint Online, OneDrive, Dropbox, Box, Google Drive",all plans including Virtual Data Room,Integrate with other services and build tools and applications on top of ShareFile.,https://www.sharefile.com/plans,2026-12-09
+ShareFile,P16_custom_branding,yes,,all plans including Virtual Data Room,Customize ShareFile to match your brand by using your brand logo and colors.,https://www.sharefile.com/plans,2026-12-09
+ShareVault,P01_qa_workflow,yes,,Pro and Enterprise; 'Q & A Workflow' (forwarding questions to experts) on Enterprise only,Q & A Module – Users can ask easily questions and get answers from your team,https://sharevault.com/pricing/,2026-12-09
+ShareVault,P02_audit_log,yes,,"Express, Pro and Enterprise",Comprehensive Activity Logging – Record all user activity for 100% auditability,https://sharevault.com/pricing/,2026-12-09
+ShareVault,P03_sso,yes,"Okta, Microsoft Entra and others named on the integrations page",Enterprise; 'Optional' on Pro; not on Express,Your internal users can securely login to ShareVault with no password thanks to SSO integration with your enterprise identity management solution,https://sharevault.com/integrations/,2026-12-09
+ShareVault,P04_two_factor,yes,,"Express, Pro and Enterprise",Two Factor Authentication – For streamlined bank-grade user authentication,https://sharevault.com/pricing/,2026-12-09
+ShareVault,P05_esignature,yes,"through the DocuSign connector (an integration, not a built-in signature tool)",'Connector for DocuSign®': Enterprise; 'Optional' on Pro; not on Express,implementing eSignature workflows with the DocuSign connector,https://sharevault.com/integrations/,2026-12-09
+ShareVault,P06_ai_features,yes,AI Redaction,Enterprise only,"AI Redaction – Automatically detect & redact PII or PHI to sanitize documents, saving hours of manual work.",https://sharevault.com/pricing/,2026-12-09
+ShareVault,P07_redaction,yes,,Pro and Enterprise; AI Redaction on Enterprise only,Redaction – Permanently scrub sensitive content using targeted manual selection or automated term search.,https://sharevault.com/pricing/,2026-12-09
+ShareVault,P08_bulk_upload_index,yes,Index Auto-Numbering; Drag-and-Drop Upload of multiple files and folders,"Express, Pro and Enterprise",Index Auto-Numbering – Automates the numbering of your hierarchical index,https://sharevault.com/pricing/,2026-12-09
+ShareVault,P09_screenshot_protection,yes,,Pro and Enterprise,"Screen Capture Blocking – Prevents screenshots, screen recording & screen sharing",https://sharevault.com/pricing/,2026-12-09
+ShareVault,P10_view_only,yes,,"Express, Pro and Enterprise","Disable Print, Save & Copy – Prevent unauthorized sharing of content",https://sharevault.com/pricing/,2026-12-09
+ShareVault,P11_certifications,not_stated,,,,https://sharevault.com/security/,2026-12-09
+ShareVault,P12_data_residency,yes,"US, EU or APAC","Express, Pro and Enterprise","Data Residency – Choose US, EU or APAC hosting to meet regional compliance.",https://sharevault.com/pricing/,2026-12-09
+ShareVault,P13_free_trial,yes,,,Free trial available to evaluate the platform and its benefits before committing.,https://sharevault.com/pricing/,2026-12-09
+ShareVault,P14_support,yes,24/7/365 support,"24/7/365 Support on Express, Pro and Enterprise; Priority Support from Pro",Get connected to our dedicated 24/7 support team.,https://sharevault.com/pricing/,2026-12-09
+ShareVault,P15_api_integrations,yes,"connectors for SharePoint, OneDrive, Google Drive, Box, Dropbox, DocuSign; RESTful API","connectors: Enterprise, 'Optional' on Pro; RESTful API: 'Optional' on Enterprise only","Integration with Box, Dropbox, Google Drive, OneDrive, SharePoint or DocuSign",https://sharevault.com/pricing/,2026-12-09
+ShareVault,P16_custom_branding,yes,,"Express, Pro and Enterprise","Custom Branding – Branded login page, custom subdomain and logo",https://sharevault.com/pricing/,2026-12-09
+SmartRoom,P01_qa_workflow,yes,,,SmartRoom’s highly customizable Q&A software allows you to centralize your entire Q&A workflow within the security of the data room.,https://smartroom.com/qa-tool/,2026-12-09
+SmartRoom,P02_audit_log,yes,,,"Customize, schedule, and drill down reports to monitor & analyze all data room activity.",https://smartroom.com/products/smartroom-virtual-data-room/,2026-12-09
+SmartRoom,P03_sso,not_stated,,,,,2026-12-09
+SmartRoom,P04_two_factor,not_stated,,,,,2026-12-09
+SmartRoom,P05_esignature,yes,through the DocuSign integration,,Send and save NDA’s and electronic contract signatures directly within SmartRoom.,https://smartroom.com/products/smartroom-virtual-data-room/,2026-12-09
+SmartRoom,P06_ai_features,yes,"SmartSearch (questions across the room), SmartSummary, document comparison, auto-answer Q&A drafts, MCP connector",,"Open a file and SmartSummary gives you an instant summary, then lets you keep asking questions about that document.",https://smartroom.com/ai-powered-tools/,2026-12-09
+SmartRoom,P07_redaction,yes,,,Automatically apply redactions to keywords and various data patterns within documents.,https://smartroom.com/products/smartroom-virtual-data-room/,2026-12-09
+SmartRoom,P08_bulk_upload_index,yes,zip upload; automatic index numbering not stated,,Zip large data volumes into a single folder for faster upload speeds,https://smartroom.com/products/smartroom-virtual-data-room/,2026-12-09
+SmartRoom,P09_screenshot_protection,not_stated,,,,,2026-12-09
+SmartRoom,P10_view_only,yes,,,"Restrict view, print, save, and modify rights for any user down to the document level.",https://smartroom.com/products/smartroom-virtual-data-room/,2026-12-09
+SmartRoom,P11_certifications,not_stated,,,,,2026-12-09
+SmartRoom,P12_data_residency,not_stated,,,,,2026-12-09
+SmartRoom,P13_free_trial,not_stated,,,,,2026-12-09
+SmartRoom,P14_support,yes,24/7/365 in-house support by phone; dedicated project manager,,"Not only will any user have access to 24/7/365 in-house support, you’ll be assigned a dedicated project manager",https://smartroom.com/products/smartroom-virtual-data-room/,2026-12-09
+SmartRoom,P15_api_integrations,yes,"open API; Salesforce, Intapp DealCloud, Office365 user import, Box import, DocuSign, Office Online, MCP connector",,"SmartRoom's API connects other applications to the room, so the systems your team already runs on can work with it too.",https://smartroom.com/ai-powered-tools/,2026-12-09
+SmartRoom,P16_custom_branding,not_stated,,,,,2026-12-09
+Virtual Vaults,P01_qa_workflow,yes,,,"In the Data Room, your team gets the visibility and control it needs to manage documents, buyer access, Q&A, and engagement in one secure environment.",https://virtualvaults.com/platform/our-platform,2026-12-09
+Virtual Vaults,P02_audit_log,yes,,,"A record of every action and change, down to the document and user.",https://virtualvaults.com/pricing,2026-12-09
+Virtual Vaults,P03_sso,yes,,available on request,Logging in with your company account (single sign-on) is available on request.,https://virtualvaults.com/resources/security,2026-12-09
+Virtual Vaults,P04_two_factor,yes,second login step such as a code from an authenticator app,,"Every user can protect their account with a second login step, and Admins can require it at every login for their project.",https://virtualvaults.com/resources/security,2026-12-09
+Virtual Vaults,P05_esignature,not_stated,,,,,2026-12-09
+Virtual Vaults,P06_ai_features,yes,"AI Document Assistant, AI Semantic Search, AI Duplicate Question Detection, AI Translation, AI Redaction Assistant, AI IRL importer, MCP access",,"Ask a document a question or get a summary, with answers drawn from its content.",https://virtualvaults.com/pricing,2026-12-09
+Virtual Vaults,P07_redaction,yes,,described under Workspaces,Redact and edit files in the platform and use AI to summarize or translate them into 25+ languages.,https://virtualvaults.com/platform/our-platform,2026-12-09
+Virtual Vaults,P08_bulk_upload_index,yes,mass upload; automatic index numbering not stated,,Import many documents into the Data Room at once.,https://virtualvaults.com/pricing,2026-12-09
+Virtual Vaults,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Virtual Vaults,P10_view_only,yes,,,"Set access per document to view online only, a watermarked PDF, or the original file.",https://virtualvaults.com/pricing,2026-12-09
+Virtual Vaults,P11_certifications,yes,"ISO/IEC 27001:2022 (certified since 2015, audited by Kiwa)",,Virtual Vaults is ISO/IEC 27001:2022 certified and audited by Kiwa.,https://virtualvaults.com/resources/security,2026-12-09
+Virtual Vaults,P12_data_residency,yes,"European Union (Netherlands and Ireland), Germany, Switzerland or United Kingdom; Microsoft Azure",,"You choose the region for each project: the European Union, Germany, Switzerland, or the United Kingdom.",https://virtualvaults.com/resources/security,2026-12-09
+Virtual Vaults,P13_free_trial,yes,60 days,,"Start with 60 days free, no credit card required.",https://virtualvaults.com/pricing,2026-12-09
+Virtual Vaults,P14_support,yes,24/7 support by phone and email; Help Center,,"A tailored onboarding session for every project, then support by phone, email and our Help Center.",https://virtualvaults.com/pricing,2026-12-09
+Virtual Vaults,P15_api_integrations,yes,"Virtual Vaults API, MCP access, Microsoft 365 integration",,"Virtual Vaults offers integrations and API options to support key workflow connections, helping the platform fit into the way your team already works.",https://virtualvaults.com/platform/our-platform,2026-12-09
+Virtual Vaults,P16_custom_branding,yes,,,Add your own logo and company color to the Data Room.,https://virtualvaults.com/pricing,2026-12-09
+Visible,P01_qa_workflow,not_stated,,,,,2026-12-09
+Visible,P02_audit_log,not_stated,,,,,2026-12-09
+Visible,P03_sso,not_stated,,,,,2026-12-09
+Visible,P04_two_factor,not_stated,,,,,2026-12-09
+Visible,P05_esignature,not_stated,,,,,2026-12-09
+Visible,P06_ai_features,yes,MCP Server; AI Inbox,"pricing table 'AI Features': AI Inbox on all plans; MCP Server on Base, Core and Growth","Connect an AI client such as Claude to Visible over MCP to create and organize Data Room folders, upload and download files, and keep your fundraising room tidy without switching apps.",https://help.visible.vc/en/articles/17780309-using-data-room-mcp-tools-to-manage-your-data-room-from-an-ai-client,2026-12-09
+Visible,P07_redaction,not_stated,,,,,2026-12-09
+Visible,P08_bulk_upload_index,yes,folder upload by drag and drop; automatic index numbering not stated,,"When you upload a folder, its full structure comes with it, including all of its subfolders",https://help.visible.vc/en/articles/17155231-using-drag-and-drop-to-move-or-add-files-and-folders-in-your-data-room,2026-12-09
+Visible,P09_screenshot_protection,not_stated,,,,,2026-12-09
+Visible,P10_view_only,yes,,,Toggle enable data room downloads to the off position to prevent viewers from downloading your data room content.,https://help.visible.vc/en/articles/9823172-how-to-disable-data-room-downloads,2026-12-09
+Visible,P11_certifications,yes,SOC 2 Type II,,Visible undergoes an independent SOC 2 Type II audit annually.,https://visible.vc/security/,2026-12-09
+Visible,P12_data_residency,not_stated,,,,,2026-12-09
+Visible,P13_free_trial,not_stated,,,,,2026-12-09
+Visible,P14_support,yes,Support Chat and knowledge base; onboarding/support calls; dedicated customer support manager; email support@visible.vc,pricing table: Support Chat and Knowledge Base on all plans; Onboarding/Support Calls on Core and Growth; Dedicated CS on Growth,Receive additional service with a dedicated customer support manager,https://visible.vc/pricing/,2026-12-09
+Visible,P15_api_integrations,yes,"Google Sheets, QuickBooks, Google Analytics, HubSpot, Stripe, Xero, Salesforce, Mercury, Mixpanel, ProfitWell, ChartMogul, Slack, Zapier, Visible API","pricing table 'Integrations (including Zapier + API)': none on Starter, one on Base, three on Core, five on Growth",Visible integrates with the applications you're already using to run your business.,https://visible.vc/integrations/,2026-12-09
+Visible,P16_custom_branding,yes,row 'Branding and Cover Photos' under 'Data Rooms Features',"Base, Core and Growth; not on Starter",Branding and Cover Photos,https://visible.vc/pricing/,2026-12-09

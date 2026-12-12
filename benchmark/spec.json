@@ -1,0 +1,1384 @@
+{
+ "name": "Data Room Benchmark",
+ "spec_version": "3.2.0",
+ "frozen_at": "2026-12-11",
+ "question": "For a team that needs a data room for a deal, a raise or a document review, which products can be bought at a published price, without a sales call, with everything that use needs, and what does each cost for the whole of it?",
+ "change_policy": [
+  "This file is committed before any result is computed with it.",
+  "Results are always computed with a named spec_version and the version is printed on every result table.",
+  "A rule is never changed for a published run. A change creates a new spec_version with a dated changelog entry that states the reason, and the next run is computed under it.",
+  "Vendor data (prices, limits, features) is refreshed on every run; the rules below are not."
+ ],
+ "vendor_inclusion": {
+  "rule": "A vendor is included if it sells a product whose own website calls it a data room or a secure document sharing product for deals or fundraising, and it is either (a) in the data room register of 69 vendors kept for this project, or (b) named or cited in a ChatGPT search answer to any tracked question in the baseline run of 2026-12-09.",
+  "tracked_questions": [
+   "best virtual data room for startups",
+   "virtual data room pricing",
+   "cheap virtual data room",
+   "docsend alternatives",
+   "papermark alternatives",
+   "digify alternatives",
+   "docsend alternatives for fundraising",
+   "data room for seed round fundraising",
+   "data room with unlimited free viewers",
+   "virtual data room pricing comparison"
+  ],
+  "exclusions": "Products that are only e-signature, only cloud storage, or only investor CRM, with no access-controlled document room, are excluded and listed with the reason."
+ },
+ "features": {
+  "F1_gated_link": "Access to shared documents can be restricted to invited email addresses or a password.",
+  "F2_viewer_analytics": "The sender can see which viewer opened which document and when.",
+  "F3_page_analytics": "The sender can see time spent per page or per slide for each viewer.",
+  "F4_nda_gate": "Viewers must accept an NDA or other agreement inside the product before they can open documents.",
+  "F5_dynamic_watermark": "Documents can be shown with a watermark that includes the individual viewer's identity (for example email address).",
+  "F6_revoke_expire": "The sender can revoke a viewer's access or set an expiry date after sharing.",
+  "F7_folder_permissions": "A multi-folder room where different viewers or groups can be given access to different folders."
+ },
+ "evidence_rule": {
+  "rule": "A feature or limit counts for a plan only when the vendor's own pricing page, feature page or help documentation states it for that plan. Each counted item stores the exact quote, the URL and the date it was read.",
+  "not_stated": "If the vendor's own pages do not state it for that plan, it is recorded as not_stated and does not count. not_stated is shown separately from no in every table.",
+  "third_party": "Review sites, analyst estimates and reseller pages are never used for prices, limits or features.",
+  "limits": "Storage, viewer and document limits: a stated number must be at least what the scenario needs; a stated 'unlimited' passes. If the vendor's pages state no storage, viewer or document limit for a plan, the plan passes that limit and the row carries the flag limit_not_stated. Seats: a plan priced per plan with no stated seat count is assumed to include one seat and is not covered for scenarios that need more.",
+  "verification": "Every quote is checked mechanically against a saved copy of the page. A feature whose quote cannot be found in the saved copy is treated as not_stated until it is re-read.",
+  "plan_not_named": "When the vendor's help documentation or product page describes a feature for the product and names no plan, and no vendor page limits it to a higher plan or leaves it out of a plan's feature list, the feature counts for every plan with a published price. These items are marked 'stated for the product, no plan named'."
+ },
+ "price_rule": {
+  "published": "A price counts only if it is a number shown on the vendor's own website that any buyer can pay without a sales conversation, application or qualification form.",
+  "not_counted": [
+   "contact sales or request a quote",
+   "a price shown only after an application or qualification form",
+   "a starting-from price whose final amount depends on a quote",
+   "a price for fewer seats, viewers or storage than the scenario needs, where the price for the needed amount is not shown"
+  ],
+  "billing": "For each scenario the total is the lowest cash outlay for the scenario's duration among the published billing options. An annual commitment is charged in full even if the scenario is shorter. Monthly plans are charged for each started month.",
+  "seats": "Admins are the people on the company side who upload and manage the room. If a plan prices per seat, the scenario's admin count is used. Viewers are counted against any published viewer or external-user limit.",
+  "add_ons": "Published add-on prices are included when a required feature or limit is only available as an add-on. An add-on without a published price makes the plan not covered.",
+  "currency": "All totals in USD. Other currencies are converted at the European Central Bank reference rate on the date the prices were read, and the rate is printed.",
+  "taxes": "Excluded.",
+  "storage": "When a plan's storage is below what the scenario needs: if the vendor publishes a price for extra storage, the extra storage is added to the total; if storage is granted per seat, enough seats are bought to hold it; otherwise the plan does not cover the scenario.",
+  "viewers": "When a plan's viewer limit is below what the scenario needs and the vendor publishes a price for extra viewers, guests or pooled users, the extra viewers are added to the total; otherwise the plan does not cover the scenario."
+ },
+ "scenarios": [
+  {
+   "id": "S01",
+   "title": "Pre-seed: share a deck and a few documents",
+   "admins": 1,
+   "storage_gb": 1,
+   "months": 2,
+   "viewers": 15,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F6_revoke_expire"
+   ],
+   "documents": 5
+  },
+  {
+   "id": "S02",
+   "title": "Pre-seed: small room with a deck, model and cap table",
+   "admins": 1,
+   "storage_gb": 2,
+   "months": 3,
+   "viewers": 25,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F3_page_analytics",
+    "F6_revoke_expire"
+   ],
+   "documents": 10
+  },
+  {
+   "id": "S03",
+   "title": "Seed round, solo founder",
+   "admins": 1,
+   "storage_gb": 5,
+   "months": 3,
+   "viewers": 50,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F3_page_analytics",
+    "F4_nda_gate",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 40
+  },
+  {
+   "id": "S04",
+   "title": "Seed round, two founders",
+   "admins": 2,
+   "storage_gb": 5,
+   "months": 4,
+   "viewers": 50,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F3_page_analytics",
+    "F4_nda_gate",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 40
+  },
+  {
+   "id": "S05",
+   "title": "Bridge or extension round",
+   "admins": 1,
+   "storage_gb": 5,
+   "months": 2,
+   "viewers": 10,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 20
+  },
+  {
+   "id": "S06",
+   "title": "Series A due diligence",
+   "admins": 2,
+   "storage_gb": 20,
+   "months": 6,
+   "viewers": 30,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F3_page_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 150
+  },
+  {
+   "id": "S07",
+   "title": "Series A with outside counsel managing the room",
+   "admins": 3,
+   "storage_gb": 20,
+   "months": 6,
+   "viewers": 30,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F3_page_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 150
+  },
+  {
+   "id": "S08",
+   "title": "Series B due diligence",
+   "admins": 3,
+   "storage_gb": 50,
+   "months": 6,
+   "viewers": 40,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F3_page_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 300
+  },
+  {
+   "id": "S09",
+   "title": "Ongoing investor updates and board materials",
+   "admins": 1,
+   "storage_gb": 2,
+   "months": 12,
+   "viewers": 100,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 60
+  },
+  {
+   "id": "S10",
+   "title": "Emerging VC fund raising from LPs",
+   "admins": 2,
+   "storage_gb": 10,
+   "months": 9,
+   "viewers": 150,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F3_page_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 80
+  },
+  {
+   "id": "S11",
+   "title": "Secondary share sale or tender offer",
+   "admins": 2,
+   "storage_gb": 10,
+   "months": 3,
+   "viewers": 20,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 40
+  },
+  {
+   "id": "S12",
+   "title": "Small startup sale or acqui-hire",
+   "admins": 2,
+   "storage_gb": 20,
+   "months": 6,
+   "viewers": 10,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F3_page_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 250
+  },
+  {
+   "id": "S13",
+   "title": "Angel or SAFE round with a handful of investors",
+   "admins": 1,
+   "storage_gb": 1,
+   "months": 1,
+   "viewers": 10,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F6_revoke_expire"
+   ],
+   "documents": 5
+  },
+  {
+   "id": "S14",
+   "title": "Accelerator demo day: deck and one-pager sent to a large investor list",
+   "admins": 1,
+   "storage_gb": 1,
+   "months": 2,
+   "viewers": 200,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F3_page_analytics",
+    "F6_revoke_expire"
+   ],
+   "documents": 3
+  },
+  {
+   "id": "S15",
+   "title": "Venture debt facility: lender diligence",
+   "admins": 2,
+   "storage_gb": 10,
+   "months": 3,
+   "viewers": 10,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 80
+  },
+  {
+   "id": "S16",
+   "title": "Series A room kept open through closing and the first board year",
+   "admins": 2,
+   "storage_gb": 20,
+   "months": 12,
+   "viewers": 30,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F3_page_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 150
+  },
+  {
+   "id": "S17",
+   "title": "Sale of a small business with a broker",
+   "admins": 2,
+   "storage_gb": 10,
+   "months": 6,
+   "viewers": 15,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 300
+  },
+  {
+   "id": "S18",
+   "title": "Sell-side M&A: lower mid-market auction run by a banker",
+   "admins": 5,
+   "storage_gb": 50,
+   "months": 6,
+   "viewers": 100,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 2000
+  },
+  {
+   "id": "S19",
+   "title": "Buy-side diligence: buyer's room for its advisers",
+   "admins": 3,
+   "storage_gb": 20,
+   "months": 3,
+   "viewers": 25,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 500
+  },
+  {
+   "id": "S20",
+   "title": "Mid-market sale with several bidder groups and a long close",
+   "admins": 8,
+   "storage_gb": 100,
+   "months": 9,
+   "viewers": 200,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 5000
+  },
+  {
+   "id": "S21",
+   "title": "Private equity fund raise: LP data room",
+   "admins": 3,
+   "storage_gb": 20,
+   "months": 12,
+   "viewers": 200,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F3_page_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 300
+  },
+  {
+   "id": "S22",
+   "title": "Quarterly LP reporting portal kept open all year",
+   "admins": 2,
+   "storage_gb": 20,
+   "months": 12,
+   "viewers": 150,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 400
+  },
+  {
+   "id": "S23",
+   "title": "Sale of a single commercial property",
+   "admins": 2,
+   "storage_gb": 10,
+   "months": 4,
+   "viewers": 30,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F4_nda_gate",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 200
+  },
+  {
+   "id": "S24",
+   "title": "Commercial property portfolio sale",
+   "admins": 4,
+   "storage_gb": 50,
+   "months": 6,
+   "viewers": 80,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 1500
+  },
+  {
+   "id": "S25",
+   "title": "Property refinancing: lender diligence on one asset",
+   "admins": 2,
+   "storage_gb": 10,
+   "months": 3,
+   "viewers": 10,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 150
+  },
+  {
+   "id": "S26",
+   "title": "Syndicated or club loan: borrower room for lenders",
+   "admins": 3,
+   "storage_gb": 20,
+   "months": 4,
+   "viewers": 40,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 400
+  },
+  {
+   "id": "S27",
+   "title": "Restructuring or distressed sale",
+   "admins": 4,
+   "storage_gb": 50,
+   "months": 6,
+   "viewers": 60,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 1000
+  },
+  {
+   "id": "S28",
+   "title": "Biotech out-licensing: partnering room for several evaluators",
+   "admins": 2,
+   "storage_gb": 20,
+   "months": 9,
+   "viewers": 40,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F3_page_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 400
+  },
+  {
+   "id": "S29",
+   "title": "Technology or IP licence to a single counterparty",
+   "admins": 1,
+   "storage_gb": 5,
+   "months": 3,
+   "viewers": 10,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire"
+   ],
+   "documents": 100
+  },
+  {
+   "id": "S30",
+   "title": "Audit or regulatory request: documents for an outside auditor",
+   "admins": 2,
+   "storage_gb": 10,
+   "months": 3,
+   "viewers": 10,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 500
+  },
+  {
+   "id": "S31",
+   "title": "Law firm matter room shared with client and co-counsel",
+   "admins": 3,
+   "storage_gb": 20,
+   "months": 12,
+   "viewers": 20,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 1000
+  },
+  {
+   "id": "S32",
+   "title": "Board portal: board packs for directors for a year",
+   "admins": 2,
+   "storage_gb": 5,
+   "months": 12,
+   "viewers": 12,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 200
+  },
+  {
+   "id": "S33",
+   "title": "SPV raise: one deal offered to a syndicate of investors",
+   "admins": 1,
+   "storage_gb": 2,
+   "months": 2,
+   "viewers": 100,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F3_page_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 25
+  },
+  {
+   "id": "S34",
+   "title": "Continuation fund: GP-led secondary with existing LPs and new buyers",
+   "admins": 4,
+   "storage_gb": 50,
+   "months": 6,
+   "viewers": 120,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 1500
+  },
+  {
+   "id": "S35",
+   "title": "Carve-out: sale of a business unit by its parent company",
+   "admins": 6,
+   "storage_gb": 100,
+   "months": 12,
+   "viewers": 150,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 3000
+  },
+  {
+   "id": "S36",
+   "title": "Construction loan: lender diligence and draw documents through the build",
+   "admins": 2,
+   "storage_gb": 20,
+   "months": 18,
+   "viewers": 15,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 600
+  },
+  {
+   "id": "S37",
+   "title": "Real estate syndication: sponsor raising equity from 200 passive investors",
+   "admins": 2,
+   "storage_gb": 5,
+   "months": 4,
+   "viewers": 200,
+   "requires": [
+    "F1_gated_link",
+    "F2_viewer_analytics",
+    "F3_page_analytics",
+    "F4_nda_gate",
+    "F5_dynamic_watermark",
+    "F6_revoke_expire",
+    "F7_folder_permissions"
+   ],
+   "documents": 60
+  }
+ ],
+ "scoring": {
+  "covered": "A vendor covers a scenario when at least one published plan, with published add-ons if needed, meets every required feature and every limit (admins, storage, documents, viewers, months) of that scenario under the evidence and price rules.",
+  "scenario_total": "For a covered scenario, the lowest total in USD across the vendor's plans that cover it.",
+  "coverage_rate": "Number of scenarios covered divided by the number of scenarios in the spec (32 in versions 2.0.0 to 2.9.0, 37 from 3.0.0).",
+  "vendor_order": "Sorted by coverage_rate, highest first; ties broken by the median scenario_total over covered scenarios, lowest first; remaining ties alphabetical. Vendors with zero coverage are listed alphabetically with the reason.",
+  "per_scenario_order": "Within each scenario, covered vendors sorted by scenario_total, lowest first; then vendors that are not covered, alphabetical, each with the first rule it fails.",
+  "no_other_inputs": "No weights, editorial scores, ratings, reviews or recommendations enter the main order, a section order or a scenario order. The further methods in the methods block use the weights written in that block and nothing else. No editorial score, rating, review or recommendation enters any of them."
+ },
+ "outputs": [
+  "results/vendor_summary.csv",
+  "results/scenario_results.csv",
+  "results/evidence.csv (every quote, URL and read date used)",
+  "results/run.json (spec_version, run date, data hash)",
+  "results/robustness.csv and results/robustness.json (the stability report)",
+  "data/reported_prices.json (third-party reported contract prices for products with no published price; not scored)",
+  "results/methods.json, results/method_orders.csv, results/dimension_scores.csv and results/weight_space.csv (the further methods and the weight space)",
+  "results/registered.json and results/registered.csv (the registered methods M7 to M10, from the day they are run)"
+ ],
+ "reproduce": "Run the scorer on data/vendors.json with this spec. The same inputs must produce byte-identical result files.",
+ "stages": {
+  "pre_seed": [
+   "S01",
+   "S02",
+   "S13",
+   "S14"
+  ],
+  "seed": [
+   "S03",
+   "S04",
+   "S05"
+  ],
+  "series_a_plus": [
+   "S06",
+   "S07",
+   "S08",
+   "S16"
+  ],
+  "note": "Stage groups split the startup fundraising section. They are only used to print, per stage, how many scenarios each vendor covers and its lowest covered total. They do not change any order."
+ },
+ "descriptive_fields": {
+  "fields": [
+   "pricing_model (per admin, flat per plan, per room, per page, per user, quote only)",
+   "open_source (yes or no, from the vendor's own repository or site)",
+   "free_plan (yes or no)",
+   "lowest_published_price (the smallest paid number on the vendor's own pricing page, with its unit)"
+  ],
+  "note": "Printed next to each vendor because buyers ask about them. They never enter any order."
+ },
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-09",
+   "note": "First frozen version: 12 scenarios, 7 features."
+  },
+  {
+   "version": "1.1.0",
+   "date": "2026-12-09",
+   "note": "Before any run was computed: added S13 to S16, stage groups and descriptive fields. Reason: the sub-queries ChatGPT search issued for the tracked questions on 2026-12-09 ask about cost by stage (pre-seed, seed, Series A), unlimited viewers or guests, pricing model (per page, per user, flat fee) and open source. S13 and S14 fill the pre-seed stage, S14 adds a large viewer count, S15 covers venture debt, S16 covers a room kept for twelve months. No feature definition, evidence rule, price rule or ordering rule changed."
+  },
+  {
+   "version": "1.1.1",
+   "date": "2026-12-09",
+   "note": "Before any run was computed: wrote down how an unstated limit is handled (passes with a flag) and how quotes are verified. This is the more lenient reading for vendors that publish no storage or viewer limit."
+  },
+  {
+   "version": "1.1.2",
+   "date": "2026-12-09",
+   "note": "Before any run was computed: spelled out how published storage add-ons and per-seat storage are priced. Both let a plan cover a scenario it would otherwise miss on storage."
+  },
+  {
+   "version": "1.2.0",
+   "date": "2026-12-09",
+   "note": "Before any run was published: every scenario now also states how many documents the room holds, and a plan with a stated document cap below that number does not cover it. Reason: while the first data was being read, several free and entry plans turned out to cap documents (5, 50, 1,000), and without a document count those plans would have counted for rounds they cannot hold. Counts are fixed per scenario (for example 5 for a pre-seed deck share, 40 for a seed round, 150 for Series A, 300 for Series B)."
+  },
+  {
+   "version": "1.2.1",
+   "date": "2026-12-09",
+   "note": "Before any run was published: added the plan_not_named rule. Reason: readers of the first data handled 'feature described in the help center, no plan named' in two different ways. The rule now counts such a feature for every priced plan, which is the reading that favours the vendor. Also spelled out that published add-on prices for extra viewers are added to the total, the same way as extra seats and extra storage."
+  },
+  {
+   "version": "2.0.0",
+   "date": "2026-12-09",
+   "note": "Before any run was published: the benchmark's scope was widened from startup fundraising to data room use in general, and its name changed from Startup Data Room Benchmark to Data Room Benchmark. Reason: most data rooms are bought for work other than a startup round, and a benchmark limited to rounds says nothing about those buyers. Sixteen scenarios were added (S17 to S32) and all 32 are now grouped in seven sections: startup fundraising; M&A and due diligence; private funds and investor reporting; commercial real estate; lending, secondaries and restructuring; licensing and partnering; legal, audit and board. The sixteen earlier scenarios are unchanged; five of them moved from the 'other financings' group into the section they belong to. The added scenarios were written after a first internal run on the fundraising scenarios had been computed, and were committed to this file before they were scored. The features, evidence rule, price rule and order rule are unchanged. A requirement_principle states which features a scenario requires and why; in particular page-level analytics is not required for transaction, lending, audit and board scenarios, which lets products that do not state it qualify there."
+  },
+  {
+   "version": "2.1.0",
+   "date": "2026-12-09",
+   "note": "Adds a stability report (the robustness block): the published order is recomputed under a fixed list of alternative rules, feature requirements, scenario sets, scenario sizes and exchange rates. No scoring rule, scenario, feature or evidence rule changed, so every total and every order is the same as under 2.0.0. The list of variants was committed before any variant was computed."
+  },
+  {
+   "version": "2.2.0",
+   "date": "2026-12-09",
+   "note": "Adds reported prices: for products that publish no price, the site shows contract figures reported by a named third party, with the source's words and URL. They are not scored and enter no order. No scoring rule, scenario, feature or evidence rule for scored data changed, so every total and every order is the same as under 2.0.0 and 2.1.0. Reason: thirteen of the forty products publish no price and the benchmark otherwise says nothing about what they cost."
+  },
+  {
+   "version": "2.3.0",
+   "date": "2026-12-09",
+   "note": "Added public_contracts: public-sector contract award records for data rooms, shown as a separate unscored dataset and on the pages of products that publish no price. No scoring rule changed, every total and order is unchanged. The candidate records were found by search before this rule was written; the rule decides which are shown, and the notices left out for unclear scope are listed with the reason."
+  },
+  {
+   "version": "2.4.0",
+   "date": "2026-12-09",
+   "note": "Added profile: sixteen further capabilities recorded per product from the vendor's own pages, shown as an unscored product profile and capability matrix. The field list was fixed here before any product was read for it. No scoring rule changed."
+  },
+  {
+   "version": "2.5.0",
+   "date": "2026-12-09",
+   "note": "Added derived_pages: fixes which alternatives, head to head and capability pages are built. No scoring rule changed."
+  },
+  {
+   "version": "2.5.1",
+   "date": "2026-12-09",
+   "note": "Clarified profile item P11 during collection. The readers took compliance wording two ways, so one reading was fixed for every product: a statement of compliance or readiness is not a certification. Applied mechanically to all products. No scoring rule changed."
+  },
+  {
+   "version": "2.5.2",
+   "date": "2026-12-09",
+   "note": "Clarified profile item P08 during collection. Four of five readers counted a product when its page stated either bulk upload or automatic indexing, one reader required both. The either-half reading was fixed for every product and the five products the strict reader had left out were re-read from the pages already saved: four now count, one does not. No scoring rule changed."
+  },
+  {
+   "version": "2.6.0",
+   "date": "2026-12-10",
+   "note": "Added three kinds of derived page and fixed their definition before building them: a page for each of the seven scored features, a pricing model page, and a fixed set of parts for list pages, including a capability table on section pages. No data, scoring rule, scenario or order changed; the results are the same as under 2.5.2."
+  },
+  {
+   "version": "2.7.0",
+   "date": "2026-12-10",
+   "note": "Public contract records: added AusTender (Australian Government contract notices) as a fourth source, with its searches, and a rule for amended contracts. Fixed before any AusTender record was added to the site. Contract records are not scored: no data used by the scorer, scoring rule, scenario or order changed; the results are the same as under 2.6.0."
+  },
+  {
+   "version": "2.8.0",
+   "date": "2026-12-10",
+   "note": "Alternatives pages gain a table of alternatives by use (one row per section, the section order with the named product taken out). Defined before it was built. No data, scoring rule, scenario or order changed; the results are the same as under 2.7.0."
+  },
+  {
+   "version": "2.9.0",
+   "date": "2026-12-11",
+   "note": "Public contract records: UK Find a Tender added as a source, with the searches run and the reading of its two published values (without VAT shown, with VAT in the note). Written before the record was added. No scoring data, rule, scenario or order changed."
+  },
+  {
+   "version": "3.0.0",
+   "date": "2026-12-11",
+   "note": "Five scenarios added, S33 to S37: an SPV raise, a continuation fund, a carve-out, a construction loan and a real estate syndication. Reason: a review of buyer questions on 2026-12-11 found questions about these five uses and no scenario for them. Their inputs and required features were written here, each with the existing scenario it follows (scenario_basis), before any product was scored on them. The published results change: coverage is now counted out of 37 scenarios, medians are taken over up to 37 totals, and the stability report gains one jackknife variant per new scenario (73 variants). Two section summaries were widened to name the new uses. No scoring rule changed."
+  },
+  {
+   "version": "3.1.0",
+   "date": "2026-12-11",
+   "note": "Further scoring methods added, with their weights (the methods block): a price score, placement points, a head to head record, capability breadth for every product, and a benchmark index of coverage, cost and capability with equal weights. The index is also run for the six priority orders of its dimensions and for 3,696 variants of weights, cost points, scenario weights, capability weights and mean, and the reader can set their own weights. Reason: one order under one rule cannot show how far the result depends on how a buyer weighs price, availability and capabilities. Every formula and weight was written here before any of these methods was run; the totals, coverage and profile they read were already published. The main order, coverage, totals and the stability report are unchanged. scoring.no_other_inputs and the profile purpose were reworded to say that the main order still uses no weights and no profile item, while the methods block uses the weights written in it. frozen_at now carries the date of the current version; it had stayed at 2026-12-09 since 2.5.2."
+  },
+  {
+   "version": "3.2.0",
+   "date": "2026-12-11",
+   "note": "Four methods registered before they are run (methods.registered): worst case, rank intervals, disclosure rate and team growth. Reason: for the methods of 3.1.0 a reader has only this site's word that the rules were written before the results. From this version the rule of a new method is published and saved in a public web archive first, and the method is run on the published data no earlier than the time written with it, 2026-12-12 00:00 UTC. No result of M7 to M10 exists in this version. The main order, coverage, totals, the stability report and the methods M1 to M6 are unchanged: they were computed again under this version and give the same numbers. One sentence was added to profile.used_by_methods to say what M8 and M9 read."
+  }
+ ],
+ "sections": [
+  {
+   "id": "fundraising",
+   "slug": "startup-fundraising",
+   "title": "Startup fundraising",
+   "short": "startup fundraising",
+   "summary": "A company raising a priced or unpriced round shares a deck, then a diligence room, with investors it wants to rank by interest.",
+   "scenarios": [
+    "S01",
+    "S13",
+    "S02",
+    "S14",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S16"
+   ]
+  },
+  {
+   "id": "mergers_acquisitions",
+   "slug": "mergers-and-acquisitions",
+   "title": "M&A and due diligence",
+   "short": "M&A due diligence",
+   "summary": "A seller, buyer or their advisers run diligence on a company, from a small business sale to a mid-market auction.",
+   "scenarios": [
+    "S12",
+    "S17",
+    "S19",
+    "S18",
+    "S20",
+    "S35"
+   ]
+  },
+  {
+   "id": "private_funds",
+   "slug": "private-funds-and-investor-reporting",
+   "title": "Private funds and investor reporting",
+   "short": "fund raising and investor reporting",
+   "summary": "A fund manager or company keeps limited partners, investors or shareholders supplied with documents over months or years.",
+   "scenarios": [
+    "S09",
+    "S10",
+    "S21",
+    "S22",
+    "S33"
+   ]
+  },
+  {
+   "id": "real_estate",
+   "slug": "commercial-real-estate",
+   "title": "Commercial real estate",
+   "short": "commercial real estate deals",
+   "summary": "An owner, sponsor or broker shares property documents with buyers, lenders or investors.",
+   "scenarios": [
+    "S23",
+    "S25",
+    "S24",
+    "S36",
+    "S37"
+   ]
+  },
+  {
+   "id": "lending_restructuring",
+   "slug": "lending-secondaries-and-restructuring",
+   "title": "Lending, secondaries and restructuring",
+   "short": "lending, secondaries and restructuring",
+   "summary": "A borrower, company, fund manager or adviser shares documents with lenders, secondary buyers or creditors.",
+   "scenarios": [
+    "S15",
+    "S11",
+    "S26",
+    "S27",
+    "S34"
+   ]
+  },
+  {
+   "id": "licensing",
+   "slug": "licensing-and-partnering",
+   "title": "Licensing and partnering",
+   "short": "licensing and partnering",
+   "summary": "A licensor shares technical and commercial documents with one or several prospective partners.",
+   "scenarios": [
+    "S29",
+    "S28"
+   ]
+  },
+  {
+   "id": "legal_audit_board",
+   "slug": "legal-audit-and-board",
+   "title": "Legal, audit and board",
+   "short": "legal, audit and board work",
+   "summary": "Documents are shared with auditors, counsel or directors outside a transaction.",
+   "scenarios": [
+    "S30",
+    "S32",
+    "S31"
+   ]
+  }
+ ],
+ "sections_note": "Sections group scenarios by the kind of work the room is for. They are used to print results per section and never change how a scenario is scored. Within a section and across all sections the order rule is the same.",
+ "requirement_principle": "Which features a scenario requires follows from what the room is for. Page-level analytics (F3) is required only where the sharer is courting many evaluators and uses reading time to decide whom to follow up (fundraising rounds, fund raises, out-licensing). Transaction, lending, audit and board scenarios require per-viewer document activity (F2) and not F3. An NDA gate (F4) and a dynamic watermark (F5) are required where documents go to parties who are not yet bound by a signed agreement.",
+ "scenario_basis": {
+  "note": "From 3.0.0 a scenario added after the first published run carries one sentence here: the existing scenario its required features follow, and why its size differs. Written before the scenario is scored.",
+  "S33": "Requirements follow S10, a fund raise: the lead courts many prospective investors, so page-level analytics is required, and the target company's documents go to people who have signed nothing, so the NDA gate and the watermark are required. Size is that of one deal: one admin, 25 documents, two months, up to 100 invited investors.",
+  "S34": "Requirements follow S11, a secondary sale. Size follows a fund-level process: the manager's team and its adviser (four admins), fund and portfolio company documents (1,500), six months, and both the existing limited partners and several buyer teams as viewers (120).",
+  "S35": "Requirements follow S18 and S20, a sell-side process. The room also holds the separation documents (3,000 documents, 100 GB), the seller's deal, legal and finance staff manage it (six admins), and it stays open through signing and separation (12 months).",
+  "S36": "Requirements follow S25, lender diligence on one asset. The room stays open through construction for the draw requests (18 months) and holds drawings, permits, budgets and contracts (600 documents, 20 GB) for the lender and its consultants (15 viewers).",
+  "S37": "Requirements follow S10 and S21, a raise from many investors. Size is that of one property offering: two admins, 60 documents, four months, 200 invited investors."
+ },
+ "robustness": {
+  "purpose": "A stability report published next to the results. It does not change any order on the site. It answers one question: does the published order depend on a rule the reader might have chosen differently?",
+  "fixed_before_run": "The list of variants below was written and committed before any variant was computed. Every variant is published, whatever it shows.",
+  "reported_for_each_variant": [
+   "number of products with any coverage",
+   "the first five products by that variant's order",
+   "the position of each product that covers every scenario under the published rules",
+   "Kendall rank correlation with the published order, over products covered in both"
+  ],
+  "aggregation": {
+   "note": "Same totals, a different way to combine them. Coverage still comes first.",
+   "variants": {
+    "A1_mean": "mean whole-scenario total instead of the median",
+    "A2_cost_index": "geometric mean, over covered scenarios, of the product's total divided by the lowest total in that scenario",
+    "A3_mean_position": "mean position within each covered scenario",
+    "A4_lowest_three_count": "number of scenarios in which the product is among the three lowest totals, highest first",
+    "A5_median_only": "median total only, coverage ignored, among products covering at least half of the scenarios"
+   }
+  },
+  "rules": {
+   "note": "One scoring rule replaced by its natural alternative.",
+   "variants": {
+    "B1_strict_storage": "a storage limit the vendor does not state fails instead of passing with a flag",
+    "B2_strict_viewers": "a viewer limit the vendor does not state fails",
+    "B3_strict_documents": "a document limit the vendor does not state fails",
+    "B4_monthly_only": "only monthly and one-time prices are used",
+    "B5_annual_only": "only annual and one-time prices are used",
+    "B6_no_addons": "a plan that needs a paid add-on, extra seats, extra storage or extra viewers is not covered"
+   }
+  },
+  "feature_ablation": {
+   "note": "The feature requirements changed for every scenario.",
+   "variants": {
+    "C_drop_<feature>": "one feature at a time removed from every scenario's requirements, seven variants",
+    "C_require_all": "all seven features required in every scenario"
+   }
+  },
+  "jackknife": {
+   "note": "Scenarios removed.",
+   "variants": {
+    "D_without_<scenario>": "each scenario left out in turn, one variant per scenario",
+    "D_without_<section>": "each section left out in turn, one variant per section"
+   }
+  },
+  "scenario_size": {
+   "note": "Every scenario's size changed by the same factor. Admins and months are rounded up and never below 1.",
+   "variants": {
+    "E_admins_plus_1": "one more admin seat",
+    "E_admins_x2": "twice the admin seats",
+    "E_storage_x2": "twice the storage",
+    "E_storage_half": "half the storage",
+    "E_months_x2": "twice the duration",
+    "E_months_half": "half the duration",
+    "E_viewers_x2": "twice the outside viewers",
+    "E_documents_x2": "twice the documents"
+   }
+  },
+  "exchange_rate": {
+   "note": "Rates for non-USD prices moved.",
+   "variants": {
+    "F_fx_plus_10": "every non-USD rate 10 percent higher",
+    "F_fx_minus_10": "every non-USD rate 10 percent lower"
+   }
+  },
+  "outputs": [
+   "results/robustness.csv",
+   "results/robustness.json"
+  ]
+ },
+ "reported_prices": {
+  "purpose": "Some products publish no price at all, so the benchmark cannot score them. For those products only, the site also shows what a named third party reports buyers have paid. This is context for the reader. It is not a result.",
+  "not_scored": "A reported price never enters coverage, a scenario total, a median or any order. Products with no published price stay listed alphabetically with zero coverage.",
+  "shown_for": "Products whose price_state is quote_only or conditional, that is, no plan can be bought at a price shown on the vendor's website.",
+  "eligible_source": "A named third party that says its figure comes from actual purchases or contracts, on a public page that can be read without an account. Software directories with vendor-supplied starting prices, estimates without a stated basis and pages that refuse automated reading are not used.",
+  "evidence": "Each figure carries the source's own words, the URL, the read date and the date the source says it was last updated when it gives one. The quote must be found word for word in the saved copy of the source page and every number shown must appear in the quote.",
+  "scope": "Each figure is labelled product when the source reports on the data room product, or company when the source reports on everything the company sells. A company figure can include products that are not data rooms.",
+  "conflicts": "When one source gives more than one figure for a product, every figure is shown.",
+  "not_comparable": "A reported figure is an annual contract value for deals of unknown size. It is not a list price and is not comparable with the scenario totals, which price a defined deal from published prices.",
+  "none_found": "A product for which no eligible figure was found is listed as such.",
+  "outputs": [
+   "data/reported_prices.json"
+  ]
+ },
+ "public_contracts": {
+  "purpose": "Public bodies publish what they pay. For data rooms that is the only price evidence that is both first-hand and public for most products that publish no price. The site lists these contract records as a separate dataset. It is context for the reader. It is not a result.",
+  "not_scored": "A contract record never enters coverage, a scenario total, a median or any order. score.py does not read the file.",
+  "sources": [
+   "UK Contracts Finder, awarded contract notices, read through the government's public data interface",
+   "EU Tenders Electronic Daily (TED), contract award notices",
+   "USAspending.gov, federal contract awards",
+   "AusTender, Australian Government contract notices, read through the open contracting data interface AusTender provides",
+   "UK Find a Tender, contract award and contract details notices, read through the open contracting data interface the service provides"
+  ],
+  "searches": "Contracts Finder: awarded notices for the phrases virtual data room, data room and VDR, and for each quote-only product name. TED: award notices by winner name for each quote-only product. USAspending: contract awards by recipient name for each quote-only product, fiscal years 2020 to 2027. The searches and their dates are recorded in the data file. AusTender: contract notices returned by the keyword search for the phrases virtual data room, data room and VDR and for the names Ansarada, Intralinks and Datasite; the names Firmex, iDeals, ShareVault, Imprima and Donnelley Financial returned no contract notice. Find a Tender: notices returned by the keyword search for the phrases virtual data room, data room and dataroom, of every notice type; only award and contract details notices can be included.",
+  "included": "An award notice is included when its title or description names a virtual data room, a secure data room or a VDR as the thing bought, or when the supplier is a product in this benchmark and the notice does not show a different product of that supplier. Suppliers that are not in the benchmark are included on the same rule and marked as such.",
+  "left_out": "Physical rooms (building, cooling, server rooms), advisory or agency contracts that mention a data room in passing, board portal and board paper software, and notices from which it cannot be told that an online document room was bought. Notices left out for the last two reasons are listed with the reason.",
+  "evidence": "Each record carries the notice title, buyer, supplier, awarded value, currency, contract dates and the notice identifier, taken from the saved copy of the official record. Every one of those values must be found in the saved copy. The value is shown in the currency of the notice and is not converted.",
+  "per_year": "For contracts of eleven months or longer the site also shows the awarded value divided by the contract length in years. This is arithmetic on the record, labelled as such, and is not a price the vendor quotes.",
+  "not_comparable": "A contract value covers a deal whose size, user count and storage the notice does not state, and can include set-up, training and support. It is not a list price and is not comparable with the scenario totals.",
+  "bot_refusal": "The Contracts Finder notice web pages refused automated reading on 9 December 2026. They were not read. The same records were read through the public data interface the service provides. The AusTender search pages refused a scripted request on 10 December 2026. The search was run in a web browser to find the notice numbers, and every record was then read through the open contracting data interface AusTender provides, which is what the saved copies are.",
+  "outputs": [
+   "data/public_contracts.json",
+   "results/public_contracts.csv"
+  ],
+  "amended_contracts": "Where a contract notice was later amended, the site shows one record for the contract with the value after the latest published amendment, and says in a note how many amendments there were.",
+  "find_a_tender_value": "Find a Tender publishes a contract value without VAT and one including VAT. The site shows the value without VAT, which is the amount field of the open contracting record, and states the value including VAT in the note."
+ },
+ "profile": {
+  "purpose": "The seven scored features decide coverage. Buyers also ask about things the scenarios do not require. The product profile records, for every product, what the vendor's own website says about a fixed list of further capabilities. It is descriptive: it is not part of coverage, of a total or of the main order.",
+  "not_scored": "A profile item never enters coverage, a scenario total, a median or the main order. score.py does not read the file.",
+  "fields": {
+   "P01_qa_workflow": "A question and answer module inside the room: viewers submit questions, the owner assigns and answers them",
+   "P02_audit_log": "An activity or audit log of every view, download and change that the owner can read or export",
+   "P03_sso": "Single sign-on for the owner's team or for viewers (SAML, OIDC, or a named identity provider)",
+   "P04_two_factor": "Two-factor or multi-factor authentication",
+   "P05_esignature": "Electronic signature of documents inside the product, beyond accepting an NDA",
+   "P06_ai_features": "Any feature the vendor describes as AI: document question answering, summaries, automatic indexing or naming, AI redaction",
+   "P07_redaction": "A redaction tool that removes or blacks out text before sharing",
+   "P08_bulk_upload_index": "Bulk or drag-and-drop folder upload with automatic index numbering",
+   "P09_screenshot_protection": "Screenshot or screen capture protection, or a fence or secure view mode",
+   "P10_view_only": "View-only access with download and print disabled",
+   "P11_certifications": "Security certifications or audit reports the vendor names for itself (for example SOC 2, ISO 27001). The value is the list as the vendor words it",
+   "P12_data_residency": "A choice of hosting region, or a stated hosting region",
+   "P13_free_trial": "A free trial of a paid plan. The value is the length when stated",
+   "P14_support": "Support hours or channels the vendor states (for example 24/7, live chat, phone)",
+   "P15_api_integrations": "A public API or named integrations",
+   "P16_custom_branding": "Custom branding of the room or a custom domain"
+  },
+  "states": "yes when the vendor's own page states the product has it, no when the vendor's page states it does not, not_stated otherwise. Not stated is not the same as not offered.",
+  "evidence": "Vendor's own domain only. Each yes or no carries a quote, the URL and the read date, and the quote must be found word for word in the saved copy of the page. An item whose quote cannot be verified is published as not_stated.",
+  "level": "Items are recorded for the product. When the vendor ties an item to named plans, the plans are noted in the vendor's words.",
+  "use": "Profile items are shown on product pages, in a product by capability matrix, and may be used as filters on comparison pages. A comparison page that filters on a profile item says so and keeps the main order rule.",
+  "outputs": [
+   "data/profile.json",
+   "results/profile.csv"
+  ],
+  "P11_reading": "Counted as yes only when the quoted words say the vendor itself is certified, attested, audited or holds a report. Words that say the product complies with a standard, is ready for an audit, or that its hosting provider is certified are recorded as not stated. Where a vendor's compliance wording was read, it is still shown on the product page. The check is mechanical: the quote must contain one of certif, attest, audit, accredit or report.",
+  "P08_reading": "Counted as yes when the vendor's page states either half: bulk, folder, zip or drag-and-drop upload of many files, or automatic indexing of the room. The detail says which half was found. Shown on the site as bulk upload or auto-indexing.",
+  "used_by_methods": "From 3.1.0 the methods block counts the sixteen profile items in a capability score. That score enters the capability breadth method and the benchmark index, and nothing else. The main order, coverage and totals still do not read the profile. From 3.2.0 the rank intervals method recomputes the index, its capability score included, on resampled scenarios, and the disclosure rate method shows the number of profile items stated beside its rate. The rate itself does not read the profile."
+ },
+ "derived_pages": {
+  "purpose": "Pages that re-read the published results for one question a buyer asks. They add no data and no rule. This block fixes which of them exist, so the set of these pages is fixed by rule and not picked page by page.",
+  "alternatives": "One page for every product in the benchmark: every other product, ordered by the main order rule over all scenarios, with the named product shown for reference. Earlier alternatives pages with a narrower scenario set keep their set.",
+  "head_to_head": {
+   "which_pairs": "Every pair of products that both cover at least 8 of the same scenarios at a published price.",
+   "url": "The two names in alphabetical order.",
+   "content": "The scenarios both cover with each product's plan and total, the count of scenarios in which each has the lower total, each product's median over the scenarios both cover, the plan from which each scored feature is stated, the product profile of each, and the scenarios only one of them covers.",
+   "no_winner": "The page declares no winner and gives no rating. It states counts and totals.",
+   "context": "The page also names the three products first by the main order rule over the scenarios the pair both cover, whichever products those are."
+  },
+  "capability_pages": "One page for each profile item, listing the products whose own pages state it, in the main order. Defined by profile.use.",
+  "not_scored": "None of these pages changes coverage, a total or the main order.",
+  "feature_pages": "One page for each of the seven scored features: every product for which the vendor states the feature for a plan, in the main order, with the lowest-priced published plan that states it, the vendor's words and the source. Products that state it only for a plan sold by quote, products whose pages say it is not included, and products whose pages do not say are listed separately.",
+  "pricing_models_page": "One page that groups every product by the unit its vendor charges for (the pricing model as collected), in the main order inside each group, with each product's published list price.",
+  "list_page_parts": "Section, scenario, alternatives, feature and pricing model pages carry the same parts in the same order: a short answer, key takeaways computed from the run, the table, how the list is ordered, questions, and the vendor pages that were read. The takeaways are counts and totals from the published results and name products only in the page's own order.",
+  "section_capability_table": "Each section page shows, for the products with coverage in that section, eight profile items: P01 Q&A workflow, P02 audit log, P03 single sign-on, P04 two-factor authentication, P05 e-signature, P07 redaction, P10 view-only access and P11 security certifications. The same eight on every section page. Descriptive, not scored.",
+  "alternatives_by_use": "Every full-scope alternatives page also carries a table with one row for each section of the benchmark: the first three other products by the main order rule applied to that section's scenarios alone (scenarios covered, then median total), and where the named product stands in that section. It is the section order with the named product taken out. No new page is built for it, and two questions on the page restate the startup fundraising and the M&A rows."
+ },
+ "methods": {
+  "purpose": "The main order answers one question with one rule. A buyer who weighs price, availability and capabilities differently would order the products differently, and a single order cannot show how far the result depends on that choice. This block defines further methods. Each is another way to turn the same published data into an order, written here with its formula and its weights before it was run. Every method's result is published as computed, whatever it shows.",
+  "status": "The main order (scoring.vendor_order) is unchanged and is still the order of the home page, the section pages and the scenario pages. No method here replaces it.",
+  "fixed_before_run": "This block was committed on 2026-12-11 before any method in it was run. The totals, coverage counts and profile items the methods read were already published on that date. A method is not removed and a weight is not changed after its result has been seen. A new method or a new weight set is written here first, in a new spec version, and then run.",
+  "inputs": "results/scenario_results.csv as computed by score.py under this spec version, the sections in this file, and data/profile.json. Nothing else: no rating, review, editorial score or figure from outside the vendor's own pages.",
+  "products": {
+   "indexed": "A product is indexed when it covers at least one scenario at a published price. Methods M2, M3, M4 and M6 and the weight space are computed for indexed products only.",
+   "not_indexed": "A product that covers no scenario has no total and so no cost score. No value is imputed for it. It is listed with the reason and with its capability score.",
+   "all": "Method M5 is computed for every product in the benchmark."
+  },
+  "dimensions": {
+   "coverage": {
+    "question": "For how many kinds of deal can the product be bought at a published price with every required feature stated?",
+    "scenario_weighted": "100 times the number of scenarios covered, divided by the number of scenarios. Every scenario has the same weight.",
+    "section_weighted": "For each section, the share of its scenarios the product covers. The score is 100 times the mean of the section shares. Every section has the same weight, whatever its number of scenarios."
+   },
+   "cost": {
+    "question": "Where the product can be bought, how does its total compare with the lowest total for the same deal?",
+    "points_ratio": "Cost points for a covered scenario are 100 times the lowest total in that scenario divided by the product's total. The lowest total scores 100 and a total twice the lowest scores 50. A total of zero scores 100. When the lowest total in a scenario is zero, products with a total above zero are scored against the lowest total above zero.",
+    "points_position": "Cost points for a covered scenario are 100 times (n minus the product's position) divided by (n minus 1), where n is the number of products that cover the scenario and position 1 is the lowest total. Equal totals share the better position. When one product covers the scenario its points are 100.",
+    "scenario_weighted": "The mean of the product's cost points over the scenarios it covers.",
+    "section_weighted": "For each section in which the product covers at least one scenario, the mean of its cost points over the scenarios it covers there. The score is the mean of those section means.",
+    "only_where_covered": "Scenarios the product does not cover are left out of its cost score. They count in its coverage score."
+   },
+   "capability": {
+    "question": "How many of the sixteen profile capabilities do the vendor's own pages state the product has?",
+    "counted": "A profile item counts as 1 when its state is yes and as 0 when its state is no or not stated. The score measures what the vendor's pages state on the read date, not what the product can do.",
+    "item_weighted": "100 times the number of items counted, divided by 16. Every item has the same weight.",
+    "group_weighted": "For each of the four groups below, the share of its items counted. The score is 100 times the mean of the four shares. Every group has the same weight.",
+    "groups": {
+     "access_control": [
+      "P03_sso",
+      "P04_two_factor",
+      "P09_screenshot_protection",
+      "P10_view_only"
+     ],
+     "deal_workflow": [
+      "P01_qa_workflow",
+      "P05_esignature",
+      "P06_ai_features",
+      "P07_redaction",
+      "P08_bulk_upload_index"
+     ],
+     "assurance": [
+      "P02_audit_log",
+      "P11_certifications",
+      "P12_data_residency"
+     ],
+     "service_and_platform": [
+      "P13_free_trial",
+      "P14_support",
+      "P15_api_integrations",
+      "P16_custom_branding"
+     ]
+    },
+    "seven_features": "The seven scored features are left out of this score. They are recorded plan by plan and only for products with a published plan, and they already decide coverage."
+   }
+  },
+  "methods": {
+   "M1_published_order": {
+    "title": "Published order",
+    "rule": "The main order, unchanged: coverage rate, then the median total. Shown beside the other methods for comparison.",
+    "products": "indexed"
+   },
+   "M2_price_score": {
+    "title": "Price score",
+    "rule": "The mean, over every scenario in the spec, of the product's cost points by the ratio rule, with 0 for a scenario it does not cover. One number from 0 to 100 in place of coverage first and the median second. It equals the scenario-weighted coverage score times the scenario-weighted cost score, divided by 100. Highest first.",
+    "products": "indexed"
+   },
+   "M3_placement_points": {
+    "title": "Placement points",
+    "rule": "In each scenario a product that covers it gets one point for every other indexed product it beats there: a product with a higher total, or a product that does not cover the scenario. Two products with the same total get half a point each. A product that does not cover the scenario gets no point in it. Points are added over all scenarios and shown as a percentage of the most a product could get, which is the number of scenarios times one less than the number of indexed products. Highest first. This is a Borda count with the scenarios as voters.",
+    "products": "indexed"
+   },
+   "M4_head_to_head_record": {
+    "title": "Head to head record",
+    "rule": "For each pair of indexed products, count the scenarios in which each beats the other: a lower total, or covering a scenario the other does not. A scenario neither covers, or with equal totals, counts for neither. The product that beats the other in more scenarios is ahead in that pair; equal counts leave the pair level. A product's record is the number of pairs in which it is ahead, level and behind. Order: pairs ahead minus pairs behind, highest first; then placement points, highest first. This is Copeland's rule with the scenarios as voters.",
+    "products": "indexed"
+   },
+   "M5_capability_breadth": {
+    "title": "Capability breadth",
+    "rule": "The item-weighted capability score, shown with the count out of 16 and with the numbers of items stated as no and not stated. Highest first.",
+    "products": "all"
+   },
+   "M6_benchmark_index": {
+    "title": "Benchmark index",
+    "rule": "The weighted mean of the coverage score, the cost score and the capability score. In the default form each dimension has a weight of one third, cost points use the ratio rule, coverage and cost are scenario-weighted, capability is item-weighted and the mean is arithmetic. Highest first.",
+    "products": "indexed"
+   }
+  },
+  "weights": {
+   "basis": "No weight in this file was set by looking at a result. Where there is no agreed reason to weight one dimension above another, the default is equal weights. Because any single set of weights is a choice, the index is also published for every priority order and for every weight set on a grid, and the reader can enter their own.",
+   "equal": {
+    "coverage": "1/3",
+    "cost": "1/3",
+    "capability": "1/3"
+   },
+   "priority_orders": "The six ways to put the three dimensions in order of importance. Each order is turned into weights by the rank order centroid rule: with three dimensions the first gets 11/18, the second 5/18 and the third 2/18. Run in the default form of the index.",
+   "grid": "Every set of three weights that are multiples of 0.05 and add up to 1, including the sets in which a weight is 0: 231 sets.",
+   "within_dimensions": "Scenarios: equal weight per scenario, or equal weight per section. Capability items: equal weight per item, or equal weight per group. Both forms of each are defined under dimensions and both are run."
+  },
+  "weight_space": {
+   "configurations": "Sixteen forms of the index: cost points by ratio or by position; coverage and cost both scenario-weighted or both section-weighted; capability item-weighted or group-weighted; arithmetic or geometric mean.",
+   "geometric": "The weighted geometric mean is the product of each dimension score raised to its weight. A dimension with a weight of 0 is left out. A dimension score of 0 with a weight above 0 gives an index of 0.",
+   "variants": "Sixteen configurations times 231 weight sets: 3,696 variants. Every one is run.",
+   "reported": "For each indexed product: the share of the 3,696 variants in which it holds each position, the share in which it is first and the share in which it is in the first three, and its best, worst and median position. The same over the 231 weight sets of the default configuration. For each product that is first at one or more of those 231 weight sets, the mean of the weight sets at which it is first. A weight set at which products share first place counts for each of them.",
+   "reports_does_not_rule": "The weight space reports. It replaces neither the main order nor the default index."
+  },
+  "agreement": "Kendall's tau between the orders of every two methods, over the products present in both, with products that share a position taken in alphabetical order.",
+  "ties_and_rounding": "Scores are computed in full and compared after rounding to six decimal places. Products with equal scores share the better position and are listed alphabetically. Pages show scores to one decimal place.",
+  "worked_example": "Each method page shows the arithmetic for one product: the product that is first in the main order, whichever it is.",
+  "reader_tool": "A page on which the reader sets the three weights, the form of each dimension and which of the sixteen capabilities to count. It applies the formulas above, in the reader's browser, to the published totals and profile. It is a second implementation, in JavaScript, and must reproduce every dimension score and every one of the 3,696 variants.",
+  "pages": "One page for the list of methods, one for each of M2 to M6, one for the weights and the weight space, and one for the reader's own weights. These pages are built whatever the results are. None of them is conditional on the position of any product.",
+  "outputs": [
+   "results/methods.json",
+   "results/method_orders.csv",
+   "results/dimension_scores.csv",
+   "results/weight_space.csv"
+  ],
+  "references": [
+   {
+    "id": "oecd_jrc_2008",
+    "used_for": "Steps of a composite index: normalisation, weighting, aggregation, and uncertainty and sensitivity analysis; equal weights as the default when there is no agreed basis for others.",
+    "citation": "OECD and European Commission Joint Research Centre (2008), Handbook on Constructing Composite Indicators: Methodology and User Guide. OECD Publishing.",
+    "url": "https://doi.org/10.1787/9789264043466-en"
+   },
+   {
+    "id": "stilger_2017",
+    "used_for": "The ratio rule for cost points: lowest price divided by the bid price, one of the formulas used to score price in public tenders.",
+    "citation": "Stilger, P. S., Siderius, J. and van Raaij, E. M. (2017), A comparative study of formulas for choosing the economically most advantageous tender. Journal of Public Procurement 17(1), 89-125.",
+    "url": "https://doi.org/10.1108/JOPP-17-01-2017-B004"
+   },
+   {
+    "id": "pacuit_2019",
+    "used_for": "Borda count (placement points) and Copeland's rule (head to head record).",
+    "citation": "Pacuit, E. (2019), Voting Methods. Stanford Encyclopedia of Philosophy, first published 3 August 2011, substantive revision 24 June 2019.",
+    "url": "https://plato.stanford.edu/entries/voting-methods/"
+   },
+   {
+    "id": "barron_barrett_1996",
+    "used_for": "Rank order centroid weights for the six priority orders.",
+    "citation": "Barron, F. H. and Barrett, B. E. (1996), Decision quality using ranked attribute weights. Management Science 42(11), 1515-1523.",
+    "url": "https://doi.org/10.1287/mnsc.42.11.1515"
+   },
+   {
+    "id": "lahdelma_1998",
+    "used_for": "Looking at the whole space of weights in place of one chosen set.",
+    "citation": "Lahdelma, R., Hokkanen, J. and Salminen, P. (1998), SMAA - Stochastic multiobjective acceptability analysis. European Journal of Operational Research 106(1), 137-143.",
+    "url": "https://doi.org/10.1016/S0377-2217(97)00163-X"
+   },
+   {
+    "id": "lahdelma_salminen_2001",
+    "used_for": "The share of weight sets at which a product holds each position (rank acceptability).",
+    "citation": "Lahdelma, R. and Salminen, P. (2001), SMAA-2: Stochastic multicriteria acceptability analysis for group decision making. Operations Research 49(3), 444-454.",
+    "url": "https://doi.org/10.1287/opre.49.3.444.11220"
+   },
+   {
+    "id": "kendall_1938",
+    "used_for": "Agreement between two orders.",
+    "citation": "Kendall, M. G. (1938), A new measure of rank correlation. Biometrika 30(1-2), 81-93.",
+    "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+   }
+  ],
+  "references_note": "Each reference was checked on 2026-12-11 against the publisher's record of its DOI or against the page itself. A reference names where a rule comes from. It is not an endorsement of this benchmark by its authors.",
+  "registered": {
+   "purpose": "Four further methods, M7 to M10. They differ from M2 to M6 in how they are published. Each rule is put on the site and saved in a public web archive before the method is run on the published data, so a reader can check the order of events without taking this site's word for it.",
+   "procedure": {
+    "registered_on": "2026-12-11",
+    "run_not_before": "2026-12-12T00:00:00Z",
+    "steps": [
+     "The rule of each method is written in this block, with every number it uses, and this file is committed.",
+     "The code that computes the methods (tools/registered.py and tools/registered.js) is written and committed before the run. It is tried only on made-up cases and on a blinded copy of the data.",
+     "This file, the code and the method pages are published on the site with no result.",
+     "Copies of the published file and pages are saved in the Internet Archive's Wayback Machine, which dates them. Their addresses are listed in benchmark/registrations.json and on the registration page.",
+     "No earlier than run_not_before the methods are run once on the published data. The result is published as computed, and copies of it are saved in the same archive."
+    ],
+    "blinded_copy": "tools/blind.py makes the blinded copy. In it every product keeps its name and is given the plans of a product drawn at random and the profile of a product drawn at random, every price is multiplied by a random factor between 0.5 and 2, and feature states and limits are moved at random between plans. The draws come from the operating system's random source and are not stored. A result computed on the blinded copy says nothing about any product.",
+    "guard": "tools/registered.py stops with an error when it is asked to read the published results before run_not_before, or when benchmark/registrations.json lists no archived copy of this file. Before that time it runs only on a directory that tools/blind.py has marked as blinded.",
+    "what_was_known": "The data the methods read was already published when this block was written: the scenario totals, the plans in data/vendors.json and the profile. No output of M7 to M10 on that data existed. One thing M10 repeats was already published: under the stability report's variant E_admins_x2, the first five products and the positions of the products that cover every scenario.",
+    "later_methods": "A method added after these is registered in the same way, in a new spec version."
+   },
+   "inputs": "results/scenario_results.csv, data/vendors.json and data/profile.json as published under this spec version, the scenarios and sections in this file, and the scorer tools/score.py. Nothing else: no rating, review, editorial score or figure from outside the vendor's own pages.",
+   "products": {
+    "indexed": "As in methods.products: a product is indexed when it covers at least one scenario at a published price. M7, M8 and M10 are computed for indexed products.",
+    "rated": "M9 is computed for every product with at least one plan listed in data/vendors.json whose pricing page could be read."
+   },
+   "methods": {
+    "M7_worst_case": {
+     "title": "Worst case",
+     "question": "If one product is used for every kind of deal in a scope, how far above the lowest price is it in its worst scenario?",
+     "scopes": "The whole benchmark, and each section.",
+     "rule": "A product is eligible in a scope when it covers every scenario of the scope. Its worst-case score there is the lowest of its cost points by the ratio rule (methods.dimensions.cost.points_ratio) over the scenarios of the scope. A score of 100 means the product has the lowest total in every scenario of the scope. A score of 50 means that in its worst scenario its total is twice the lowest. Highest first. When the lowest points occur in more than one scenario, the first of them in the order of this file is named.",
+     "regret": "This is the minimax regret rule. The regret of a product in a scenario is the share of its total that lies above the lowest total, which is 1 minus its cost points divided by 100. The rule orders products by their largest regret over the scenarios, smallest first.",
+     "in_usd": "Beside the score the result gives the product's largest difference in USD from the lowest total over the scenarios of the scope, and the scenario where it occurs. The difference is taken from the lowest total in the scenario, a total of zero included.",
+     "not_eligible": "A product that does not cover every scenario of a scope is not ordered in it. It is listed with the number of the scope's scenarios it covers and with the lowest of its cost points over those it covers.",
+     "products": "indexed"
+    },
+    "M8_rank_intervals": {
+     "title": "Rank intervals",
+     "question": "How far does a product's position depend on which scenarios are in the set and on how often each one counts?",
+     "resample": "One resample draws as many scenarios as this file has (37), one at a time and with replacement, from the scenarios in their order in this file. A scenario drawn more than once counts that many times.",
+     "orders": "For each resample the indexed products are ordered twice. By the main rule: the number of drawn scenarios the product covers, highest first, then the median of its totals over the drawn scenarios it covers, lowest first. By the default form of the benchmark index (methods.methods.M6_benchmark_index): the coverage score is 100 times the number of drawn scenarios covered divided by the number drawn, the cost score is the mean of the product's cost points by the ratio rule over the drawn scenarios it covers, each point being the one that scenario has in the published run, and the capability score is unchanged. In both orders products equal on the numbers compared share the better position, and a product that covers none of the drawn scenarios is placed after every product that covers one.",
+     "resamples": 10000,
+     "reported": "For each product and each of the two orders: the share of resamples in which it is first, the share in which it is in the first three, its median position, the interval from the 2.5th to the 97.5th percentile of its position, and the number of resamples at each position. The percentile p of the 10,000 positions sorted from best to worst is the one at place ceil(p times 100), counting from 1: places 250, 5,000 and 9,750.",
+     "generator": "The draws come from a 32-bit xorshift generator with the shifts 13, 17 and 5. One step: x becomes x xor (x shifted left by 13), then x xor (x shifted right by 17), then x xor (x shifted left by 5), keeping the low 32 bits each time. The generator starts at the seed and its first 64 outputs are discarded. Each draw takes the next output x and picks the scenario at index floor(x times n divided by 2 to the power 32), counting from 0, where n is the number of scenarios. The resamples are drawn one after another from the same stream.",
+     "seed": 20261211,
+     "seed_note": "The seed is the date of registration written as a number. No other seed was tried.",
+     "reading": "The scenarios were written to cover kinds of use. They are not a random sample of deals, so the interval is not a confidence interval for a population of deals. It shows how far the published positions rest on the make-up of the scenario set.",
+     "products": "indexed"
+    },
+    "M9_disclosure_rate": {
+     "title": "Disclosure rate",
+     "question": "How many of the benchmark's questions about a plan do the vendor's own pages answer?",
+     "plans": "Every plan listed for the product in data/vendors.json: the plans its pricing page names, plans sold only by quote included. Plans left out of the data with a reason (left_out_plans) are not counted.",
+     "questions": {
+      "price": "Is a price published for the plan under the price rule (price_rule.published)?",
+      "features": "For each of the seven scored features: is it stated for the plan, as included, as an add-on or as not included?",
+      "seats": "Is the number of seats in the plan stated, as a number or as unlimited, or is the price given per seat?",
+      "storage": "Is the storage in the plan stated, as an amount, as unlimited or as an amount per seat?",
+      "viewers": "Is the number of outside viewers stated, as a number or as unlimited?"
+     },
+     "rule": "Eleven questions are asked of every plan: one on price, seven on features and three on limits. A question is answered when the data records an answer taken from the vendor's pages, and not answered when the data records that the pages do not state it. The disclosure rate is 100 times the number of answered questions, divided by eleven times the number of plans. Highest first.",
+     "what_it_measures": "An answer of no counts the same as an answer of yes. The rate measures how much the vendor's pages state on the read date. It does not measure what the product offers or whether the pages are right.",
+     "left_out": "Document limits are left out. The field is not recorded for every plan, so the data cannot tell a page that states no limit from a plan for which none was recorded.",
+     "not_rated": "A product is not rated when no plan is listed for it, because its prices are by quote only and the seven features were not read plan by plan, or when its pricing page could not be read on the read date.",
+     "beside": "Beside the rate the result gives, for every product in the benchmark, the number of the sixteen profile items its pages state either way and whether a price is published.",
+     "products": "rated"
+    },
+    "M10_team_growth": {
+     "title": "Team growth",
+     "question": "What happens to the order, and to each product's price, when the team is twice and four times as large?",
+     "sizes": [
+      2,
+      4
+     ],
+     "rule": "Every scenario is priced again with its number of admins multiplied by 2 and by 4, and nothing else changed. The scorer and every price and evidence rule are those of the main order. For each size the indexed products are ordered by the main rule: the number of scenarios covered at that size, highest first, then the median total at that size, lowest first. Products equal on both share the better position, and a product that covers no scenario at that size is placed after every product that covers one.",
+     "growth_factor": "For each product and each size: the median, over the scenarios it covers at both the published size and the larger size with a total above zero at the published size, of the total at the larger size divided by the total at the published size. A factor of 1 means the price does not change with the team. A factor equal to the size means it grows in step with the team. Scenarios that are free at the published size are left out of the factor and counted: those still free at the larger size, and those paid at it.",
+     "kept": "For each product and each size: the number of scenarios it covers at that size, and the number it covers at the published size and no longer covers at the larger one.",
+     "check": "The order at twice the team is the same computation as the stability report's variant E_admins_x2 (robustness.scenario_size) and must agree with it: the same number of products with coverage and the same first five products.",
+     "products": "indexed"
+    }
+   },
+   "agreement": "Kendall's tau between the main order and each of three orders: M10 at twice the team, M10 at four times the team, and M9. It is taken over the products present in both, with products that share a position taken in alphabetical order, as in methods.agreement.",
+   "ties_and_rounding": "As in methods.ties_and_rounding. Every number compared is first rounded to six decimal places. Products equal on the numbers compared share the better position and are listed alphabetically. Pages show scores and factors to one or two decimal places.",
+   "second_implementation": "tools/registered.js computes M7 to M10 a second time in JavaScript, M10 with the JavaScript scorer tools/calc.js. tools/test_registered.js must find every score, position, count, factor and interval of the Python output again, all 10,000 resamples included.",
+   "pages": "One page for the registration record and one page for each of M7 to M10. A method page is published with its rule before the run and gains its result after it. These pages are built whatever the results are. None of them is conditional on the position of any product.",
+   "outputs": [
+    "results/registered.json",
+    "results/registered.csv"
+   ],
+   "record": "benchmark/registrations.json is the record of the procedure: the hash of this file at registration, the addresses and times of the archived copies, and the time of the run. It is a log, not a rule. It is added to and never rewritten.",
+   "references": [
+    {
+     "id": "savage_1951",
+     "used_for": "The minimax regret rule: choose the option whose largest regret over the possible cases is smallest.",
+     "citation": "Savage, L. J. (1951), The Theory of Statistical Decision. Journal of the American Statistical Association, 46(253), 55-67.",
+     "url": "https://doi.org/10.1080/01621459.1951.10500768"
+    },
+    {
+     "id": "efron_1979",
+     "used_for": "The bootstrap: resampling the observed set with replacement to see how far a statistic depends on the sample.",
+     "citation": "Efron, B. (1979), Bootstrap Methods: Another Look at the Jackknife. The Annals of Statistics, 7(1), 1-26.",
+     "url": "https://doi.org/10.1214/aos/1176344552"
+    },
+    {
+     "id": "marsaglia_2003",
+     "used_for": "The xorshift generator and its shifts 13, 17 and 5.",
+     "citation": "Marsaglia, G. (2003), Xorshift RNGs. Journal of Statistical Software, 8(14).",
+     "url": "https://doi.org/10.18637/jss.v008.i14"
+    },
+    {
+     "id": "nosek_2018",
+     "used_for": "Registering the rule of an analysis before its result is known, so that the rule cannot follow the result.",
+     "citation": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C. and Mellor, D. T. (2018), The preregistration revolution. Proceedings of the National Academy of Sciences, 115(11), 2600-2606.",
+     "url": "https://doi.org/10.1073/pnas.1708274114"
+    },
+    {
+     "id": "maccoun_perlmutter_2015",
+     "used_for": "Blind analysis: checking a method on data in which the result is hidden.",
+     "citation": "MacCoun, R. and Perlmutter, S. (2015), Blind analysis: Hide results to seek the truth. Nature, 526(7572), 187-189.",
+     "url": "https://doi.org/10.1038/526187a"
+    }
+   ],
+   "references_note": "Each reference was checked on 2026-12-11 against the DOI registry's record of it. A reference names where a rule or a procedure comes from. It is not an endorsement of this benchmark by its authors."
+  }
+ }
+}

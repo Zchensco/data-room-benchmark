@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "Data Room Benchmark: prices of 40 virtual data room products across 37 deal scenarios"
+authors:
+  - name: "Data Room Benchmark"
+    website: "https://dataroombenchmark.com/"
+version: "3.2.0"
+date-released: 2026-12-09
+url: "https://dataroombenchmark.com/"
+license: CC-BY-4.0
+keywords:
+  - virtual data room
+  - data room pricing
+  - software pricing
+  - benchmark
+  - due diligence
+  - mergers and acquisitions
+  - startup fundraising
+  - public procurement

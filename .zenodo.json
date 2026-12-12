@@ -1,0 +1,36 @@
+{
+ "title": "Data Room Benchmark: prices of 40 virtual data room products across 37 deal scenarios",
+ "upload_type": "dataset",
+ "description": "<p>A reproducible price benchmark of virtual data room software. 40 products are priced for 37 defined deal scenarios in 7 sections (startup fundraising, mergers and acquisitions, private funds, real estate and others) using only prices and limits published on each vendor's own website. Every number carries the vendor's quote, the URL and the read date. The rules are fixed in a versioned spec before scoring, and the scorer is included.</p><p>Run read 2026-12-09, spec 3.2.0. Methodology, per-product evidence and a calculator: <a href=\"https://dataroombenchmark.com/\">https://dataroombenchmark.com/</a></p>",
+ "creators": [
+  {
+   "name": "Data Room Benchmark"
+  }
+ ],
+ "keywords": [
+  "virtual data room",
+  "data room pricing",
+  "software pricing",
+  "benchmark",
+  "due diligence",
+  "mergers and acquisitions",
+  "startup fundraising",
+  "public procurement"
+ ],
+ "license": "cc-by-4.0",
+ "version": "3.2.0",
+ "publication_date": "2026-12-09",
+ "language": "eng",
+ "related_identifiers": [
+  {
+   "relation": "isDocumentedBy",
+   "identifier": "https://dataroombenchmark.com/methodology.html",
+   "scheme": "url"
+  },
+  {
+   "relation": "isSupplementTo",
+   "identifier": "https://dataroombenchmark.com/",
+   "scheme": "url"
+  }
+ ]
+}

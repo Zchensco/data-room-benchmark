@@ -1,0 +1,292 @@
+{
+ "note": "The record of the registered methods (spec.methods.registered). A registration is written when the rules are fixed, the archived copies are added when the Internet Archive has saved them, and the run is added when the methods have been run. Entries are added and nothing is rewritten.",
+ "registrations": [
+  {
+   "id": "R1",
+   "methods": [
+    "M7_worst_case",
+    "M8_rank_intervals",
+    "M9_disclosure_rate",
+    "M10_team_growth"
+   ],
+   "spec_version": "3.2.0",
+   "registered_on": "2026-12-11",
+   "run_not_before": "2026-12-12T00:00:00Z",
+   "opened_at": "2026-12-11T00:03:41Z",
+   "spec_sha256": "01ebd52308d88b88ed32966f3cafff97c96540b4239e70966aed4496c02eaeca",
+   "rules_sha256": "4765cb5121025a102b02a3be778cac562d392e003eb8d7a8ba0f30bc2ff65cea",
+   "code_sha256": {
+    "tools/registered.py": "e3c0928d7df3c17ff362dec082a204fecbb95d14902a620d7594716cd9769614",
+    "tools/registered.js": "ef2e93e3879677a6bac6be4b26eafaab3ca4a74c82805cce8d5557b07f196780",
+    "tools/test_registered.py": "c93905709367b6fa038ae558e2c086f1dfdb63917ac94e3b090c228211591029",
+    "tools/test_registered.js": "638bc85fc11dbb163594b52432c5049a71c6b274a5252d676fe35249511cda68",
+    "tools/registered_fixture.json": "84ad4d9bbcf95158786c21004be3e3d72a4510f1ec2a8a2a3e8cb9a1420866d9",
+    "tools/blind.py": "8c951db50030b81aede85a72d502386619aa9b106e00ed3619f883f6c81fcf90",
+    "tools/score.py": "686763aa583dd617909ec7cb21bbb93988e8c265c9d72e610a02de3abaf41c28",
+    "tools/calc.js": "c60953a14cb9ae959f9a3340f7922f83a419076065fc5ea46d203e72c05dfe5a",
+    "tools/robustness.py": "7479e46249c78eacfbff5cf29cf4119408eb5789bd08f7d2261e9192e188d8fa",
+    "tools/methods.py": "5026df8944c06085b55b24ca52c05463a4a866f68a01f1c400829d54b40d3f74"
+   },
+   "inputs_sha256": {
+    "results/scenario_results.csv": "dff450996a85e96f1faee99541501eaf84a2636d86bf4bb8a16e7517a6b430d6",
+    "results/vendor_summary.csv": "473e6915c3376bd205d8f2ddbfd16acd377f9bcafb16d2ac0df0f0a1e7b983e5",
+    "results/run.json": "a06de8347695e3b0f85ede669df1a8446806ba13738c01fe627b5e61cdcbf5cb",
+    "results/robustness.json": "c562586bcd557bc473fa12b0c80fe85dea71e066aaac2f569b712d595e800e65",
+    "results/methods.json": "a7168160d6b112733b4c11792222eaf56c97d37b33cab35243feb766ca840c1a",
+    "data/vendors.json": "b79a45818dc82a90d84408e65d41546dfbd9e0a6a6cbd6e455d76913268645a6",
+    "data/profile.json": "d35f2e8c5bfe0d3e60730353e8e5d324b8d694780cf3ac5f35c6c0e0f5672969"
+   },
+   "inputs_note": "Hashes of the working files the methods read. data/vendors.json in the working directory carries collector notes that the published copy leaves out, so the published copy has another hash: it is listed under archived.",
+   "archived": [
+    {
+     "what": "spec",
+     "url": "https://dataroombenchmark.com/data/spec.json",
+     "archive_url": "https://web.archive.org/web/20261211000428/https://dataroombenchmark.com/data/spec.json",
+     "archived_at": "2026-12-11T00:04:28Z",
+     "sha256": "01ebd52308d88b88ed32966f3cafff97c96540b4239e70966aed4496c02eaeca",
+     "same_as_local_build": true
+    },
+    {
+     "what": "code",
+     "url": "https://dataroombenchmark.com/data/registered.py",
+     "archive_url": "https://web.archive.org/web/20261211000527/https://dataroombenchmark.com/data/registered.py",
+     "archived_at": "2026-12-11T00:05:27Z",
+     "sha256": "e3c0928d7df3c17ff362dec082a204fecbb95d14902a620d7594716cd9769614",
+     "same_as_local_build": true
+    },
+    {
+     "what": "code",
+     "url": "https://dataroombenchmark.com/data/registered.js",
+     "archive_url": "https://web.archive.org/web/20261211000628/https://dataroombenchmark.com/data/registered.js",
+     "archived_at": "2026-12-11T00:06:28Z",
+     "sha256": "ef2e93e3879677a6bac6be4b26eafaab3ca4a74c82805cce8d5557b07f196780",
+     "same_as_local_build": true
+    },
+    {
+     "what": "code",
+     "url": "https://dataroombenchmark.com/data/test_registered.py",
+     "archive_url": "https://web.archive.org/web/20261211000701/https://dataroombenchmark.com/data/test_registered.py",
+     "archived_at": "2026-12-11T00:07:01Z",
+     "sha256": "c93905709367b6fa038ae558e2c086f1dfdb63917ac94e3b090c228211591029",
+     "same_as_local_build": true
+    },
+    {
+     "what": "code",
+     "url": "https://dataroombenchmark.com/data/test_registered.js",
+     "archive_url": "https://web.archive.org/web/20261211000833/https://dataroombenchmark.com/data/test_registered.js",
+     "archived_at": "2026-12-11T00:08:33Z",
+     "sha256": "638bc85fc11dbb163594b52432c5049a71c6b274a5252d676fe35249511cda68",
+     "same_as_local_build": true
+    },
+    {
+     "what": "code",
+     "url": "https://dataroombenchmark.com/data/registered_fixture.json",
+     "archive_url": "https://web.archive.org/web/20261211000923/https://dataroombenchmark.com/data/registered_fixture.json",
+     "archived_at": "2026-12-11T00:09:23Z",
+     "sha256": "84ad4d9bbcf95158786c21004be3e3d72a4510f1ec2a8a2a3e8cb9a1420866d9",
+     "same_as_local_build": true
+    },
+    {
+     "what": "code",
+     "url": "https://dataroombenchmark.com/data/blind.py",
+     "archive_url": "https://web.archive.org/web/20261211001128/https://dataroombenchmark.com/data/blind.py",
+     "archived_at": "2026-12-11T00:11:28Z",
+     "sha256": "8c951db50030b81aede85a72d502386619aa9b106e00ed3619f883f6c81fcf90",
+     "same_as_local_build": true
+    },
+    {
+     "what": "code",
+     "url": "https://dataroombenchmark.com/data/robustness.py",
+     "archive_url": "https://web.archive.org/web/20261211001456/https://dataroombenchmark.com/data/robustness.py",
+     "archived_at": "2026-12-11T00:14:56Z",
+     "sha256": "7479e46249c78eacfbff5cf29cf4119408eb5789bd08f7d2261e9192e188d8fa",
+     "same_as_local_build": true
+    },
+    {
+     "what": "code",
+     "url": "https://dataroombenchmark.com/data/methods.py",
+     "archive_url": "https://web.archive.org/web/20261211001531/https://dataroombenchmark.com/data/methods.py",
+     "archived_at": "2026-12-11T00:15:31Z",
+     "sha256": "5026df8944c06085b55b24ca52c05463a4a866f68a01f1c400829d54b40d3f74",
+     "same_as_local_build": true
+    },
+    {
+     "what": "input",
+     "url": "https://dataroombenchmark.com/data/scenario_results.csv",
+     "archive_url": "https://web.archive.org/web/20261211001713/https://dataroombenchmark.com/data/scenario_results.csv",
+     "archived_at": "2026-12-11T00:17:13Z",
+     "sha256": "dff450996a85e96f1faee99541501eaf84a2636d86bf4bb8a16e7517a6b430d6",
+     "same_as_local_build": true
+    },
+    {
+     "what": "input",
+     "url": "https://dataroombenchmark.com/data/profile.json",
+     "archive_url": "https://web.archive.org/web/20261211001911/https://dataroombenchmark.com/data/profile.json",
+     "archived_at": "2026-12-11T00:19:11Z"
+    },
+    {
+     "what": "page",
+     "url": "https://dataroombenchmark.com/methods/registered.html",
+     "archive_url": "https://web.archive.org/web/20261211002051/https://dataroombenchmark.com/methods/registered.html",
+     "archived_at": "2026-12-11T00:20:51Z"
+    },
+    {
+     "what": "page",
+     "url": "https://dataroombenchmark.com/methods/worst-case.html",
+     "archive_url": "https://web.archive.org/web/20261211002243/https://dataroombenchmark.com/methods/worst-case.html",
+     "archived_at": "2026-12-11T00:22:43Z"
+    },
+    {
+     "what": "page",
+     "url": "https://dataroombenchmark.com/methods/rank-intervals.html",
+     "archive_url": "https://web.archive.org/web/20261211002458/https://dataroombenchmark.com/methods/rank-intervals.html",
+     "archived_at": "2026-12-11T00:24:58Z",
+     "sha256": "db8285aa2b0297cbae88d8d4db4a7c4140423054bd60afb7afcfda08379666d1",
+     "same_as_local_build": true
+    },
+    {
+     "what": "page",
+     "url": "https://dataroombenchmark.com/methods/team-growth.html",
+     "archive_url": "https://web.archive.org/web/20261211002743/https://dataroombenchmark.com/methods/team-growth.html",
+     "archived_at": "2026-12-11T00:27:43Z",
+     "sha256": "2abf3668679456d66f488063f12f65af8f2abf89792b7799907d4e48d673247d",
+     "same_as_local_build": true
+    },
+    {
+     "what": "code",
+     "url": "https://dataroombenchmark.com/data/score.py",
+     "archive_url": "https://web.archive.org/web/20261211001201/https://dataroombenchmark.com/data/score.py",
+     "archived_at": "2026-12-11T00:12:01Z",
+     "sha256": "686763aa583dd617909ec7cb21bbb93988e8c265c9d72e610a02de3abaf41c28",
+     "same_as_local_build": true
+    },
+    {
+     "what": "code",
+     "url": "https://dataroombenchmark.com/data/calc.js",
+     "archive_url": "https://web.archive.org/web/20261211001316/https://dataroombenchmark.com/data/calc.js",
+     "archived_at": "2026-12-11T00:13:16Z",
+     "sha256": "c60953a14cb9ae959f9a3340f7922f83a419076065fc5ea46d203e72c05dfe5a",
+     "same_as_local_build": true
+    },
+    {
+     "what": "input",
+     "url": "https://dataroombenchmark.com/data/vendors.json",
+     "archive_url": "https://web.archive.org/web/20261211001750/https://dataroombenchmark.com/data/vendors.json",
+     "archived_at": "2026-12-11T00:17:50Z",
+     "sha256": "1fb0ff78b021d01fd97c6fdcf14de5f2f17f5397a9d677453fa23fe069c10063",
+     "same_as_local_build": true
+    },
+    {
+     "what": "page",
+     "url": "https://dataroombenchmark.com/methods/disclosure-rate.html",
+     "archive_url": "https://web.archive.org/web/20261211002610/https://dataroombenchmark.com/methods/disclosure-rate.html",
+     "archived_at": "2026-12-11T00:26:10Z",
+     "sha256": "3d97bda6778974952dd4fc175bad8c1ebfa977ca66190e973a92a0a43391b50b",
+     "same_as_local_build": true
+    }
+   ],
+   "amendments": [],
+   "run": {
+    "run_at": "2026-12-12T04:48:39Z",
+    "spec_version": "3.2.0",
+    "read_date": "2026-12-09",
+    "results_sha256": {
+     "registered.json": "88b7332d1010f02c8d7c529594d52aa101de93e171f032607578c0f93dd343b6",
+     "registered.csv": "5b26b261b33dbcd22f4bdef11cc07a40feb7edaf8f6afcd68c2662b7335a0796"
+    },
+    "code_unchanged_since_registration": true,
+    "inputs_unchanged_since_registration": true,
+    "inputs_changed": [],
+    "checks": {
+     "identity_resample_gives_the_published_index": true,
+     "identity_resample_gives_the_published_order": true,
+     "team_x2_agrees_with_stability_report": true
+    },
+    "archived": [
+     {
+      "what": "result",
+      "url": "https://dataroombenchmark.com/data/registered.json",
+      "archive_url": "https://web.archive.org/web/20261212044934/https://dataroombenchmark.com/data/registered.json",
+      "archived_at": "2026-12-12T04:49:34Z",
+      "sha256": "88b7332d1010f02c8d7c529594d52aa101de93e171f032607578c0f93dd343b6",
+      "same_as_local_build": true
+     },
+     {
+      "what": "result",
+      "url": "https://dataroombenchmark.com/data/registered.csv",
+      "archive_url": "https://web.archive.org/web/20261212045014/https://dataroombenchmark.com/data/registered.csv",
+      "archived_at": "2026-12-12T04:50:14Z",
+      "sha256": "5b26b261b33dbcd22f4bdef11cc07a40feb7edaf8f6afcd68c2662b7335a0796",
+      "same_as_local_build": true
+     },
+     {
+      "what": "page",
+      "url": "https://dataroombenchmark.com/methods/registered.html",
+      "archive_url": "https://web.archive.org/web/20261212045104/https://dataroombenchmark.com/methods/registered.html",
+      "archived_at": "2026-12-12T04:51:04Z",
+      "sha256": "b2363e4398d290d15bb8afaa092fa7376a92979bf7be92cbf5592e18a9aeea10",
+      "same_as_local_build": true
+     },
+     {
+      "what": "page",
+      "url": "https://dataroombenchmark.com/methods/worst-case.html",
+      "archive_url": "https://web.archive.org/web/20261212045156/https://dataroombenchmark.com/methods/worst-case.html",
+      "archived_at": "2026-12-12T04:51:56Z",
+      "sha256": "13aa342959c5b0dafcbd0055b63fd5e82410dccdd30e9c5e5ad17a6e28256b91",
+      "same_as_local_build": true
+     },
+     {
+      "what": "page",
+      "url": "https://dataroombenchmark.com/methods/rank-intervals.html",
+      "archive_url": "https://web.archive.org/web/20261212045310/https://dataroombenchmark.com/methods/rank-intervals.html",
+      "archived_at": "2026-12-12T04:53:10Z",
+      "sha256": "54ef1c1263d17895ff18c887afbcc4c8cd72e79de5d69da4a72e8bac1d011790",
+      "same_as_local_build": true
+     },
+     {
+      "what": "page",
+      "url": "https://dataroombenchmark.com/methods/disclosure-rate.html",
+      "archive_url": "https://web.archive.org/web/20261212045358/https://dataroombenchmark.com/methods/disclosure-rate.html",
+      "archived_at": "2026-12-12T04:53:58Z",
+      "sha256": "4d3f912fcca0010cdc25b49fea36291199a764ba6360bd7427b65456fe0c8580",
+      "same_as_local_build": true
+     },
+     {
+      "what": "page",
+      "url": "https://dataroombenchmark.com/methods/team-growth.html",
+      "archive_url": "https://web.archive.org/web/20261212045549/https://dataroombenchmark.com/methods/team-growth.html",
+      "archived_at": "2026-12-12T04:55:49Z",
+      "sha256": "b528a97a68445a131ca575524276c193191bd562457f9713fb0abb5ca9e68ccc",
+      "same_as_local_build": true
+     }
+    ]
+   },
+   "read_back": [
+    {
+     "at": "2026-12-11T00:41:49Z",
+     "url": "https://dataroombenchmark.com/data/profile.json",
+     "archive_url": "https://web.archive.org/web/20261211001911/https://dataroombenchmark.com/data/profile.json",
+     "sha256": "c18527a96ec978e0eb562d2ccf8fc72a493aa0e759d365601708db11a877c18f"
+    },
+    {
+     "at": "2026-12-11T00:41:58Z",
+     "url": "https://dataroombenchmark.com/methods/registered.html",
+     "archive_url": "https://web.archive.org/web/20261211002051/https://dataroombenchmark.com/methods/registered.html",
+     "sha256": "9a97c0eb734f62e6002b092d18fc5fa2f2fc938b1fffd72552e92d5e55623f71"
+    },
+    {
+     "at": "2026-12-11T00:42:08Z",
+     "url": "https://dataroombenchmark.com/methods/worst-case.html",
+     "archive_url": "https://web.archive.org/web/20261211002243/https://dataroombenchmark.com/methods/worst-case.html",
+     "sha256": "5f86488e36cf3da38c6af486ae3225e144b36e04d3b67fc70591b8a73ffa20bb"
+    }
+   ],
+   "notes": [
+    {
+     "at": "2026-12-11T00:42:28Z",
+     "text": "The published copy of data/profile.json leaves out three working fields of each entry (snapshot, verified and note), in the same way as the published copy of data/vendors.json leaves out four working fields of each vendor (source_batch, notes, left_out_plans and overrides). Its hash is therefore not the hash recorded for data/profile.json under inputs_sha256, which is the hash of the working file. The hash of the published copy is c18527a96ec978e0eb562d2ccf8fc72a493aa0e759d365601708db11a877c18f, the hash of its archived copy listed under read_back. The note written when the registration was opened names only vendors.json. registered.py and registered.js read none of the fields left out."
+    }
+   ]
+  }
+ ]
+}
