@@ -1,19 +1,13 @@
 {
  "full_coverage_products": [
-  "HelpRange",
   "Peony",
   "Papermark",
   "Plox",
   "Visible",
   "Digify"
  ],
- "published_covered_cells": 430,
+ "published_covered_cells": 393,
  "published_order": [
-  {
-   "covered": 37,
-   "median_total_usd": 294.0,
-   "vendor": "HelpRange"
-  },
   {
    "covered": 37,
    "median_total_usd": 900.0,
@@ -115,103 +109,88 @@
    "vendor": "ONYX"
   }
  ],
- "spec_version": "3.2.0",
+ "spec_version": "3.3.0",
  "summary": {
-  "first_three_same_set": 67,
-  "first_three_unchanged": 63,
-  "first_unchanged": 72,
+  "first_three_same_set": 68,
+  "first_three_unchanged": 61,
+  "first_unchanged": 66,
   "median_kendall_tau": 1.0,
   "position_counts": {
    "Digify": {
     "1": 0,
     "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 2,
-    "6": 67,
-    "7": 1,
+    "3": 1,
+    "4": 3,
+    "5": 67,
+    "6": 1,
+    "7": 0,
     "8": 0
    },
-   "HelpRange": {
-    "1": 72,
-    "2": 0,
-    "3": 0,
+   "Papermark": {
+    "1": 5,
+    "2": 65,
+    "3": 3,
     "4": 0,
     "5": 0,
     "6": 0,
     "7": 0,
     "8": 0
    },
-   "Papermark": {
-    "1": 0,
-    "2": 6,
-    "3": 64,
-    "4": 3,
+   "Peony": {
+    "1": 66,
+    "2": 4,
+    "3": 2,
+    "4": 1,
     "5": 0,
     "6": 0,
     "7": 0,
     "8": 0
    },
-   "Peony": {
+   "Plox": {
     "1": 1,
-    "2": 65,
-    "3": 5,
+    "2": 4,
+    "3": 64,
     "4": 1,
     "5": 1,
     "6": 0,
     "7": 0,
     "8": 0
    },
-   "Plox": {
-    "1": 0,
-    "2": 1,
-    "3": 4,
-    "4": 64,
-    "5": 1,
-    "6": 1,
-    "7": 0,
-    "8": 0
-   },
    "Visible": {
     "1": 0,
     "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 66,
-    "6": 2,
+    "3": 2,
+    "4": 66,
+    "5": 2,
+    "6": 0,
     "7": 0,
     "8": 0
    }
   },
   "position_range": {
    "Digify": [
-    4,
-    7,
-    1
-   ],
-   "HelpRange": [
-    1,
-    1,
+    3,
+    6,
     1
    ],
    "Papermark": [
-    2,
-    4,
+    1,
+    3,
     0
    ],
    "Peony": [
     1,
-    5,
+    4,
     0
    ],
    "Plox": [
-    2,
-    6,
+    1,
+    5,
     2
    ],
    "Visible": [
-    4,
-    6,
+    3,
+    5,
     3
    ]
   },
@@ -219,41 +198,40 @@
  },
  "variants": [
   {
-   "covered_cells": 430,
+   "covered_cells": 393,
    "description": "mean whole-scenario total instead of the median",
    "first_five": [
-    "HelpRange",
     "Papermark",
     "Peony",
     "Plox",
-    "Visible"
+    "Visible",
+    "Digify"
    ],
    "first_three_same_set": true,
    "first_three_unchanged": false,
-   "first_unchanged": true,
+   "first_unchanged": false,
    "group": "aggregation",
-   "kendall_tau": 0.99,
+   "kendall_tau": 0.989,
    "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 2,
-    "Peony": 3,
-    "Plox": 4,
-    "Visible": 5
+    "Digify": 5,
+    "Papermark": 1,
+    "Peony": 2,
+    "Plox": 3,
+    "Visible": 4
    },
-   "products_with_coverage": 21,
+   "products_with_coverage": 20,
    "scenarios": 37,
    "variant": "A1_mean"
   },
   {
-   "covered_cells": 430,
+   "covered_cells": 393,
    "description": "geometric mean, over covered scenarios, of the product's total divided by the lowest total in that scenario",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark",
     "Plox",
-    "Visible"
+    "Visible",
+    "Digify"
    ],
    "first_three_same_set": true,
    "first_three_unchanged": true,
@@ -261,80 +239,77 @@
    "group": "aggregation",
    "kendall_tau": 1.0,
    "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
    },
-   "products_with_coverage": 21,
+   "products_with_coverage": 20,
    "scenarios": 37,
    "variant": "A2_cost_index"
   },
   {
-   "covered_cells": 430,
+   "covered_cells": 393,
    "description": "mean position within each covered scenario",
    "first_five": [
-    "HelpRange",
     "Papermark",
     "Peony",
     "Plox",
-    "Visible"
+    "Visible",
+    "Digify"
    ],
    "first_three_same_set": true,
    "first_three_unchanged": false,
-   "first_unchanged": true,
+   "first_unchanged": false,
    "group": "aggregation",
-   "kendall_tau": 0.99,
+   "kendall_tau": 0.989,
    "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 2,
-    "Peony": 3,
-    "Plox": 4,
-    "Visible": 5
+    "Digify": 5,
+    "Papermark": 1,
+    "Peony": 2,
+    "Plox": 3,
+    "Visible": 4
    },
-   "products_with_coverage": 21,
+   "products_with_coverage": 20,
    "scenarios": 37,
    "variant": "A3_mean_position"
   },
   {
-   "covered_cells": 430,
+   "covered_cells": 393,
    "description": "number of scenarios in which the product is among the three lowest totals, highest first",
    "first_five": [
-    "HelpRange",
     "Papermark",
-    "Peony",
     "Plox",
-    "Visible"
+    "Peony",
+    "Visible",
+    "Digify"
    ],
    "first_three_same_set": true,
    "first_three_unchanged": false,
-   "first_unchanged": true,
+   "first_unchanged": false,
    "group": "aggregation",
-   "kendall_tau": 0.99,
+   "kendall_tau": 0.979,
    "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 2,
+    "Digify": 5,
+    "Papermark": 1,
     "Peony": 3,
-    "Plox": 4,
-    "Visible": 5
+    "Plox": 2,
+    "Visible": 4
    },
-   "products_with_coverage": 21,
+   "products_with_coverage": 20,
    "scenarios": 37,
    "variant": "A4_lowest_three_count"
   },
   {
-   "covered_cells": 430,
+   "covered_cells": 393,
    "description": "median total only, coverage ignored, among products covering at least half of the scenarios",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark",
     "Plox",
-    "Visible"
+    "Visible",
+    "Digify"
    ],
    "first_three_same_set": true,
    "first_three_unchanged": true,
@@ -342,14 +317,13 @@
    "group": "aggregation",
    "kendall_tau": 1.0,
    "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
    },
-   "products_with_coverage": 12,
+   "products_with_coverage": 11,
    "scenarios": 37,
    "variant": "A5_median_only"
   },
@@ -363,14 +337,13 @@
     "Digify",
     "Onehub"
    ],
-   "first_three_same_set": false,
-   "first_three_unchanged": false,
-   "first_unchanged": false,
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
    "group": "rules",
    "kendall_tau": 0.981,
    "positions": {
     "Digify": 4,
-    "HelpRange": null,
     "Papermark": 2,
     "Peony": 1,
     "Plox": 3,
@@ -381,118 +354,61 @@
    "variant": "B1_strict_storage"
   },
   {
-   "covered_cells": 316,
+   "covered_cells": 279,
    "description": "a viewer limit the vendor does not state fails",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark",
     "Digify",
-    "Onehub"
+    "Onehub",
+    "Virtual Vaults"
    ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
+   "first_three_same_set": false,
+   "first_three_unchanged": false,
    "first_unchanged": true,
    "group": "rules",
    "kendall_tau": 1.0,
    "positions": {
-    "Digify": 4,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
+    "Digify": 3,
+    "Papermark": 2,
+    "Peony": 1,
     "Plox": null,
     "Visible": null
    },
-   "products_with_coverage": 14,
+   "products_with_coverage": 13,
    "scenarios": 37,
    "variant": "B2_strict_viewers"
   },
   {
-   "covered_cells": 111,
+   "covered_cells": 74,
    "description": "a document limit the vendor does not state fails",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark"
    ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
+   "first_three_same_set": false,
+   "first_three_unchanged": false,
    "first_unchanged": true,
    "group": "rules",
    "kendall_tau": 1.0,
    "positions": {
     "Digify": null,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
+    "Papermark": 2,
+    "Peony": 1,
     "Plox": null,
     "Visible": null
    },
-   "products_with_coverage": 3,
+   "products_with_coverage": 2,
    "scenarios": 37,
    "variant": "B3_strict_documents"
   },
   {
-   "covered_cells": 430,
+   "covered_cells": 393,
    "description": "only monthly and one-time prices are used",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark",
     "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "rules",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 37,
-   "variant": "B4_monthly_only"
-  },
-  {
-   "covered_cells": 388,
-   "description": "only annual and one-time prices are used",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "rules",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 16,
-   "scenarios": 37,
-   "variant": "B5_annual_only"
-  },
-  {
-   "covered_cells": 371,
-   "description": "a plan that needs a paid add-on, extra seats, extra storage or extra viewers is not covered",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
     "Visible",
     "Digify"
    ],
@@ -500,1495 +416,165 @@
    "first_three_unchanged": true,
    "first_unchanged": true,
    "group": "rules",
-   "kendall_tau": 0.8,
+   "kendall_tau": 1.0,
    "positions": {
     "Digify": 5,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 6,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
     "Visible": 4
    },
-   "products_with_coverage": 21,
+   "products_with_coverage": 20,
    "scenarios": 37,
-   "variant": "B6_no_addons"
+   "variant": "B4_monthly_only"
   },
   {
-   "covered_cells": 430,
-   "description": "email or password gate not required in any scenario",
+   "covered_cells": 351,
+   "description": "only annual and one-time prices are used",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark",
     "Plox",
-    "Visible"
+    "Visible",
+    "Digify"
    ],
    "first_three_same_set": true,
    "first_three_unchanged": true,
    "first_unchanged": true,
-   "group": "feature_ablation",
+   "group": "rules",
    "kendall_tau": 1.0,
    "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
    },
-   "products_with_coverage": 21,
+   "products_with_coverage": 15,
    "scenarios": 37,
-   "variant": "C_drop_F1_gated_link"
+   "variant": "B5_annual_only"
   },
   {
-   "covered_cells": 432,
-   "description": "per-viewer analytics not required in any scenario",
+   "covered_cells": 334,
+   "description": "a plan that needs a paid add-on, extra seats, extra storage or extra viewers is not covered",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "feature_ablation",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 22,
-   "scenarios": 37,
-   "variant": "C_drop_F2_viewer_analytics"
-  },
-  {
-   "covered_cells": 535,
-   "description": "page-level analytics not required in any scenario",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "feature_ablation",
-   "kendall_tau": 0.971,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 37,
-   "variant": "C_drop_F3_page_analytics"
-  },
-  {
-   "covered_cells": 459,
-   "description": "NDA before viewing not required in any scenario",
-   "first_five": [
-    "HelpRange",
-    "Pitchwise",
-    "Peony",
-    "Papermark",
+    "Visible",
+    "Digify",
     "Plox"
    ],
    "first_three_same_set": false,
    "first_three_unchanged": false,
    "first_unchanged": true,
-   "group": "feature_ablation",
-   "kendall_tau": 0.867,
+   "group": "rules",
+   "kendall_tau": 0.779,
    "positions": {
-    "Digify": 7,
-    "HelpRange": 1,
-    "Papermark": 4,
-    "Peony": 3,
+    "Digify": 4,
+    "Papermark": 2,
+    "Peony": 1,
     "Plox": 5,
-    "Visible": 6
+    "Visible": 3
    },
-   "products_with_coverage": 21,
+   "products_with_coverage": 20,
    "scenarios": 37,
-   "variant": "C_drop_F4_nda_gate"
+   "variant": "B6_no_addons"
   },
   {
-   "covered_cells": 431,
-   "description": "dynamic watermark not required in any scenario",
+   "covered_cells": 393,
+   "description": "email or password gate not required in any scenario",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark",
     "Plox",
+    "Visible",
     "Digify"
    ],
    "first_three_same_set": true,
    "first_three_unchanged": true,
    "first_unchanged": true,
    "group": "feature_ablation",
-   "kendall_tau": 0.99,
+   "kendall_tau": 1.0,
    "positions": {
     "Digify": 5,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 6
-   },
-   "products_with_coverage": 21,
-   "scenarios": 37,
-   "variant": "C_drop_F5_dynamic_watermark"
-  },
-  {
-   "covered_cells": 449,
-   "description": "revoke or expire access not required in any scenario",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "feature_ablation",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 24,
-   "scenarios": 37,
-   "variant": "C_drop_F6_revoke_expire"
-  },
-  {
-   "covered_cells": 469,
-   "description": "folder-level permissions not required in any scenario",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Plox",
-    "Papermark",
-    "Visible"
-   ],
-   "first_three_same_set": false,
-   "first_three_unchanged": false,
-   "first_unchanged": true,
-   "group": "feature_ablation",
-   "kendall_tau": 0.838,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 4,
-    "Peony": 2,
-    "Plox": 3,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 37,
-   "variant": "C_drop_F7_folder_permissions"
-  },
-  {
-   "covered_cells": 225,
-   "description": "all seven features required in every scenario",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "feature_ablation",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 7,
-   "scenarios": 37,
-   "variant": "C_require_all"
-  },
-  {
-   "covered_cells": 409,
-   "description": "without scenario S01: Pre-seed: share a deck and a few documents",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S01"
-  },
-  {
-   "covered_cells": 419,
-   "description": "without scenario S02: Pre-seed: small room with a deck, model and cap table",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 0.981,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S02"
-  },
-  {
-   "covered_cells": 424,
-   "description": "without scenario S03: Seed round, solo founder",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S03"
-  },
-  {
-   "covered_cells": 424,
-   "description": "without scenario S04: Seed round, two founders",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S04"
-  },
-  {
-   "covered_cells": 412,
-   "description": "without scenario S05: Bridge or extension round",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 0.971,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S05"
-  },
-  {
-   "covered_cells": 424,
-   "description": "without scenario S06: Series A due diligence",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S06"
-  },
-  {
-   "covered_cells": 424,
-   "description": "without scenario S07: Series A with outside counsel managing the room",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S07"
-  },
-  {
-   "covered_cells": 424,
-   "description": "without scenario S08: Series B due diligence",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S08"
-  },
-  {
-   "covered_cells": 412,
-   "description": "without scenario S09: Ongoing investor updates and board materials",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 0.971,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S09"
-  },
-  {
-   "covered_cells": 424,
-   "description": "without scenario S10: Emerging VC fund raising from LPs",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S10"
-  },
-  {
-   "covered_cells": 417,
-   "description": "without scenario S11: Secondary share sale or tender offer",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S11"
-  },
-  {
-   "covered_cells": 424,
-   "description": "without scenario S12: Small startup sale or acqui-hire",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S12"
-  },
-  {
-   "covered_cells": 409,
-   "description": "without scenario S13: Angel or SAFE round with a handful of investors",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S13"
-  },
-  {
-   "covered_cells": 418,
-   "description": "without scenario S14: Accelerator demo day: deck and one-pager sent to a large investor list",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 0.981,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S14"
-  },
-  {
-   "covered_cells": 417,
-   "description": "without scenario S15: Venture debt facility: lender diligence",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S15"
-  },
-  {
-   "covered_cells": 424,
-   "description": "without scenario S16: Series A room kept open through closing and the first board year",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S16"
-  },
-  {
-   "covered_cells": 417,
-   "description": "without scenario S17: Sale of a small business with a broker",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S17"
-  },
-  {
-   "covered_cells": 418,
-   "description": "without scenario S18: Sell-side M&A: lower mid-market auction run by a banker",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S18"
-  },
-  {
-   "covered_cells": 415,
-   "description": "without scenario S19: Buy-side diligence: buyer's room for its advisers",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S19"
-  },
-  {
-   "covered_cells": 418,
-   "description": "without scenario S20: Mid-market sale with several bidder groups and a long close",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S20"
-  },
-  {
-   "covered_cells": 424,
-   "description": "without scenario S21: Private equity fund raise: LP data room",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S21"
-  },
-  {
-   "covered_cells": 415,
-   "description": "without scenario S22: Quarterly LP reporting portal kept open all year",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S22"
-  },
-  {
-   "covered_cells": 417,
-   "description": "without scenario S23: Sale of a single commercial property",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S23"
-  },
-  {
-   "covered_cells": 418,
-   "description": "without scenario S24: Commercial property portfolio sale",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S24"
-  },
-  {
-   "covered_cells": 415,
-   "description": "without scenario S25: Property refinancing: lender diligence on one asset",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S25"
-  },
-  {
-   "covered_cells": 417,
-   "description": "without scenario S26: Syndicated or club loan: borrower room for lenders",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S26"
-  },
-  {
-   "covered_cells": 418,
-   "description": "without scenario S27: Restructuring or distressed sale",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S27"
-  },
-  {
-   "covered_cells": 424,
-   "description": "without scenario S28: Biotech out-licensing: partnering room for several evaluators",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S28"
-  },
-  {
-   "covered_cells": 414,
-   "description": "without scenario S29: Technology or IP licence to a single counterparty",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 0.981,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S29"
-  },
-  {
-   "covered_cells": 415,
-   "description": "without scenario S30: Audit or regulatory request: documents for an outside auditor",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S30"
-  },
-  {
-   "covered_cells": 416,
-   "description": "without scenario S31: Law firm matter room shared with client and co-counsel",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S31"
-  },
-  {
-   "covered_cells": 415,
-   "description": "without scenario S32: Board portal: board packs for directors for a year",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S32"
-  },
-  {
-   "covered_cells": 424,
-   "description": "without scenario S33: SPV raise: one deal offered to a syndicate of investors",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S33"
-  },
-  {
-   "covered_cells": 418,
-   "description": "without scenario S34: Continuation fund: GP-led secondary with existing LPs and new buyers",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S34"
-  },
-  {
-   "covered_cells": 418,
-   "description": "without scenario S35: Carve-out: sale of a business unit by its parent company",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S35"
-  },
-  {
-   "covered_cells": 415,
-   "description": "without scenario S36: Construction loan: lender diligence and draw documents through the build",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S36"
-  },
-  {
-   "covered_cells": 424,
-   "description": "without scenario S37: Real estate syndication: sponsor raising equity from 200 passive investors",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 36,
-   "variant": "D_without_S37"
-  },
-  {
-   "covered_cells": 311,
-   "description": "without the section Startup fundraising",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Plox",
-    "Papermark",
-    "Visible"
-   ],
-   "first_three_same_set": false,
-   "first_three_unchanged": false,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 0.942,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 4,
-    "Peony": 2,
-    "Plox": 3,
-    "Visible": 5
-   },
-   "products_with_coverage": 19,
-   "scenarios": 26,
-   "variant": "D_without_fundraising"
-  },
-  {
-   "covered_cells": 360,
-   "description": "without the section M&A and due diligence",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 31,
-   "variant": "D_without_mergers_acquisitions"
-  },
-  {
-   "covered_cells": 379,
-   "description": "without the section Private funds and investor reporting",
-   "first_five": [
-    "HelpRange",
-    "Papermark",
-    "Peony",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": false,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 0.962,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
     "Papermark": 2,
-    "Peony": 3,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 32,
-   "variant": "D_without_private_funds"
-  },
-  {
-   "covered_cells": 369,
-   "description": "without the section Commercial real estate",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 32,
-   "variant": "D_without_real_estate"
-  },
-  {
-   "covered_cells": 367,
-   "description": "without the section Lending, secondaries and restructuring",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 32,
-   "variant": "D_without_lending_restructuring"
-  },
-  {
-   "covered_cells": 408,
-   "description": "without the section Licensing and partnering",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 0.981,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 35,
-   "variant": "D_without_licensing"
-  },
-  {
-   "covered_cells": 386,
-   "description": "without the section Legal, audit and board",
-   "first_five": [
-    "HelpRange",
-    "Peony",
-    "Papermark",
-    "Plox",
-    "Visible"
-   ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "jackknife",
-   "kendall_tau": 1.0,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
-   },
-   "products_with_coverage": 21,
-   "scenarios": 34,
-   "variant": "D_without_legal_audit_board"
-  },
-  {
-   "covered_cells": 414,
-   "description": "one more admin seat",
-   "first_five": [
-    "HelpRange",
-    "Papermark",
-    "Plox",
-    "Peony",
-    "Visible"
-   ],
-   "first_three_same_set": false,
-   "first_three_unchanged": false,
-   "first_unchanged": true,
-   "group": "scenario_size",
-   "kendall_tau": 0.974,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 2,
-    "Peony": 4,
+    "Peony": 1,
     "Plox": 3,
-    "Visible": 5
-   },
-   "products_with_coverage": 18,
-   "scenarios": 37,
-   "variant": "E_admins_plus_1"
-  },
-  {
-   "covered_cells": 413,
-   "description": "twice the admin seats",
-   "first_five": [
-    "HelpRange",
-    "Plox",
-    "Papermark",
-    "Visible",
-    "Peony"
-   ],
-   "first_three_same_set": false,
-   "first_three_unchanged": false,
-   "first_unchanged": true,
-   "group": "scenario_size",
-   "kendall_tau": 0.895,
-   "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 5,
-    "Plox": 2,
     "Visible": 4
    },
-   "products_with_coverage": 18,
+   "products_with_coverage": 20,
    "scenarios": 37,
-   "variant": "E_admins_x2"
+   "variant": "C_drop_F1_gated_link"
   },
   {
-   "covered_cells": 420,
-   "description": "twice the storage",
+   "covered_cells": 395,
+   "description": "per-viewer analytics not required in any scenario",
    "first_five": [
-    "HelpRange",
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "feature_ablation",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 21,
+   "scenarios": 37,
+   "variant": "C_drop_F2_viewer_analytics"
+  },
+  {
+   "covered_cells": 498,
+   "description": "page-level analytics not required in any scenario",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "feature_ablation",
+   "kendall_tau": 0.968,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 37,
+   "variant": "C_drop_F3_page_analytics"
+  },
+  {
+   "covered_cells": 422,
+   "description": "NDA before viewing not required in any scenario",
+   "first_five": [
+    "Pitchwise",
     "Peony",
     "Papermark",
     "Plox",
     "Visible"
    ],
-   "first_three_same_set": true,
-   "first_three_unchanged": true,
-   "first_unchanged": true,
-   "group": "scenario_size",
-   "kendall_tau": 0.968,
+   "first_three_same_set": false,
+   "first_three_unchanged": false,
+   "first_unchanged": false,
+   "group": "feature_ablation",
+   "kendall_tau": 0.853,
    "positions": {
     "Digify": 6,
-    "HelpRange": 1,
     "Papermark": 3,
     "Peony": 2,
     "Plox": 4,
@@ -1996,44 +582,1369 @@
    },
    "products_with_coverage": 20,
    "scenarios": 37,
-   "variant": "E_storage_x2"
+   "variant": "C_drop_F4_nda_gate"
   },
   {
-   "covered_cells": 433,
-   "description": "half the storage",
+   "covered_cells": 394,
+   "description": "dynamic watermark not required in any scenario",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark",
     "Plox",
+    "Digify",
     "Visible"
    ],
    "first_three_same_set": true,
    "first_three_unchanged": true,
    "first_unchanged": true,
-   "group": "scenario_size",
-   "kendall_tau": 0.933,
+   "group": "feature_ablation",
+   "kendall_tau": 0.989,
    "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
+    "Digify": 4,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
     "Visible": 5
    },
-   "products_with_coverage": 21,
+   "products_with_coverage": 20,
+   "scenarios": 37,
+   "variant": "C_drop_F5_dynamic_watermark"
+  },
+  {
+   "covered_cells": 412,
+   "description": "revoke or expire access not required in any scenario",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "feature_ablation",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 23,
+   "scenarios": 37,
+   "variant": "C_drop_F6_revoke_expire"
+  },
+  {
+   "covered_cells": 432,
+   "description": "folder-level permissions not required in any scenario",
+   "first_five": [
+    "Peony",
+    "Plox",
+    "Papermark",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": false,
+   "first_unchanged": true,
+   "group": "feature_ablation",
+   "kendall_tau": 0.821,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 3,
+    "Peony": 1,
+    "Plox": 2,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 37,
+   "variant": "C_drop_F7_folder_permissions"
+  },
+  {
+   "covered_cells": 188,
+   "description": "all seven features required in every scenario",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "feature_ablation",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 6,
+   "scenarios": 37,
+   "variant": "C_require_all"
+  },
+  {
+   "covered_cells": 373,
+   "description": "without scenario S01: Pre-seed: share a deck and a few documents",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S01"
+  },
+  {
+   "covered_cells": 383,
+   "description": "without scenario S02: Pre-seed: small room with a deck, model and cap table",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 0.979,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S02"
+  },
+  {
+   "covered_cells": 388,
+   "description": "without scenario S03: Seed round, solo founder",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S03"
+  },
+  {
+   "covered_cells": 388,
+   "description": "without scenario S04: Seed round, two founders",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S04"
+  },
+  {
+   "covered_cells": 376,
+   "description": "without scenario S05: Bridge or extension round",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 0.968,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S05"
+  },
+  {
+   "covered_cells": 388,
+   "description": "without scenario S06: Series A due diligence",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S06"
+  },
+  {
+   "covered_cells": 388,
+   "description": "without scenario S07: Series A with outside counsel managing the room",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S07"
+  },
+  {
+   "covered_cells": 388,
+   "description": "without scenario S08: Series B due diligence",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S08"
+  },
+  {
+   "covered_cells": 376,
+   "description": "without scenario S09: Ongoing investor updates and board materials",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 0.968,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S09"
+  },
+  {
+   "covered_cells": 388,
+   "description": "without scenario S10: Emerging VC fund raising from LPs",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S10"
+  },
+  {
+   "covered_cells": 381,
+   "description": "without scenario S11: Secondary share sale or tender offer",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S11"
+  },
+  {
+   "covered_cells": 388,
+   "description": "without scenario S12: Small startup sale or acqui-hire",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S12"
+  },
+  {
+   "covered_cells": 373,
+   "description": "without scenario S13: Angel or SAFE round with a handful of investors",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S13"
+  },
+  {
+   "covered_cells": 382,
+   "description": "without scenario S14: Accelerator demo day: deck and one-pager sent to a large investor list",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 0.979,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S14"
+  },
+  {
+   "covered_cells": 381,
+   "description": "without scenario S15: Venture debt facility: lender diligence",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S15"
+  },
+  {
+   "covered_cells": 388,
+   "description": "without scenario S16: Series A room kept open through closing and the first board year",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S16"
+  },
+  {
+   "covered_cells": 381,
+   "description": "without scenario S17: Sale of a small business with a broker",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S17"
+  },
+  {
+   "covered_cells": 382,
+   "description": "without scenario S18: Sell-side M&A: lower mid-market auction run by a banker",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S18"
+  },
+  {
+   "covered_cells": 379,
+   "description": "without scenario S19: Buy-side diligence: buyer's room for its advisers",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S19"
+  },
+  {
+   "covered_cells": 382,
+   "description": "without scenario S20: Mid-market sale with several bidder groups and a long close",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S20"
+  },
+  {
+   "covered_cells": 388,
+   "description": "without scenario S21: Private equity fund raise: LP data room",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S21"
+  },
+  {
+   "covered_cells": 379,
+   "description": "without scenario S22: Quarterly LP reporting portal kept open all year",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S22"
+  },
+  {
+   "covered_cells": 381,
+   "description": "without scenario S23: Sale of a single commercial property",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S23"
+  },
+  {
+   "covered_cells": 382,
+   "description": "without scenario S24: Commercial property portfolio sale",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S24"
+  },
+  {
+   "covered_cells": 379,
+   "description": "without scenario S25: Property refinancing: lender diligence on one asset",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S25"
+  },
+  {
+   "covered_cells": 381,
+   "description": "without scenario S26: Syndicated or club loan: borrower room for lenders",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S26"
+  },
+  {
+   "covered_cells": 382,
+   "description": "without scenario S27: Restructuring or distressed sale",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S27"
+  },
+  {
+   "covered_cells": 388,
+   "description": "without scenario S28: Biotech out-licensing: partnering room for several evaluators",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S28"
+  },
+  {
+   "covered_cells": 378,
+   "description": "without scenario S29: Technology or IP licence to a single counterparty",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 0.979,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S29"
+  },
+  {
+   "covered_cells": 379,
+   "description": "without scenario S30: Audit or regulatory request: documents for an outside auditor",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S30"
+  },
+  {
+   "covered_cells": 380,
+   "description": "without scenario S31: Law firm matter room shared with client and co-counsel",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S31"
+  },
+  {
+   "covered_cells": 379,
+   "description": "without scenario S32: Board portal: board packs for directors for a year",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S32"
+  },
+  {
+   "covered_cells": 388,
+   "description": "without scenario S33: SPV raise: one deal offered to a syndicate of investors",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S33"
+  },
+  {
+   "covered_cells": 382,
+   "description": "without scenario S34: Continuation fund: GP-led secondary with existing LPs and new buyers",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S34"
+  },
+  {
+   "covered_cells": 382,
+   "description": "without scenario S35: Carve-out: sale of a business unit by its parent company",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S35"
+  },
+  {
+   "covered_cells": 379,
+   "description": "without scenario S36: Construction loan: lender diligence and draw documents through the build",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S36"
+  },
+  {
+   "covered_cells": 388,
+   "description": "without scenario S37: Real estate syndication: sponsor raising equity from 200 passive investors",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 36,
+   "variant": "D_without_S37"
+  },
+  {
+   "covered_cells": 285,
+   "description": "without the section Startup fundraising",
+   "first_five": [
+    "Peony",
+    "Plox",
+    "Papermark",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": false,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 0.935,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 3,
+    "Peony": 1,
+    "Plox": 2,
+    "Visible": 4
+   },
+   "products_with_coverage": 18,
+   "scenarios": 26,
+   "variant": "D_without_fundraising"
+  },
+  {
+   "covered_cells": 329,
+   "description": "without the section M&A and due diligence",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 31,
+   "variant": "D_without_mergers_acquisitions"
+  },
+  {
+   "covered_cells": 347,
+   "description": "without the section Private funds and investor reporting",
+   "first_five": [
+    "Papermark",
+    "Peony",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": false,
+   "first_unchanged": false,
+   "group": "jackknife",
+   "kendall_tau": 0.958,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 1,
+    "Peony": 2,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 32,
+   "variant": "D_without_private_funds"
+  },
+  {
+   "covered_cells": 337,
+   "description": "without the section Commercial real estate",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 32,
+   "variant": "D_without_real_estate"
+  },
+  {
+   "covered_cells": 335,
+   "description": "without the section Lending, secondaries and restructuring",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 32,
+   "variant": "D_without_lending_restructuring"
+  },
+  {
+   "covered_cells": 373,
+   "description": "without the section Licensing and partnering",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 0.979,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 35,
+   "variant": "D_without_licensing"
+  },
+  {
+   "covered_cells": 352,
+   "description": "without the section Legal, audit and board",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "jackknife",
+   "kendall_tau": 1.0,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
+   "scenarios": 34,
+   "variant": "D_without_legal_audit_board"
+  },
+  {
+   "covered_cells": 377,
+   "description": "one more admin seat",
+   "first_five": [
+    "Papermark",
+    "Plox",
+    "Peony",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": false,
+   "first_unchanged": false,
+   "group": "scenario_size",
+   "kendall_tau": 0.971,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 1,
+    "Peony": 3,
+    "Plox": 2,
+    "Visible": 4
+   },
+   "products_with_coverage": 17,
+   "scenarios": 37,
+   "variant": "E_admins_plus_1"
+  },
+  {
+   "covered_cells": 376,
+   "description": "twice the admin seats",
+   "first_five": [
+    "Plox",
+    "Papermark",
+    "Visible",
+    "Peony",
+    "Digify"
+   ],
+   "first_three_same_set": false,
+   "first_three_unchanged": false,
+   "first_unchanged": false,
+   "group": "scenario_size",
+   "kendall_tau": 0.882,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 4,
+    "Plox": 1,
+    "Visible": 3
+   },
+   "products_with_coverage": 17,
+   "scenarios": 37,
+   "variant": "E_admins_x2"
+  },
+  {
+   "covered_cells": 383,
+   "description": "twice the storage",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "scenario_size",
+   "kendall_tau": 0.965,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 19,
+   "scenarios": 37,
+   "variant": "E_storage_x2"
+  },
+  {
+   "covered_cells": 396,
+   "description": "half the storage",
+   "first_five": [
+    "Peony",
+    "Papermark",
+    "Plox",
+    "Visible",
+    "Digify"
+   ],
+   "first_three_same_set": true,
+   "first_three_unchanged": true,
+   "first_unchanged": true,
+   "group": "scenario_size",
+   "kendall_tau": 0.926,
+   "positions": {
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
+   },
+   "products_with_coverage": 20,
    "scenarios": 37,
    "variant": "E_storage_half"
   },
   {
-   "covered_cells": 430,
+   "covered_cells": 393,
    "description": "twice the duration",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark",
     "Plox",
-    "Visible"
+    "Visible",
+    "Digify"
    ],
    "first_three_same_set": true,
    "first_three_unchanged": true,
@@ -2041,26 +1952,25 @@
    "group": "scenario_size",
    "kendall_tau": 1.0,
    "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
    },
-   "products_with_coverage": 21,
+   "products_with_coverage": 20,
    "scenarios": 37,
    "variant": "E_months_x2"
   },
   {
-   "covered_cells": 430,
+   "covered_cells": 393,
    "description": "half the duration",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark",
     "Plox",
-    "Visible"
+    "Visible",
+    "Digify"
    ],
    "first_three_same_set": true,
    "first_three_unchanged": true,
@@ -2068,53 +1978,51 @@
    "group": "scenario_size",
    "kendall_tau": 1.0,
    "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
    },
-   "products_with_coverage": 21,
+   "products_with_coverage": 20,
    "scenarios": 37,
    "variant": "E_months_half"
   },
   {
-   "covered_cells": 427,
+   "covered_cells": 390,
    "description": "twice the outside viewers",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark",
     "Plox",
-    "Visible"
+    "Visible",
+    "Digify"
    ],
    "first_three_same_set": true,
    "first_three_unchanged": true,
    "first_unchanged": true,
    "group": "scenario_size",
-   "kendall_tau": 0.971,
+   "kendall_tau": 0.968,
    "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
    },
-   "products_with_coverage": 21,
+   "products_with_coverage": 20,
    "scenarios": 37,
    "variant": "E_viewers_x2"
   },
   {
-   "covered_cells": 430,
+   "covered_cells": 393,
    "description": "twice the documents",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark",
     "Plox",
-    "Visible"
+    "Visible",
+    "Digify"
    ],
    "first_three_same_set": true,
    "first_three_unchanged": true,
@@ -2122,26 +2030,25 @@
    "group": "scenario_size",
    "kendall_tau": 1.0,
    "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
    },
-   "products_with_coverage": 21,
+   "products_with_coverage": 20,
    "scenarios": 37,
    "variant": "E_documents_x2"
   },
   {
-   "covered_cells": 430,
+   "covered_cells": 393,
    "description": "every non-USD rate 10 percent higher",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark",
     "Plox",
-    "Visible"
+    "Visible",
+    "Digify"
    ],
    "first_three_same_set": true,
    "first_three_unchanged": true,
@@ -2149,26 +2056,25 @@
    "group": "exchange_rate",
    "kendall_tau": 1.0,
    "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
    },
-   "products_with_coverage": 21,
+   "products_with_coverage": 20,
    "scenarios": 37,
    "variant": "F_fx_plus_10"
   },
   {
-   "covered_cells": 430,
+   "covered_cells": 393,
    "description": "every non-USD rate 10 percent lower",
    "first_five": [
-    "HelpRange",
     "Peony",
     "Papermark",
     "Plox",
-    "Visible"
+    "Visible",
+    "Digify"
    ],
    "first_three_same_set": true,
    "first_three_unchanged": true,
@@ -2176,14 +2082,13 @@
    "group": "exchange_rate",
    "kendall_tau": 1.0,
    "positions": {
-    "Digify": 6,
-    "HelpRange": 1,
-    "Papermark": 3,
-    "Peony": 2,
-    "Plox": 4,
-    "Visible": 5
+    "Digify": 5,
+    "Papermark": 2,
+    "Peony": 1,
+    "Plox": 3,
+    "Visible": 4
    },
-   "products_with_coverage": 21,
+   "products_with_coverage": 20,
    "scenarios": 37,
    "variant": "F_fx_minus_10"
   }

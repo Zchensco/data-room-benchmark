@@ -1,0 +1,4623 @@
+{
+ "spec_version": "2.5.2",
+ "read_date": "2026-12-09",
+ "fields": {
+  "P01_qa_workflow": "A question and answer module inside the room: viewers submit questions, the owner assigns and answers them",
+  "P02_audit_log": "An activity or audit log of every view, download and change that the owner can read or export",
+  "P03_sso": "Single sign-on for the owner's team or for viewers (SAML, OIDC, or a named identity provider)",
+  "P04_two_factor": "Two-factor or multi-factor authentication",
+  "P05_esignature": "Electronic signature of documents inside the product, beyond accepting an NDA",
+  "P06_ai_features": "Any feature the vendor describes as AI: document question answering, summaries, automatic indexing or naming, AI redaction",
+  "P07_redaction": "A redaction tool that removes or blacks out text before sharing",
+  "P08_bulk_upload_index": "Bulk or drag-and-drop folder upload with automatic index numbering",
+  "P09_screenshot_protection": "Screenshot or screen capture protection, or a fence or secure view mode",
+  "P10_view_only": "View-only access with download and print disabled",
+  "P11_certifications": "Security certifications or audit reports the vendor names for itself (for example SOC 2, ISO 27001). The value is the list as the vendor words it",
+  "P12_data_residency": "A choice of hosting region, or a stated hosting region",
+  "P13_free_trial": "A free trial of a paid plan. The value is the length when stated",
+  "P14_support": "Support hours or channels the vendor states (for example 24/7, live chat, phone)",
+  "P15_api_integrations": "A public API or named integrations",
+  "P16_custom_branding": "Custom branding of the room or a custom domain"
+ },
+ "products": {
+  "Ansarada": {
+   "id": "ansarada",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.ansarada.com/data-room",
+    "https://www.ansarada.com/article/pricing-guide",
+    "https://www.ansarada.com/pricing",
+    "https://www.ansarada.com/data-room/transactions-security",
+    "https://www.ansarada.com/data-room/mcp",
+    "https://www.ansarada.com/data-room/ai-redaction",
+    "https://www.ansarada.com/trust-centre"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "Q&A workflows for bidder questions and responses",
+     "plans": "",
+     "quote": "AI-powered Q&A. Manage bidder questions and responses with AI-supported Q&A workflows.",
+     "url": "https://www.ansarada.com/article/pricing-guide",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "audit logs; every click, view and download monitored",
+     "plans": "",
+     "quote": "User activity compliance is tracked in real time through audit logs, and AI analytics monitor every click, view and download to ensure full transparency.",
+     "url": "https://www.ansarada.com/data-room",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "SSO",
+     "plans": "",
+     "quote": "Ansarada supports SSO and provides MFA options, including authenticator based MFA.",
+     "url": "https://www.ansarada.com/data-room",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "MFA, including authenticator based MFA",
+     "plans": "",
+     "quote": "Ansarada supports SSO and provides MFA options, including authenticator based MFA.",
+     "url": "https://www.ansarada.com/data-room",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AiDA (questions over documents, summaries, risk identification); the site also names AI-Sort and AI-Redact",
+     "plans": "",
+     "quote": "AiDA works with deal content inside Ansarada — ask questions in natural language, surface relevant information, summarise documents and identify potential risks, all within the flow of your data room.",
+     "url": "https://www.ansarada.com/data-room/mcp",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "AI-Redact",
+     "plans": "",
+     "quote": "AI-Redact is an Ansarada Intelligence capability that helps teams identify and redact sensitive information in documents before disclosure.",
+     "url": "https://www.ansarada.com/data-room/ai-redaction",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "bulk upload; AI-Sort automatically indexes and categorises files",
+     "plans": "",
+     "quote": "Bulk upload PDFs, Word, Excel and more, then let AI-Sort automatically index and categorise every file by deal relevance.",
+     "url": "https://www.ansarada.com/data-room",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "downloads and printing can be restricted",
+     "plans": "",
+     "quote": "You can restrict downloads and printing and apply dynamic watermarks to deter leaks.",
+     "url": "https://www.ansarada.com/data-room",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "ISO/IEC 27001:2022 certified ISMS; SOC 2 attestation",
+     "plans": "",
+     "quote": "Our security programme is built around an ISO/IEC 27001:2022 certified Information Security Management System (ISMS) covering our operations, products and supporting services, alongside SOC 2 attestation and alignment with GDPR and the Australian Privacy Principles.",
+     "url": "https://www.ansarada.com/trust-centre",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "customer selects the document storage region when creating a data room; the page lists regions including Australia, Canada, Germany, Ireland, Singapore, Switzerland, United Kingdom and United States",
+     "plans": "",
+     "quote": "Customers select their document storage region when creating a data room. Documents remain in the selected region.",
+     "url": "https://www.ansarada.com/trust-centre",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "free until the room goes live or 90 days after creation, whichever comes first",
+     "plans": "",
+     "quote": "Setting up and preparing a virtual data room is free. Payment only begins when the deal goes live, which means inviting an external guest user, or 90 days after the room is created, whichever comes first.",
+     "url": "https://www.ansarada.com/article/pricing-guide",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7; email, chat and phone",
+     "plans": "",
+     "quote": "24/7 customer support. Email, chat and phone support across global time zones.",
+     "url": "https://www.ansarada.com/article/pricing-guide",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "Ansarada MCP server; Claude, ChatGPT and other MCP-compatible assistants",
+     "plans": "",
+     "quote": "Ansarada MCP can be used with Claude, ChatGPT or another MCP-compatible AI assistant.",
+     "url": "https://www.ansarada.com/data-room/mcp",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "Brainloop": {
+   "id": "brainloop",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://brainloop.com/en/solutions/brainloop-dealroom/",
+    "https://www.brainloop.com/en-gb/free-trial/",
+    "https://www.brainloop.com/en-gb/",
+    "https://www.brainloop.com/en-gb/it-security/",
+    "https://www.brainloop.com/en-gb/services-support/",
+    "https://www.brainloop.com/en-gb/criteria-catalogue-bsi-c5-secure-cloud-computing-for-organisations/"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "integrated Q&A module",
+     "plans": "",
+     "quote": "Integrated Q&A module for fast, structured responses to a wide range of questions",
+     "url": "https://brainloop.com/en/solutions/brainloop-dealroom/",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "audit trail of all activities",
+     "plans": "",
+     "quote": "The virtual dataroom solution with a leading security architecture and a audit trail of all activities.",
+     "url": "https://brainloop.com/en/solutions/brainloop-dealroom/",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "two-factor authentication",
+     "plans": "",
+     "quote": "two-factor authentication, complete encryption at highest standards at rest, transit and on mobile devices (apps/client), integration of Information Rights Management (IRM)",
+     "url": "https://brainloop.com/en/solutions/brainloop-dealroom/",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "not_stated"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "automatic indexing of dataroom content",
+     "plans": "",
+     "quote": "Automatic indexing of dataroom content with easy adaptation of document structure",
+     "url": "https://brainloop.com/en/solutions/brainloop-dealroom/",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "not_stated"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "BSI C5:2020; the same page also names ISO 27001 certification",
+     "plans": "",
+     "quote": "Brainloop services \"Brainloop Dataroom Services\" and \"Brainloop MeetingSuite\" have been successfully certified according to the BSI C5:2020 standard criteria catalog since 2022.",
+     "url": "https://www.brainloop.com/en-gb/it-security/",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "Germany, Austria, Switzerland",
+     "plans": "",
+     "quote": "Brainloop offers best-in-class security and the choice of hosting customer data in Germany, Austria and Switzerland.",
+     "url": "https://www.brainloop.com/en-gb/free-trial/",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "length not stated",
+     "plans": "",
+     "quote": "Sign up for a free trial",
+     "url": "https://www.brainloop.com/en-gb/free-trial/",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7 user support via Customer Service Portal",
+     "plans": "",
+     "quote": "24/7 user support via our Customer Service Portal",
+     "url": "https://www.brainloop.com/en-gb/services-support/",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "web services interface; Adobe LiveCycle Rights Management, Microsoft Rights Management",
+     "plans": "",
+     "quote": "We can also help if you need to structure and install customised solutions using a web services interface and/or integrate third-party software, such as Adobe LiveCycle Rights Management and Microsoft Rights Management.",
+     "url": "https://www.brainloop.com/en-gb/services-support/",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "CapLinked": {
+   "id": "caplinked",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.caplinked.com/features/",
+    "https://www.caplinked.com/pricing/",
+    "https://www.caplinked.com/security/",
+    "https://www.caplinked.com/digital-rights-management-fileprotect/",
+    "https://www.caplinked.com/technology/"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "EZ Q&A tool",
+     "plans": "",
+     "quote": "CapLinked's EZ Q&A tool streamlines communication by allowing users to ask and answer questions directly within the platform, ensuring all inquiries are addressed promptly and transparently.",
+     "url": "https://www.caplinked.com/features/",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "audit trail of logins, views, downloads, uploads and edits; admin reports",
+     "plans": "",
+     "quote": "CapLinked maintains a detailed audit trail, including user logins, document views, downloads, uploads, and edits. Admins can generate detailed reports to monitor activity in real time.",
+     "url": "https://www.caplinked.com/security/",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "SAML-based SSO",
+     "plans": "Enterprise Plan",
+     "quote": "Enterprise-Grade Security with advanced IP whitelisting, real-time virus scanning, and secure SAML-based SSO.",
+     "url": "https://www.caplinked.com/pricing/",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "two-factor authentication (2FA)",
+     "plans": "",
+     "quote": "CapLinked’s VDR employs 256-bit encryption, two-factor authentication (2FA), custom permission settings, and activity monitoring tools to safeguard your documents.",
+     "url": "https://www.caplinked.com/features/",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "yes",
+     "value": "electronic signatures",
+     "plans": "",
+     "quote": "Electronic Signatures",
+     "url": "https://www.caplinked.com/pricing/",
+     "method": "curl"
+    },
+    "P06_ai_features": {
+     "state": "not_stated"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "PDF redaction tool",
+     "plans": "Enterprise Plan",
+     "quote": "Advanced Tools like PDF editing, redaction, and robust permission controls.",
+     "url": "https://www.caplinked.com/pricing/",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "bulk upload; the pricing table also lists Automatic File Indexing, Drag and Drop Upload and Desktop Bulk Uploader",
+     "plans": "",
+     "quote": "Upload files in bulk, organize documents into customizable folders, and streamline workflows with our user-friendly interface",
+     "url": "https://www.caplinked.com/features/",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "view-only access",
+     "plans": "",
+     "quote": "View-only Access",
+     "url": "https://www.caplinked.com/pricing/",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "not_stated",
+     "related_quote": "CapLinked has been independently assessed to meet SOC 2 standards, implementing industry-leading practices for risk management, access control, system monitoring, and data handling.",
+     "url": "https://www.caplinked.com/security/"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "14 days",
+     "plans": "Team Plan",
+     "quote": "Our free 14-day trial gives you complete access to all features in the Team Plan.",
+     "url": "https://www.caplinked.com/pricing/",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "unlimited support and training (Team); 24/7 priority support with a dedicated account manager (Enterprise)",
+     "plans": "Team Plan: unlimited support and training. Enterprise Plan: 24/7 priority support",
+     "quote": "The Team Plan includes unlimited support and training, while the Enterprise Plan offers 24/7 priority support with a dedicated account manager.",
+     "url": "https://www.caplinked.com/pricing/",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "Salesforce, Google Drive, Dropbox, OneDrive, Box; custom API integrations",
+     "plans": "Custom API integrations: Enterprise users",
+     "quote": "CapLinked integrates with Salesforce, Google Drive, Dropbox, OneDrive, Box, and identity providers that support SAML/SSO protocols. Custom API integrations are also available for Enterprise users.",
+     "url": "https://www.caplinked.com/pricing/",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "custom branding, login page and invitations",
+     "plans": "",
+     "quote": "Custom Branding / Login Page / Invitations",
+     "url": "https://www.caplinked.com/pricing/",
+     "method": "curl"
+    }
+   }
+  },
+  "Carta": {
+   "id": "carta",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://support.carta.com/kb/guide/en/how-to-set-up-and-manage-company-data-rooms-8gIre2wO87/Steps/3724883",
+    "https://support.carta.com/kb/guide/en/frequently-asked-questions-about-carta-launch-qZhwW88UXI/Steps/3707441",
+    "https://support.carta.com/kb/en/login-user-settings-423908",
+    "https://support.carta.com/kb/guide/en/how-to-contact-carta-guEh25yH5d/Steps/3724418",
+    "https://support.carta.com/kb/guide/en/how-to-set-up-two-factor-authentication-2fa-TEDw9Dkz2V/Steps/3716552",
+    "https://support.carta.com/kb/en/account-security-426282",
+    "https://support.carta.com/kb/guide/en/what-are-cartas-security-procedures-gUDRuq9U9N/Steps/3735441",
+    "https://support.carta.com/kb/guide/en/how-to-view-a-data-room-05bgrylkQ3/Steps/3754601"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "not_stated"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "History tab listing each document viewed, the viewer and access details",
+     "plans": "",
+     "quote": "tab to view data room activity, with a line corresponding to each document viewed, along with the viewer and access details.",
+     "url": "https://support.carta.com/kb/guide/en/how-to-set-up-and-manage-company-data-rooms-8gIre2wO87/Steps/3724883",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "2FA via authenticator app or SMS",
+     "plans": "",
+     "quote": "Carta provides two-factor authentication (2FA) to protect users.",
+     "url": "https://support.carta.com/kb/guide/en/what-are-cartas-security-procedures-gUDRuq9U9N/Steps/3735441",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "not_stated"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "zip upload of a folder structure and files",
+     "plans": "",
+     "quote": "Alternatively, you can upload a zip file containing the data room's folder structure and files.",
+     "url": "https://support.carta.com/kb/guide/en/how-to-set-up-and-manage-company-data-rooms-8gIre2wO87/Steps/3724883",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "not_stated"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "SOC reports; ISO certification",
+     "plans": "",
+     "quote": "For access to our SOC reports, ISO certification, as well as additional security collateral, click the link below.",
+     "url": "https://support.carta.com/kb/guide/en/what-are-cartas-security-procedures-gUDRuq9U9N/Steps/3735441",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "United States",
+     "plans": "",
+     "quote": "Our server instances are hosted in a virtual private cloud, using only data centers located in the United States.",
+     "url": "https://support.carta.com/kb/guide/en/what-are-cartas-security-procedures-gUDRuq9U9N/Steps/3735441",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "not_stated"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "chat, email and phone; phone lines Monday through Friday, 6 AM to 5 PM Pacific",
+     "plans": "",
+     "quote": "logged-in users can get AI-driven support and connect with us via chat, email, or phone through",
+     "url": "https://support.carta.com/kb/guide/en/how-to-contact-carta-guEh25yH5d/Steps/3724418",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "not_stated"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "Clinked": {
+   "id": "clinked",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.clinked.com/pricing",
+    "https://www.clinked.com/virtual-data-room",
+    "https://www.clinked.com/features",
+    "https://www.clinked.com/features/single-sign-on",
+    "https://www.clinked.com/features/iso-27001",
+    "https://www.clinked.com/features/docusign",
+    "https://www.clinked.com/feature-categories/integrations-native",
+    "https://www.clinked.com/frequently-asked-questions"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "structured Q&A with trackable responses",
+     "plans": "",
+     "quote": "Structured Q&A lets buyers and investors submit questions about the documents and receive trackable responses, reducing friction and keeping momentum on your side.",
+     "url": "https://www.clinked.com/virtual-data-room",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "detailed audit trails",
+     "plans": "",
+     "quote": "This ensures only authorised individuals can view, download, or edit specific files, while detailed audit trails show exactly who has accessed or interacted with data inside your online data room.",
+     "url": "https://www.clinked.com/virtual-data-room",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "Google, LinkedIn and SAML-based identity providers",
+     "plans": "The Virtual Data Room plan card on the pricing page lists 'SSO & SLA Options'.",
+     "quote": "SSO support for Google, LinkedIn, and SAML-based identity providers helps simplify access, reduce password fatigue, and make onboarding easier for both teams and clients.",
+     "url": "https://www.clinked.com/features/single-sign-on",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "2FA",
+     "plans": "",
+     "quote": "Granular permission settings define who can view, download, edit, or delete, supported by user roles, strong passwords, and 2FA, so access stays tight at every stage.",
+     "url": "https://www.clinked.com/virtual-data-room",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "yes",
+     "value": "through the DocuSign integration",
+     "plans": "",
+     "quote": "Send documents for signature directly from Clinked with DocuSign.",
+     "url": "https://www.clinked.com/feature-categories/integrations-native",
+     "method": "curl"
+    },
+    "P06_ai_features": {
+     "state": "not_stated"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "redaction with a black box or text label",
+     "plans": "",
+     "quote": "Cover commercially sensitive details with a black box or swap them for a text label, keeping context intact while protecting what shouldn’t be seen.",
+     "url": "https://www.clinked.com/virtual-data-room",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "bulk upload",
+     "plans": "",
+     "quote": "Bulk Upload",
+     "url": "https://www.clinked.com/pricing",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "per-file control over who can view and who can download",
+     "plans": "",
+     "quote": "Decide exactly who can view, download, share, or edit each file.",
+     "url": "https://www.clinked.com/virtual-data-room",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "ISO 27001; SOC 2 Type II",
+     "plans": "",
+     "quote": "ISO 27001 and SOC 2 Type II certified virtual data room software, ready for M&A, due diligence, and audit workflows, so you spend less time proving controls and more time moving the deal.",
+     "url": "https://www.clinked.com/virtual-data-room",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "AWS Ireland (EU), AWS Virginia (US)",
+     "plans": "",
+     "quote": "Clinked’s servers are hosted in Amazon Web Services data centers, including AWS Ireland in the EU and AWS Virginia in the US.",
+     "url": "https://www.clinked.com/frequently-asked-questions",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "length not stated",
+     "plans": "",
+     "quote": "You can start a free trial to explore Clinked or book a demo to discuss your requirements with our team.",
+     "url": "https://www.clinked.com/frequently-asked-questions",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "not_stated"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "Google Workspace, Microsoft OneDrive, DocuSign, Adobe Acrobat Sign; Zapier",
+     "plans": "",
+     "quote": "Native integrations include Google Workspace, Microsoft OneDrive, DocuSign and Adobe Acrobat Sign. Through Zapier, you can connect additional apps and automate workflows between them and Clinked.",
+     "url": "https://www.clinked.com/frequently-asked-questions",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "custom domain; white-label data room",
+     "plans": "",
+     "quote": "With a custom domain and a fully white-label online data room, clients enter a virtual data room software that feels like it was built for them.",
+     "url": "https://www.clinked.com/virtual-data-room",
+     "method": "curl"
+    }
+   }
+  },
+  "Datasite": {
+   "id": "datasite",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.datasite.com/en/products/diligence",
+    "https://www.datasite.com/en/products/connect",
+    "https://www.datasite.com/en/company/why-datasite",
+    "https://www.datasite.com/en/resources/faqs",
+    "https://www.datasite.com/en/resources/datasite-apis",
+    "https://www.datasite.com/en/resources/faqs/4.-security-that-protects-every-detail",
+    "https://www.datasite.com/en/resources/faqs/1.-smart-tools-that-go-beyond-basic-document-sharing"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "Q&A: track open questions and route them to an expert",
+     "plans": "",
+     "quote": "Track open questions, route to the right expert, and keep a complete audit trail.",
+     "url": "https://www.datasite.com/en/products/diligence",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "not_stated"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "SSO at organization level",
+     "plans": "",
+     "quote": "Elect to set up single sign on (SSO) at an organization level to streamline and secure access to projects",
+     "url": "https://www.datasite.com/en/company/why-datasite",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "multifactor authentication (MFA)",
+     "plans": "",
+     "quote": "Opt for Multifactor Authentication (MFA) as an additional layer of identity verification to increase security",
+     "url": "https://www.datasite.com/en/company/why-datasite",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "Blueflame AI search; Redaction AI; AI-built index",
+     "plans": "",
+     "quote": "Blueflame AI search: AI deal assistant for Q&A drafting, document navigation, and semantic search across your entire data room",
+     "url": "https://www.datasite.com/en/products/diligence",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "Redaction AI",
+     "plans": "",
+     "quote": "Redaction AI: Automated identification and redaction of 120+ types of PII and sensitive data",
+     "url": "https://www.datasite.com/en/products/diligence",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "custom index built with Datasite AI",
+     "plans": "",
+     "quote": "Build a custom index using Datasite AI, invite your deal team, and start uploading documents immediately.",
+     "url": "https://www.datasite.com/en/products/diligence",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "not_stated"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "ISO/IEC 27001, ISO 27017, 27018, 27701, 42001 certified; SOC 2 Type II attestation",
+     "plans": "",
+     "quote": "Datasite products are ISO/IEC 27001 certified since 2007, and are also ISO 27017, 27018, 27701, 42001 certified, and have SOC 2 Type II attestation.",
+     "url": "https://www.datasite.com/en/company/why-datasite",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "US, Germany, Australia",
+     "plans": "",
+     "quote": "All customer files are only hosted in source regions with hosting centers in the US, Germany, and Australia",
+     "url": "https://www.datasite.com/en/company/why-datasite",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "90 days",
+     "plans": "",
+     "quote": "Start your new project in the most trusted virtual data room, free for 90 days.",
+     "url": "https://www.datasite.com/en/products/diligence",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7/365; 20+ languages",
+     "plans": "",
+     "quote": "Datasite Assist is your global support team, available 24/7/365 in 20+ languages.",
+     "url": "https://www.datasite.com/en/products/diligence",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "self-service Datasite APIs",
+     "plans": "",
+     "quote": "The self-service Datasite APIs give you secure access to tools you can use to automate workflows, build customized solutions, and put the power of Datasite at the heart of your business.",
+     "url": "https://www.datasite.com/en/resources/datasite-apis",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "DealRoom": {
+   "id": "dealroom",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://dealroom.net/products/pricing",
+    "https://dealroom.net/product/virtual-data-room",
+    "https://dealroom.net/trust/overview",
+    "https://dealroom.net/product/diligence",
+    "https://dealroom.net/mcp"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "collaborative Q&A",
+     "plans": "",
+     "quote": "Collaborative Q&A",
+     "url": "https://dealroom.net/products/pricing",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "audit log of every action: uploads, views and downloads; visible to customer administrators",
+     "plans": "",
+     "quote": "Yes, DealRoom keeps a detailed audit log of every action in the data room, including who uploaded, viewed or downloaded a document and when.",
+     "url": "https://dealroom.net/product/virtual-data-room",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "SSO (SAML 2.0)",
+     "plans": "",
+     "quote": "Customers can enforce SSO (SAML 2.0) and MFA for their own organization.",
+     "url": "https://dealroom.net/trust/overview",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "multi-factor authentication",
+     "plans": "",
+     "quote": "Security features, such as multi-factor authentication and customizable permissions, help ensure that the correct people have access to the data room.",
+     "url": "https://dealroom.net/product/virtual-data-room",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "DealRoom AI chat with cited answers; AI Document Organizer",
+     "plans": "The pricing page lists 'DealRoom AI for Diligence' and 'AI-powered document analysis & organization' as an add on.",
+     "quote": "DealRoom AI can chat across the whole room with cited answers.",
+     "url": "https://dealroom.net/product/virtual-data-room",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "bulk upload; drag-and-drop upload; AI Document Organizer suggests folders",
+     "plans": "",
+     "quote": "Bulk upload with AI Document Organizer suggests the right folder for messy seller uploads.",
+     "url": "https://dealroom.net/product/virtual-data-room",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "restrictions on download and print",
+     "plans": "",
+     "quote": "folder-level permissions per party, watermarking, restrictions on download and print, an audit trail of who viewed what and a request workflow that ties each file to a question. DealRoom's data room provides those controls",
+     "url": "https://dealroom.net/product/virtual-data-room",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "SOC 2 Type II report",
+     "plans": "",
+     "quote": "SOC 2 Type II report covering Security, based on an independent audit. ISO 27001 certification is in progress.",
+     "url": "https://dealroom.net/trust/overview",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "United States by default; other regions on request",
+     "plans": "",
+     "quote": "Hosted on AWS in the United States by default. Data residency in other regions and cloud providers is available on request.",
+     "url": "https://dealroom.net/trust/overview",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "not_stated"
+    },
+    "P14_support": {
+     "state": "not_stated"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "API (available on request); MCP server; the pricing page lists Outlook, Gmail, Pitchbook and Apollo integrations",
+     "plans": "API: available on request",
+     "quote": "Customers can access DealRoom programmatically through our API (available on request).",
+     "url": "https://dealroom.net/trust/overview",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "DFIN": {
+   "id": "dfin-venue",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.dfinsolutions.com/products/venue",
+    "https://www.dfinsolutions.com/trust-center",
+    "https://www.dfinsolutions.com/venue-active-intelligence",
+    "https://www.dfinsolutions.com/knowledge-hub/newsroom/dfin-announces-venue-mcp-connector",
+    "https://www.dfinsolutions.com/en-gb/products/venue"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "Q&A management",
+     "plans": "",
+     "quote": "Multi-project tools, secure sharing and Q&A management",
+     "url": "https://www.dfinsolutions.com/en-gb/products/venue",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "built-in audit trails; activity tracking on documents",
+     "plans": "",
+     "quote": "With advanced monitoring tools to track activity on confidential documents and built-in audit trails for full deal transparency, Venue makes every transaction as safe and secure as possible.",
+     "url": "https://www.dfinsolutions.com/products/venue",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "single sign-on (SSO)",
+     "plans": "",
+     "quote": "It is SOC 2 Type II audited, ISO 27001:2022 certified, and supports multi-factor authentication (MFA), single sign-on (SSO), encrypted storage and granular permission controls.",
+     "url": "https://www.dfinsolutions.com/en-gb/products/venue",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "multi-factor authentication (MFA)",
+     "plans": "",
+     "quote": "It is SOC 2 Type II audited, ISO 27001:2022 certified, and supports multi-factor authentication (MFA), single sign-on (SSO), encrypted storage and granular permission controls.",
+     "url": "https://www.dfinsolutions.com/en-gb/products/venue",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AI Document Summaries; AI Document Translation; AI Redaction; MCP Connector",
+     "plans": "",
+     "quote": "Venue AI Document Summaries can generate concise overviews of lengthy due diligence documents, helping users identify key information faster.",
+     "url": "https://www.dfinsolutions.com/en-gb/products/venue",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "AI Redaction",
+     "plans": "",
+     "quote": "Identify and redact sensitive information in bulk, so teams can share with confidence while keeping the flexibility to revise redactions as needed.",
+     "url": "https://www.dfinsolutions.com/products/venue",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "not_stated"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "unauthorized downloading and printing can be prevented",
+     "plans": "",
+     "quote": "This secure document sharing ensures you can prevent unauthorized downloading, printing, or viewing that can create unwanted complications.",
+     "url": "https://www.dfinsolutions.com/products/venue",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "SOC 2 Type II audited; ISO 27001:2022 certified",
+     "plans": "",
+     "quote": "It is SOC 2 Type II audited, ISO 27001:2022 certified, and supports multi-factor authentication (MFA), single sign-on (SSO), encrypted storage and granular permission controls.",
+     "url": "https://www.dfinsolutions.com/en-gb/products/venue",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "not_stated"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7/365",
+     "plans": "",
+     "quote": "Our live deal experts are available 24/7/365 to assist whenever you have questions or concerns.",
+     "url": "https://www.dfinsolutions.com/products/venue",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "Venue MCP Connector; Microsoft Copilot",
+     "plans": "",
+     "quote": "The Venue MCP Connector enables organizations to connect approved AI assistants, including Microsoft Copilot, directly to live Venue virtual data rooms through a secure, hosted Model Context Protocol (MCP) gateway.",
+     "url": "https://www.dfinsolutions.com/knowledge-hub/newsroom/dfin-announces-venue-mcp-connector",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "Digify": {
+   "id": "digify",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://digify.com/features.html",
+    "https://digify.com/",
+    "https://digify.com/security.html",
+    "https://digify.com/virtual-data-room.html",
+    "https://help.digify.com/en/articles/1005560-data-room-analytics-activity-log",
+    "https://digify.com/pricing/main-JKL7XRKG.js"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Keep questions in one place. Control who can ask, who can see answers, and export for diligence records.",
+     "url": "https://digify.com/features.html",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "all paid plans",
+     "quote": "You can export your data room's activity log in an Excel file (.xlsx), which will list each activity (e.g. browse, view, add, print, download) and its corresponding details",
+     "url": "https://help.digify.com/en/articles/1005560-data-room-analytics-activity-log",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "SSO & SAML; Okta, Azure AD, OneLogin",
+     "plans": "",
+     "quote": "Connect Okta, Azure AD, OneLogin, and more. Enforce corporate policies with centralized auth.",
+     "url": "https://digify.com/features.html",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Enforce 2FA For Team Members",
+     "url": "https://digify.com/pricing/main-JKL7XRKG.js",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "not_stated"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Drag-and-Drop Bulk File Upload",
+     "url": "https://digify.com/pricing/main-JKL7XRKG.js",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "yes",
+     "value": "Screenshield; screenshot protection via key detection",
+     "plans": "",
+     "quote": "Screenshield is a focused viewing window with viewer‑specific overlays, so captured images are less useful. Screenshot protection via key detection is also available.",
+     "url": "https://digify.com/features.html",
+     "method": "curl"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Disable copy, print, and downloads when required. Enforce view‑only access without extra plugins.",
+     "url": "https://digify.com/features.html",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "ISO 27001 certified; compliant with GDPR and HIPAA",
+     "plans": "",
+     "quote": "Digify is ISO 27001 certified and compliant with GDPR and HIPAA.",
+     "url": "https://digify.com/",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "US, EU, Canada, Australia, UAE, Indonesia, India, Singapore, London and Ireland",
+     "plans": "",
+     "quote": "Store your files in the region that suits your compliance needs. US, EU, Canada, Australia, UAE, Indonesia, India, Singapore, London and Ireland are available.",
+     "url": "https://digify.com/features.html",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Try Digify for free today No credit card required",
+     "url": "https://digify.com/features.html",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7; chat, email, phone",
+     "plans": "",
+     "quote": "We offer professional support across all time zones over chat, email, or phone 24/7.",
+     "url": "https://digify.com/pricing/main-JKL7XRKG.js",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "API; Box, Google Drive, Dropbox, OneDrive, Salesforce, HubSpot, Zapier",
+     "plans": "",
+     "quote": "Connect Box, Google Drive, Dropbox, OneDrive. Track in Salesforce and HubSpot. Automate with Zapier or our API.",
+     "url": "https://digify.com/features.html",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "branding and custom URL",
+     "plans": "",
+     "quote": "Customize the URL and change the branding of the landing pages, the viewer UI and emails for a seamless brand experience.",
+     "url": "https://digify.com/features.html",
+     "method": "curl"
+    }
+   }
+  },
+  "Diligent": {
+   "id": "diligent",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.diligent.com/features/boards/boards-secure-collaboration",
+    "https://www.diligent.com/resources/case-studies/diligent-virtual-data-rooms",
+    "https://www.diligent.com/trust",
+    "https://www.diligent.com/support",
+    "https://www.diligent.com/solutions/transaction-readiness",
+    "https://www.diligent.com/pricing"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "not_stated"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Enhanced visibility with audit history and permissions control",
+     "url": "https://www.diligent.com/resources/case-studies/diligent-virtual-data-rooms",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "not_stated"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "not_stated"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "not_stated"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "not_stated"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "ISO 27001",
+     "plans": "",
+     "quote": "Collaborate with confidence thanks to Diligent’s ISO 27001 information security certification and 256-bit AES-GCM data encryption.",
+     "url": "https://www.diligent.com/features/boards/boards-secure-collaboration",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "not_stated"
+    },
+    "P14_support": {
+     "state": "not_stated"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "Outlook; Windows integration",
+     "plans": "",
+     "quote": "Send secure links via Outlook and edit documents offline in your data room through a secure Windows integration.",
+     "url": "https://www.diligent.com/features/boards/boards-secure-collaboration",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "Dillien": {
+   "id": "dillien",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://dillien.com/data-room/features",
+    "https://dillien.com/",
+    "https://dillien.com/pricing",
+    "https://dillien.com/data-room/fundraising",
+    "https://dillien.com/data-room/ai"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "A question is anchored to the file it concerns, not to a thread. Raise a task against a question and assign it, so nothing sits unanswered because no one was named.",
+     "url": "https://dillien.com/data-room/features",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Activity log Full, exportable",
+     "url": "https://dillien.com/data-room/features",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "by email; passkeys optional",
+     "plans": "",
+     "quote": "Two-factor authentication by email on every account, with passkeys as an option",
+     "url": "https://dillien.com/",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Ask a connected assistant which customer contracts carry change-of-control or exclusivity terms. It answers from the documents in this room, names every source, and can see which requests are still open.",
+     "url": "https://dillien.com/data-room/fundraising",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Automatic indexing and numbering ✓ Yes Bulk actions Upload, delete, move, assign as tasks",
+     "url": "https://dillien.com/data-room/features",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "What can be restricted View, download, manage items, Q&A, read findings, write findings",
+     "url": "https://dillien.com/data-room/features",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "ISO 27001:2022, GDPR",
+     "plans": "",
+     "quote": "Certifications ISO 27001:2022, GDPR",
+     "url": "https://dillien.com/data-room/features",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "EU",
+     "plans": "",
+     "quote": "Data residency EU",
+     "url": "https://dillien.com/data-room/features",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Yes, we provide demos and can arrange trial access if needed.",
+     "url": "https://dillien.com/pricing",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "email, response 15 minutes; English or Norwegian",
+     "plans": "",
+     "quote": "Support email response 15 minutes Support languages English or Norwegian",
+     "url": "https://dillien.com/data-room/features",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "ChatGPT, Claude, Microsoft 365 Copilot, Saga, Harvey, Jurimesh",
+     "plans": "",
+     "quote": "ChatGPT Connects through the Dillien MCP server as the Dillien VDR plugin. It reads the room live and read-only, with the user’s own Dillien login.",
+     "url": "https://dillien.com/data-room/ai",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "DocSend": {
+   "id": "docsend",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://help.dropbox.com/organize/dropbox-docsend-qa-feature",
+    "https://help.dropbox.com/plans/dropbox-docsend-advanced-data-rooms-plan",
+    "https://help.dropbox.com/account-access/dropbox-docsend-single-sign-on-sso",
+    "https://help.dropbox.com/plans/what-is-dropbox-docsend",
+    "https://help.dropbox.com/share/dropbox-docsend-screenshot-protection",
+    "https://help.dropbox.com/account-settings/dropbox-docsend-custom-branding",
+    "https://help.dropbox.com/share/dropbox-docsend-link-settings-in-spaces",
+    "https://help.dropbox.com/docsend"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "Advanced Data Room customers",
+     "quote": "The Q&A feature allows visitors to submit questions about content directly within a shared DocSend space. Admins and collaborators can manage these questions by accessing the Q&A tab within the Space.",
+     "url": "https://help.dropbox.com/organize/dropbox-docsend-qa-feature",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "Advanced Data Rooms",
+     "quote": "Audit logs. View, filter, and export logs of all visitor activity to monitor your data's security.",
+     "url": "https://help.dropbox.com/plans/dropbox-docsend-advanced-data-rooms-plan",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "SAML 2.0; Okta, OneLogin, Entra ID",
+     "plans": "Enterprise plan or add-on, contact Sales for availability",
+     "quote": "DocSend offers the option to log in securely through Okta, OneLogin, or Entra ID via SAML 2.0.",
+     "url": "https://help.dropbox.com/account-access/dropbox-docsend-single-sign-on-sso",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "not_stated"
+    },
+    "P05_esignature": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Finalize contracts with eSignature",
+     "url": "https://help.dropbox.com/plans/what-is-dropbox-docsend",
+     "method": "curl"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AI organize",
+     "plans": "",
+     "quote": "How to use AI organize on Dropbox DocSend",
+     "url": "https://help.dropbox.com/docsend",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "",
+     "plans": "Advanced Data Rooms",
+     "quote": "Upon enabling, DocSend will automatically index all of your files and folders in a numerical structure.",
+     "url": "https://help.dropbox.com/plans/dropbox-docsend-advanced-data-rooms-plan",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "yes",
+     "value": "",
+     "plans": "Advanced and Advanced Data Rooms plans",
+     "quote": "Screenshot protection is a security setting that helps customers using Dropbox DocSend to monitor and discourage unauthorized screenshots, screen recordings, or content extraction.",
+     "url": "https://help.dropbox.com/share/dropbox-docsend-screenshot-protection",
+     "method": "curl"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "Standard, Advanced, Advanced Data Rooms",
+     "quote": "Allow downloads Toggling this setting controls whether members are or aren't allowed to download content within the Space.",
+     "url": "https://help.dropbox.com/share/dropbox-docsend-link-settings-in-spaces",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "not_stated"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "14 days",
+     "plans": "",
+     "quote": "DocSend Advanced Data Rooms can be purchased at the end of your 14-day free trial.",
+     "url": "https://help.dropbox.com/plans/dropbox-docsend-advanced-data-rooms-plan",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "not_stated"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "Zapier, Salesforce",
+     "plans": "",
+     "quote": "Zapier integration with Dropbox DocSend",
+     "url": "https://help.dropbox.com/docsend",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "subdomain, site URL, logo, brand color",
+     "plans": "Standard, Advanced, Advanced Data Rooms, and Enterprise",
+     "quote": "DocSend’s custom branding options enable you to customize your links and document viewer to add a personal touch and professional polish to your shared DocSend content.",
+     "url": "https://help.dropbox.com/account-settings/dropbox-docsend-custom-branding",
+     "method": "curl"
+    }
+   }
+  },
+  "Drooms": {
+   "id": "drooms",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://drooms.com/pricing-hub/",
+    "https://drooms.com/faq/",
+    "https://drooms.com/drooms-security/",
+    "https://drooms.com/information_for_ai_llms/"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "Business, Enterprise",
+     "quote": "With Drooms, the Q&A workflow is fully integrated into the platform, allowing questions to be raised, assigned, approved, and answered securely within the data room.",
+     "url": "https://drooms.com/faq/",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "Professional, Business, Enterprise",
+     "quote": "Choose from more than twelve reports to track every user action, visualise time spent on your documents and export the report to Excel.",
+     "url": "https://drooms.com/pricing-hub/",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "SSO (Single Sign-On)",
+     "plans": "Paid add-on on Business and Enterprise; not included on Starter and Professional",
+     "quote": "SSO (Single Sign-On) Access all Drooms products with a single login-ID and password.",
+     "url": "https://drooms.com/pricing-hub/",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "security code via SMS",
+     "plans": "Business, Enterprise",
+     "quote": "Add an additional level of security to access your data room using a security code sent via SMS.",
+     "url": "https://drooms.com/pricing-hub/",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AI Assistant",
+     "plans": "Professional, Business, Enterprise",
+     "quote": "Ask the AI Assistant questions across up to 20 documents simultaneously and get instant answers.",
+     "url": "https://drooms.com/pricing-hub/",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "",
+     "plans": "Starter and Professional limited to 20 pages; Business and Enterprise included",
+     "quote": "Our built-in redaction feature allows you to protect sensitive information without the need to run third-party software.",
+     "url": "https://drooms.com/pricing-hub/",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "",
+     "plans": "all plans",
+     "quote": "Boost efficiency by quickly building your data room structure with batch uploads and automatic assignments of documents.",
+     "url": "https://drooms.com/pricing-hub/",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "all plans",
+     "quote": "Set user permissions right down to the document level to edit, view, print and save.",
+     "url": "https://drooms.com/pricing-hub/",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "ISO 27001:2022, ISO 27018:2020",
+     "plans": "",
+     "quote": "We are also ISO 27001:2022 and ISO 27018:2020 certified and committed to continuously improving security and meeting all necessary regulations.",
+     "url": "https://drooms.com/drooms-security/",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "Switzerland and Germany",
+     "plans": "",
+     "quote": "Our privately owned, georedundant servers and data storage facilities in Switzerland and Germany offer maximum security and GDPR compliance, without third-party interference.",
+     "url": "https://drooms.com/faq/",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "not_stated"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7/365; chat, email",
+     "plans": "all plans",
+     "quote": "Contact our team of experts via chat or email 24/7/365 in your native language.",
+     "url": "https://drooms.com/pricing-hub/",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "not_stated"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "company logo",
+     "plans": "Branding on all plans; 'Branding +' is a paid add-on on Business and Enterprise",
+     "quote": "Personalise projects with your company logo for an added touch of professionalism.",
+     "url": "https://drooms.com/pricing-hub/",
+     "method": "curl"
+    }
+   }
+  },
+  "EthosData": {
+   "id": "ethosdata",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.ethosdata.com/dataroom-pricing/",
+    "https://www.ethosdata.com/",
+    "https://www.ethosdata.com/due-diligence-data-room/",
+    "https://www.ethosdata.com/about-virtual-dataroom/"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Buyers submit questions inside the system. Questions are assigned, responses logged and timestamped.",
+     "url": "https://www.ethosdata.com/due-diligence-data-room/",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Logs every view, download, and timestamp automatically across all users and sessions.",
+     "url": "https://www.ethosdata.com/due-diligence-data-room/",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "",
+     "plans": "Enterprise",
+     "quote": "Single sign-on integration and an API integration add-on are both available on this tier once your requirements are confirmed with an Ideals specialist.",
+     "url": "https://www.ethosdata.com/dataroom-pricing/",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Two-factor authentication: Add an additional identity-verification step before participants can access the data room.",
+     "url": "https://www.ethosdata.com/",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "yes",
+     "value": "",
+     "plans": "Core and above",
+     "quote": "The plan includes AI-powered redaction, eSignature, document versioning, a due diligence checklist, custom terms of access, standard Q&A management, and 24/7 multilingual support in more than 50 languages.",
+     "url": "https://www.ethosdata.com/dataroom-pricing/",
+     "method": "curl"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AI-powered redaction; AI chat with documents",
+     "plans": "AI-powered redaction from Core; AI chat with documents from Premier",
+     "quote": "The plan adds advanced security settings, AI chat with documents, document translation, custom reporting on request, and a dedicated Premier service team.",
+     "url": "https://www.ethosdata.com/dataroom-pricing/",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "",
+     "plans": "Core and above",
+     "quote": "The plan includes AI-powered redaction, eSignature, document versioning, a due diligence checklist, custom terms of access, standard Q&A management, and 24/7 multilingual support in more than 50 languages.",
+     "url": "https://www.ethosdata.com/dataroom-pricing/",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Bulk upload preserving your full folder structure",
+     "url": "https://www.ethosdata.com/due-diligence-data-room/",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Download, print, and screenshot restrictions per user",
+     "url": "https://www.ethosdata.com/due-diligence-data-room/",
+     "method": "curl"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Set granular permissions per user. Restrict downloads, printing, or viewing per document.",
+     "url": "https://www.ethosdata.com/due-diligence-data-room/",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "not_stated",
+     "related_quote": "The platform also complies with recognized standards such as SOC 1/2/3, ISO 27001, GDPR, HIPAA, and PCI DSS.",
+     "url": "https://www.ethosdata.com/dataroom-pricing/"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Yes. A free trial with full functionality is available and does not require an initial payment.",
+     "url": "https://www.ethosdata.com/dataroom-pricing/",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "all time zones; phone, email, live chat",
+     "plans": "",
+     "quote": "Our global support team is available across all time zones via phone, email, and live chat to ensure uninterrupted use of your virtual data room.",
+     "url": "https://www.ethosdata.com/",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "API integration add-on",
+     "plans": "Enterprise",
+     "quote": "Single sign-on integration and an API integration add-on are both available on this tier once your requirements are confirmed with an Ideals specialist.",
+     "url": "https://www.ethosdata.com/dataroom-pricing/",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "Firmex": {
+   "id": "firmex",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.firmex.com/virtual-data-room/",
+    "https://www.firmex.com/virtual-data-room/security/",
+    "https://www.firmex.com/pricing/"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Streamline questions and answers with a purpose-built tool that lets you manage, route, and address multiple questions quickly.",
+     "url": "https://www.firmex.com/virtual-data-room/",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "All communication with users and all data room activity are recorded in a full audit trail.",
+     "url": "https://www.firmex.com/virtual-data-room/",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Enable SSO to integrate a data room login with an existing identity provider for maximized user security.",
+     "url": "https://www.firmex.com/virtual-data-room/security/",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "multi-factor authentication; password plus one-time pin (OTP)",
+     "plans": "",
+     "quote": "Reduce the risk of password theft by requiring users and administrators to login with two factors, such as a password plus a unique one-time pin (OTP).",
+     "url": "https://www.firmex.com/virtual-data-room/security/",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "not_stated"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Reduce risk during diligence by redacting personally identifiable information on documents directly in the data room.",
+     "url": "https://www.firmex.com/virtual-data-room/",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Simply drag and drop up to 50 GB files or add them via Email In. Stay organized with automatic indexing.",
+     "url": "https://www.firmex.com/virtual-data-room/",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Disable the save, print, copy, and share actions",
+     "url": "https://www.firmex.com/virtual-data-room/security/",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "HIPAA, SOC 2",
+     "plans": "",
+     "quote": "The Firmex VDR also has several internationally recognized security certifications, including HIPAA and SOC 2.",
+     "url": "https://www.firmex.com/virtual-data-room/",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "Canada, the United States, the European Union (Germany)",
+     "plans": "",
+     "quote": "With storage locations in Canada, the United States, and the European Union (Germany), you have the option to choose where your data room documents reside.",
+     "url": "https://www.firmex.com/virtual-data-room/",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Contact our team for a live one-on-one demo, free trial, and pricing information.",
+     "url": "https://www.firmex.com/virtual-data-room/",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7/365",
+     "plans": "",
+     "quote": "Firmex support is available 24/7/365, including weekends and holidays.",
+     "url": "https://www.firmex.com/virtual-data-room/",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "not_stated"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "custom branding to make the site your own",
+     "url": "https://www.firmex.com/virtual-data-room/",
+     "method": "curl"
+    }
+   }
+  },
+  "FirmRoom": {
+   "id": "firmroom",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://firmroom.com/pricing",
+    "https://firmroom.com/security",
+    "https://firmroom.com/",
+    "https://firmroom.com/virtual-data-room",
+    "https://firmroom.com/firmroom-vs-dealroom",
+    "https://firmroom.com/product-updates"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "not_stated"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Track activity in your secure data room with audit trail reporting.",
+     "url": "https://firmroom.com/security",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Two-Factor Authentication (2FA) Adds an extra layer of protection to keep every account and workflow secure.",
+     "url": "https://firmroom.com/",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "FirmRoom MCP",
+     "plans": "",
+     "quote": "FirmRoom MCP connects your data rooms to the AI tools your team already uses, including Claude, ChatGPT, Microsoft Copilot, Gemini, Manus and Harvey.",
+     "url": "https://firmroom.com/",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "Basic redaction",
+     "plans": "",
+     "quote": "Basic redaction Hide sensitive information instantly",
+     "url": "https://firmroom.com/pricing",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Bulk Upload & Drag & Drop Import entire folder structures in few clicks",
+     "url": "https://firmroom.com/",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "For sensitive documents, use view-only permissions so no unauthorized changes can be made.",
+     "url": "https://firmroom.com/security",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "SOC 2 Certified",
+     "plans": "",
+     "quote": "SOC 2 Certified Audited for strict data handling and system reliability.",
+     "url": "https://firmroom.com/",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "14 days",
+     "plans": "",
+     "quote": "Experience all features free for 14 days",
+     "url": "https://firmroom.com/pricing",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7; message, call, email",
+     "plans": "",
+     "quote": "24/7 Service and Support If you need us, we’re here. Message, call and email us whenever you need assistance.",
+     "url": "https://firmroom.com/virtual-data-room",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "Claude, ChatGPT, Microsoft Copilot, Gemini, Manus, Harvey (via FirmRoom MCP)",
+     "plans": "",
+     "quote": "FirmRoom MCP connects your data rooms to the AI tools your team already uses, including Claude, ChatGPT, Microsoft Copilot, Gemini, Manus and Harvey.",
+     "url": "https://firmroom.com/",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "FORDATA": {
+   "id": "fordata",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://fordatagroup.com/pricing/",
+    "https://fordatagroup.com/virtual-data-room/",
+    "https://fordatagroup.com/security/",
+    "https://fordatagroup.com/cart/",
+    "https://fordatagroup.com/fordata-competitive-advantage-customer-support/"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "pricing page lists 'Q&A module for investors communication with investors' under BUSINESS; the LITE cart lists 'Q&A module' as an extra feature at € 60,00 a month",
+     "quote": "Thanks to built-in Q&A module easily manage a large number of questions from potential partners, investors",
+     "url": "https://fordatagroup.com/virtual-data-room/",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Detailed access history: who viewed, downloaded, or printed each document",
+     "url": "https://fordatagroup.com/security/",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "Microsoft Entra ID",
+     "plans": "available as part of a premium package",
+     "quote": "Single Sign-On (SSO) via Microsoft Entra ID — available as part of a premium package",
+     "url": "https://fordatagroup.com/security/",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "",
+     "plans": "pricing page lists '2FA via app, email, or SMS (add-on)' under BUSINESS",
+     "quote": "Two-factor authentication (2FA) using SMS, email, or an authenticator app",
+     "url": "https://fordatagroup.com/security/",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AI Redaction tool, AI Translations",
+     "plans": "pricing page lists 'AI-powered redaction (add-on)' and 'AI document translation: side-by-side view, 59 languages (add-on)' under BUSINESS",
+     "quote": "AI-Powered Redaction tool is available in Fordata VDR.",
+     "url": "https://fordatagroup.com/virtual-data-room/",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "",
+     "plans": "pricing page lists 'Basic redaction tool' and 'AI-powered redaction (add-on)' under BUSINESS",
+     "quote": "Use our powerful AI Redaction tool to increase accuracy up to 90% compared to manual work.",
+     "url": "https://fordatagroup.com/virtual-data-room/",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "",
+     "plans": "listed under 'Key LITE features'",
+     "quote": "One-click full structure upload Auto-numbering of documents & folders",
+     "url": "https://fordatagroup.com/pricing/",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "yes",
+     "value": "",
+     "plans": "listed under 'Key LITE features'",
+     "quote": "Print screen lock",
+     "url": "https://fordatagroup.com/pricing/",
+     "method": "curl"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "listed under 'Key LITE features'",
+     "quote": "Three-level file permissions (view, save, print restrictions) Read-only access",
+     "url": "https://fordatagroup.com/pricing/",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "ISO/IEC 27001:2022, ISO 9001",
+     "plans": "",
+     "quote": "Fordata has held ISO/IEC 27001 certification for information security management since 2011",
+     "url": "https://fordatagroup.com/security/",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "European Union",
+     "plans": "",
+     "quote": "Both our primary and backup infrastructure are located within the European Union.",
+     "url": "https://fordatagroup.com/security/",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "14 days",
+     "plans": "",
+     "quote": "Your first 14 days are free of charge.",
+     "url": "https://fordatagroup.com/pricing/",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7/365",
+     "plans": "pricing page: LITE 'Technical support for users'; BUSINESS and ENTERPRISE (PRO) 'Dedicated 24/7 support'",
+     "quote": "Did you know we’re available for you 24/7/365?",
+     "url": "https://fordatagroup.com/fordata-competitive-advantage-customer-support/",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "not_stated"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "",
+     "plans": "LITE cart: extra feature at € 30,00 a month; pricing page lists 'Full system customization' and 'Dedicated VDR name & link' under BUSINESS",
+     "quote": "Dedicated name and link to the VDR and custom VDR branding (interface, watermarks, NDA page)",
+     "url": "https://fordatagroup.com/cart/",
+     "method": "curl"
+    }
+   }
+  },
+  "HelpRange": {
+   "id": "helprange",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.helprange.com/pricing",
+    "https://www.helprange.com/faq",
+    "https://www.helprange.com/features",
+    "https://www.helprange.com/feature-virtual-data-room",
+    "https://www.helprange.com/security",
+    "https://www.helprange.com/feature-automatic-redaction",
+    "https://www.helprange.com/feature-documents-screenshot-prevention",
+    "https://www.helprange.com/integrations"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "Deal and up",
+     "quote": "On Deal and up you also get Q&A and request lists – categories, assignees, approval before an answer goes out, publishing answers as FAQ, export.",
+     "url": "https://www.helprange.com/faq",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "pricing page: 'Audit log CSV export with people and IP addresses Firm only'",
+     "quote": "Settings → More → Audit (administrators only) lists sign-ins and failed sign-ins, documents added, moved, renamed and deleted, deleted folders, data rooms and guests, changes to sharing and protection settings, roles and access, and exports",
+     "url": "https://www.helprange.com/faq",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "SAML 2.0 and OpenID Connect",
+     "plans": "Firm plan and the Deal Room Pass",
+     "quote": "Single sign-on (SSO) – SAML 2.0 and OpenID Connect",
+     "url": "https://www.helprange.com/pricing",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "",
+     "plans": "every plan",
+     "quote": "Yes, on every plan. Turn on codes from an authenticator app (Google Authenticator, 1Password, Authy and others) under Security, or sign in with your Google account.",
+     "url": "https://www.helprange.com/faq",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "yes",
+     "value": "",
+     "plans": "Pro and higher plans and in the free trial",
+     "quote": "Upload a PDF and add the signers – in a set order if you want – and reviewers. Each signer confirms a one-time code from their e-mail, agrees to sign electronically and signs on a phone or computer, without an account.",
+     "url": "https://www.helprange.com/faq",
+     "method": "curl"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "Ask AI document question answering, AI summaries, automatic redaction (AI)",
+     "plans": "Pro, Deal and Firm plans",
+     "quote": "The reader types a question and the AI answers only from that document, citing the page – in the language of the question.",
+     "url": "https://www.helprange.com/faq",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "",
+     "plans": "Part of Deal ($87 per team a month), Firm and the Deal Room Pass",
+     "quote": "HelpRange scans every document in a folder or data room for personal and financial data, you review the hits, and the text is removed from the file – not just covered.",
+     "url": "https://www.helprange.com/feature-automatic-redaction",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Create a room and upload your folders – the index is numbered for you.",
+     "url": "https://www.helprange.com/feature-virtual-data-room",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "yes",
+     "value": "",
+     "plans": "Screenshot mask and watermark: in Pro",
+     "quote": "on phones and tablets HelpRange blocks screenshots – the document opens only in our app for iPhone, iPad and Android.",
+     "url": "https://www.helprange.com/feature-documents-screenshot-prevention",
+     "method": "curl"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Turn off “Allow download & print” and readers can only view the document in the HelpRange viewer – there is no file to save or print.",
+     "url": "https://www.helprange.com/faq",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "no",
+     "value": "",
+     "plans": "",
+     "quote": "Do you have SOC 2 or ISO 27001? Not yet.",
+     "url": "https://www.helprange.com/security",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "Frankfurt, Germany (AWS)",
+     "plans": "",
+     "quote": "New uploads are stored in Amazon Web Services in Frankfurt, Germany.",
+     "url": "https://www.helprange.com/faq",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "14 days with a data room (at most 30 days); 3 days for links only",
+     "plans": "",
+     "quote": "The trial lasts 14 days when you use a data room – it never ends sooner than 3 days after your first guest opens a document, at most 30 days – and 3 days for links only.",
+     "url": "https://www.helprange.com/faq",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "not_stated"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "REST API; HubSpot, Pipedrive, Close CRM, Attio, Copper, Freshsales, Zapier, Make, n8n, Slack, Google Drive, Dropbox",
+     "plans": "Pro and up",
+     "quote": "HelpRange integrates natively with HubSpot, Pipedrive, Close CRM, Attio, Copper and Freshsales (one API key, Pro and up): document opens and accepted offers become notes on the contact.",
+     "url": "https://www.helprange.com/integrations",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "",
+     "plans": "From Pro; custom domain on the Firm plan",
+     "quote": "From Pro you can use your team brand and accent colour, and give each room its own logo – shown on the room’s pages and e-mails instead of the team logo.",
+     "url": "https://www.helprange.com/faq",
+     "method": "curl"
+    }
+   }
+  },
+  "iDeals": {
+   "id": "ideals",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.idealsvdr.com/virtual-data-room-pricing/",
+    "https://www.idealsvdr.com/product-overview/",
+    "https://www.idealsvdr.com/virtual-data-room-security/",
+    "https://www.idealsvdr.com/streamlined-qa/",
+    "https://www.idealsvdr.com/integrations/",
+    "https://www.idealsvdr.com/support/",
+    "https://www.idealsvdr.com/document-management/"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "pricing page: 'Core plan includes: ... Standard Q&A management'; the comparison table shows 'Customizable Q&A workflows' with Advanced on two plans",
+     "quote": "Assign questions Route questions to experts manually or automatically, based on categories",
+     "url": "https://www.idealsvdr.com/streamlined-qa/",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Comprehensive immutable audit trails Review every action for any user in the data room to the second",
+     "url": "https://www.idealsvdr.com/virtual-data-room-security/",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "SAML 2.0; Okta, Entra ID, Google Workspace",
+     "plans": "",
+     "quote": "Single sign-on Seamless identity management – one secure login gives access to all your projects",
+     "url": "https://www.idealsvdr.com/virtual-data-room-security/",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Two-factor verification Use a one-time code sent to a phone or generated by an authenticator app",
+     "url": "https://www.idealsvdr.com/virtual-data-room-security/",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "yes",
+     "value": "",
+     "plans": "pricing page: 'Core plan includes: ... eSignature'",
+     "quote": "Electronic signature Sign and close deals within the data room",
+     "url": "https://www.idealsvdr.com/virtual-data-room-pricing/",
+     "method": "curl"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AI-powered redaction, AI document search, MCP connector (Claude, Copilot)",
+     "plans": "",
+     "quote": "Our AI features run in the same certified environment as the rest of the Ideals platform.",
+     "url": "https://www.idealsvdr.com/virtual-data-room-security/",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "",
+     "plans": "pricing page: 'Core plan includes: ... AI-powered redaction'",
+     "quote": "Intelligent redaction Use advanced AI assistance to streamline redaction and protect sensitive data before sharing documents with third parties",
+     "url": "https://www.idealsvdr.com/virtual-data-room-security/",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Upload documents in bulk at an unmatched speed of 1 GB in 25 seconds",
+     "url": "https://www.idealsvdr.com/document-management/",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Fence view Partially conceal documents to prevent security breaches through screen printing, screen capture or unauthorized viewing",
+     "url": "https://www.idealsvdr.com/virtual-data-room-security/",
+     "method": "curl"
+    },
+    "P10_view_only": {
+     "state": "not_stated"
+    },
+    "P11_certifications": {
+     "state": "not_stated",
+     "related_quote": "ISO 27001, 27017, 27018, 27701, 42001, SOC 2 Type 2, SOC 3, TX-Ramp, China MLPS, and support HIPAA, GPDR and CCPA requirements.",
+     "url": "https://www.idealsvdr.com/virtual-data-room-pricing/"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "choice of location; 'Ideals data centers in 12 regions' (pricing table)",
+     "plans": "",
+     "quote": "Select your preferred data storage location – across multiple locations in Europe, Asia, Oceania, North and South America – to meet compliance needs and ensure optimal performance",
+     "url": "https://www.idealsvdr.com/virtual-data-room-security/",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "length not stated",
+     "plans": "",
+     "quote": "Start free trial No initial payments needed. Full functionality.",
+     "url": "https://www.idealsvdr.com/virtual-data-room-pricing/",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7/365; email, live chat and phone",
+     "plans": "pricing table: Core '24/7 email, chat & phone'; Premier and Enterprise 'Premier: 24/7 email, chat & phone'",
+     "quote": "Enjoy 24/7/365 support in 10+ languages, live chat with 30 sec response, and comprehensive resources",
+     "url": "https://www.idealsvdr.com/support/",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "API; n8n, Zapier, Microsoft SharePoint, Microsoft OneDrive, Okta, Entra ID, Google Workspace, Claude, ChatGPT, Microsoft Copilot",
+     "plans": "pricing table: 'API integration add-on Upon request Upon request'",
+     "quote": "Ideals API Build tailored automations between Ideals and your team’s internal systems",
+     "url": "https://www.idealsvdr.com/integrations/",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "",
+     "plans": "pricing table cells read 'Standard Advanced Full' across Core, Premier, Enterprise",
+     "quote": "Custom branding (corporate identity)",
+     "url": "https://www.idealsvdr.com/virtual-data-room-pricing/",
+     "method": "curl"
+    }
+   }
+  },
+  "Imprima": {
+   "id": "imprima",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.imprima.com/contact/sales",
+    "https://www.imprima.com/virtual-data-room",
+    "https://www.imprima.com/virtual-data-room/security",
+    "https://www.imprima.com/virtual-data-room/due-diligence-question-and-answer",
+    "https://www.imprima.com/virtual-data-room/smart-redaction",
+    "https://www.imprima.com/virtual-data-room/api-integration",
+    "https://www.imprima.com/virtual-data-room/white-label-vdr"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Imprima’s Q&A module is designed to manage high volumes of buyer–seller questions efficiently within the Virtual Data Room.",
+     "url": "https://www.imprima.com/virtual-data-room",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Full Audit Trail 100% auditable trail for compliance on all user and administrator actions.",
+     "url": "https://www.imprima.com/virtual-data-room/white-label-vdr",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "When using an Imprima VDR, you can easily set up Single Sign On (SSO).",
+     "url": "https://www.imprima.com/virtual-data-room/api-integration",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Imprima's 2-factor authentication – the most up to date and secure solution, driven by an Authenticator app.",
+     "url": "https://www.imprima.com/virtual-data-room/security",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "Smart Index, Smart Redaction, Smart Summaries, Smart Review, Smart Translation, Smart Q&A",
+     "plans": "",
+     "quote": "Imprima VDR is enhanced with an in-built AI-powered VDR indexing and automated GDPR redaction tools",
+     "url": "https://www.imprima.com/virtual-data-room",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "It accurately identifies and redacts Personally Identifiable Information (PII) across documents in multiple languages",
+     "url": "https://www.imprima.com/virtual-data-room/smart-redaction",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Build your Data Room in minutes: simply Drag & Drop files and folders from your desktop into the VDR.",
+     "url": "https://www.imprima.com/virtual-data-room",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "not_stated"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "ISO 27001:2022",
+     "plans": "",
+     "quote": "Imprima’s Information Security and ISO 27001 certification covers our entire business.",
+     "url": "https://www.imprima.com/virtual-data-room/security",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "European facilities ('EU-based data hosting')",
+     "plans": "",
+     "quote": "At Imprima we host data in highly secure and accredited European facilites, ensuring compliance with GDPR regulations.",
+     "url": "https://www.imprima.com/virtual-data-room/security",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "length not stated",
+     "plans": "",
+     "quote": "start free trial",
+     "url": "https://www.imprima.com/virtual-data-room/smart-redaction",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7 support desk",
+     "plans": "",
+     "quote": "Always available: 24/7 support desk with assistance in your local language.",
+     "url": "https://www.imprima.com/virtual-data-room",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "API; SharePoint link",
+     "plans": "",
+     "quote": "Of course we provide an API which you can use to integrate the Imprima VDR with your document system.",
+     "url": "https://www.imprima.com/virtual-data-room/api-integration",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "VDR Branding Market your firm with a branded VDR while marketing your real estate portfolio.",
+     "url": "https://www.imprima.com/virtual-data-room/white-label-vdr",
+     "method": "curl"
+    }
+   }
+  },
+  "Intralinks": {
+   "id": "intralinks",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.intralinks.com/",
+    "https://www.intralinks.com/request-quote",
+    "https://www.intralinks.com/products/virtual-data-room",
+    "https://www.intralinks.com/why-intralinks/security-trust",
+    "https://www.intralinks.com/why-intralinks/apis-deployment",
+    "https://www.intralinks.com/services/intralinks-customer-support-and-dedicated-services"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Leverage our powerful Q&A to bulk import questions while easily controlling priority and access levels",
+     "url": "https://www.intralinks.com/products/virtual-data-room",
+     "method": "webfetch"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Full audit trails of all user activity, with appropriate contexts for both regulatory inquiries and physical audits",
+     "url": "https://www.intralinks.com/why-intralinks/security-trust",
+     "method": "webfetch"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Risk-based, data-driven multifactor authentication (MFA) engine with channel-driven single sign-on (SSO)",
+     "url": "https://www.intralinks.com/why-intralinks/security-trust",
+     "method": "webfetch"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Risk-based, data-driven multifactor authentication (MFA) engine with channel-driven single sign-on (SSO)",
+     "url": "https://www.intralinks.com/why-intralinks/security-trust",
+     "method": "webfetch"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AI-powered PII and document redaction, DealCentre AI",
+     "plans": "",
+     "quote": "Save time, money and maintain deal value with AI-assisted tools, preconfigured workflows and real-time insights",
+     "url": "https://www.intralinks.com/products/virtual-data-room",
+     "method": "webfetch"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Reduce risk with AI-powered PII and document redaction",
+     "url": "https://www.intralinks.com/products/virtual-data-room",
+     "method": "webfetch"
+    },
+    "P08_bulk_upload_index": {
+     "state": "not_stated"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "not_stated"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "ISO 27701, ISO 27001, AICPA SOC 1, AICPA SOC 2, AICPA SOC 3, ENS (ALTA)",
+     "plans": "",
+     "quote": "First VDR provider to achieve ISO 27701 certification —the highest standard in data privacy",
+     "url": "https://www.intralinks.com/why-intralinks/security-trust",
+     "method": "webfetch"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "in-region data storage and processing; regions not listed on the pages read",
+     "plans": "",
+     "quote": "Flexible architecture that enables in-region data storage and processing",
+     "url": "https://www.intralinks.com/why-intralinks/security-trust",
+     "method": "webfetch"
+    },
+    "P13_free_trial": {
+     "state": "not_stated"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7/365 in over 140 languages",
+     "plans": "",
+     "quote": "Get 24/7/365 support in over 140 languages through a single point of contact who knows your markets",
+     "url": "https://www.intralinks.com/products/virtual-data-room",
+     "method": "webfetch"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "Intralinks APIs (Swagger documentation portal); CRM sync",
+     "plans": "",
+     "quote": "Simplify access, integration, controls and publishing with Intralinks APIs.",
+     "url": "https://www.intralinks.com/why-intralinks/apis-deployment",
+     "method": "webfetch"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "Locklizard": {
+   "id": "locklizard",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.locklizard.com/",
+    "https://www.locklizard.com/secure-data-room/",
+    "https://www.locklizard.com/purchase_digital_rights_management/",
+    "https://www.locklizard.com/pdf_enterprise_rights_management/",
+    "https://www.locklizard.com/pdf_security_webpublisher/",
+    "https://www.locklizard.com/product-add-ons/",
+    "https://www.locklizard.com/drm-evals/",
+    "https://www.locklizard.com/track-pdf-monitoring/"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "not_stated"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "the PDF tracking page ties tracking of opens and prints to Safeguard Enterprise",
+     "quote": "Log use for proof of when documents are viewed and printed",
+     "url": "https://www.locklizard.com/secure-data-room/",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "not_stated"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "not_stated"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "not_stated"
+    },
+    "P09_screenshot_protection": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Block screenshots – stops users from taking high-quality screen grabs using screen grabbing tools.",
+     "url": "https://www.locklizard.com/secure-data-room/",
+     "method": "curl"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Disable printing (or limit the number of prints).",
+     "url": "https://www.locklizard.com/secure-data-room/",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "not_stated"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "10 days",
+     "plans": "",
+     "quote": "Try our PDF DRM products free for 10 days",
+     "url": "https://www.locklizard.com/drm-evals/",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "Monday to Friday, 09:00 to 22:00 UK time; email",
+     "plans": "",
+     "quote": "Support hours: Monday to Friday inclusive: UK, London GMT 09:00 – 22:00",
+     "url": "https://www.locklizard.com/secure-data-room/",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "Ecommerce API, Command Line",
+     "plans": "product add-ons",
+     "quote": "Ecommerce integration allows for full automation between your web sales process (payment system) and the issuing of licenses and document access.",
+     "url": "https://www.locklizard.com/product-add-ons/",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "",
+     "plans": "product add-on ('Viewer own branding' on the purchase page); the Enterprise page says 'additional fee'",
+     "quote": "Publishers can substitute their own branding/logo in place of the Locklizard logo displayed in the top right hand corner of the Windows Secure PDF Viewer toolbar and on the Web Viewer Dashboard and login screen.",
+     "url": "https://www.locklizard.com/product-add-ons/",
+     "method": "curl"
+    }
+   }
+  },
+  "Mage": {
+   "id": "mage",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://magelegal.com/dataroom",
+    "https://magelegal.com/information-for-ai",
+    "https://magelegal.com/docs",
+    "https://magelegal.com/llms.txt",
+    "https://magelegal.com/llms-full.txt",
+    "https://magelegal.com/blog/what-is-a-virtual-data-room",
+    "https://magelegal.com/blog/how-to-set-up-a-data-room"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "no",
+     "value": "",
+     "plans": "",
+     "quote": "There is no counterparty Q&A module, the buyer-and-seller question workflow that bankers administer a sell-side process on; Ask Mage answers from the room's documents for members only and guests never see it.",
+     "url": "https://magelegal.com/llms-full.txt",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "not_stated"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "not_stated"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "not_stated"
+    },
+    "P07_redaction": {
+     "state": "no",
+     "value": "",
+     "plans": "",
+     "quote": "Mage has no redaction feature.",
+     "url": "https://magelegal.com/llms-full.txt",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Drop in files, whole folders, or a zip export from another data room. Mage unpacks archives, reads each document, and files everything into diligence folders with a numbered index your counsel will recognize.",
+     "url": "https://magelegal.com/dataroom",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Invitations mint one personalized link per recipient, scoped to the room, a folder, or one document, view-only by default, with printing gated separately from download.",
+     "url": "https://magelegal.com/blog/what-is-a-virtual-data-room",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "SOC 2 Type II",
+     "plans": "",
+     "quote": "Mage is SOC 2 Type II certified.",
+     "url": "https://magelegal.com/dataroom",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "not_stated"
+    },
+    "P14_support": {
+     "state": "not_stated"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "CLI, MCP server and API keys; Google Drive, Microsoft OneDrive, Dropbox, Box, Common Paper, DocSend import",
+     "plans": "",
+     "quote": "Connect Google Drive, Microsoft OneDrive, Dropbox, or Box and choose a folder.",
+     "url": "https://magelegal.com/dataroom",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "Onehub": {
+   "id": "onehub",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.onehub.com/pricing",
+    "https://www.onehub.com/features",
+    "https://www.onehub.com/features-index",
+    "https://www.onehub.com/security",
+    "https://www.onehub.com/apps",
+    "https://developer.onehub.com/"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "not_stated"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "Audit Trails is listed under Advanced, Data Room Edition and Enterprise Edition on the pricing page, not under Standard",
+     "quote": "See exactly who has accessed your content and when. Export all activity events to analyze in Excel or other tools.",
+     "url": "https://www.onehub.com/features-index",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "",
+     "plans": "Enforce Two-Factor Authentication is listed under Advanced, Data Room Edition and Enterprise Edition on the pricing page",
+     "quote": "Add an extra layer of security to accounts by requiring a unique code from a verified device be inputted at sign in.",
+     "url": "https://www.onehub.com/features-index",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "yes",
+     "value": "DocuSign integration",
+     "plans": "DocuSign Integration is listed under Advanced, Data Room Edition and Enterprise Edition on the pricing page",
+     "quote": "Onehub connects you directly to DocuSign so you can easily send documents saved in your Workspaces out for e-signature.",
+     "url": "https://www.onehub.com/features-index",
+     "method": "curl"
+    },
+    "P06_ai_features": {
+     "state": "not_stated"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "",
+     "plans": "Automatic Indexing is listed under Data Room Edition and Enterprise Edition on the pricing page",
+     "quote": "Add numerical indexing to every folder and file in your Workspace to create simple references to complex file structures for due diligence.",
+     "url": "https://www.onehub.com/features-index",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Assign narrowly defined roles as needed, limiting access to your files with strict permissions such as Downloader, Printer, and Viewer.",
+     "url": "https://www.onehub.com/features-index",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "not_stated"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "14 days",
+     "plans": "shown under Standard, Advanced and Data Room Edition",
+     "quote": "start a 14-day free trial",
+     "url": "https://www.onehub.com/pricing",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7 by phone and email",
+     "plans": "",
+     "quote": "contact the Onehub support team 24/7 via phone at (877) 644-7774 or via email at",
+     "url": "https://www.onehub.com/pricing",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "REST API; DocuSign, Microsoft Office Online, Google Drive",
+     "plans": "",
+     "quote": "The Onehub API enables developers to access data from the Onehub Service on behalf of a client.",
+     "url": "https://developer.onehub.com/",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "",
+     "plans": "Custom Branding on every plan; Custom Domain & White Label: Not available on Standard, $100 per month add-on on Advanced, No additional cost on Data Room Edition and Enterprise Edition",
+     "quote": "Upload your company logo and pair it with a custom color to create a truly branded experience.",
+     "url": "https://www.onehub.com/features-index",
+     "method": "curl"
+    }
+   }
+  },
+  "ONLYOFFICE": {
+   "id": "onlyoffice",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.onlyoffice.com/virtual-data-rooms",
+    "https://www.onlyoffice.com/rooms",
+    "https://www.onlyoffice.com/pricing",
+    "https://www.onlyoffice.com/compare-editions",
+    "https://helpcenter.onlyoffice.com/docspace/administration/managing-rooms/docspace-virtual-data-rooms",
+    "https://helpcenter.onlyoffice.com/docspace/configuration/configuring-workspace-settings/docspace-security-settings",
+    "https://helpcenter.onlyoffice.com/docspace/configuration/configuring-workspace-settings/docspace-billing",
+    "https://www.onlyoffice.com/security"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "not_stated"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Audit reports can be generated and exported, including in Virtual Data Rooms for compliance workflows.",
+     "url": "https://www.onlyoffice.com/security",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "SAML; AD FS, OneLogin, Shibboleth, Authentik",
+     "plans": "",
+     "quote": "Rooms supports SAML-based SSO and integrates with identity providers such as AD FS, OneLogin, Shibboleth, and Authentik.",
+     "url": "https://www.onlyoffice.com/rooms",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "authenticator apps",
+     "plans": "",
+     "quote": "This section allows you to turn on two-factor authentication with authenticator apps for more secure access.",
+     "url": "https://helpcenter.onlyoffice.com/docspace/configuration/configuring-workspace-settings/docspace-security-settings",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "Summarize large document sets; Extract key insights from confidential files; Search across structured data rooms; Automate document preparation and organization",
+     "plans": "",
+     "quote": "With ONLYOFFICE AI tools, MCP capabilities, and support for multiple AI providers, you can choose the model that fits your security, compliance, and performance requirements including cloud-based and self-hosted options.",
+     "url": "https://www.onlyoffice.com/virtual-data-rooms",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "automatic indexing by serial number; Upload files / Upload folder",
+     "plans": "",
+     "quote": "Enable automatic indexing to index files and folders by serial number.",
+     "url": "https://helpcenter.onlyoffice.com/docspace/administration/managing-rooms/docspace-virtual-data-rooms",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "You can restrict viewing, editing, downloading, copying, and set time-based access limits.",
+     "url": "https://www.onlyoffice.com/virtual-data-rooms",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "not_stated"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "not_stated"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "Community support; Email support; response time '48 business hours'",
+     "plans": "Email support and the response time are marked for Business and above in the page script; Community support on every plan",
+     "quote": "Email support",
+     "url": "https://www.onlyoffice.com/pricing",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "API; MCP server; plugins; connectors",
+     "plans": "",
+     "quote": "ONLYOFFICE Rooms can be integrated into third-party applications via API or embedded as a component.",
+     "url": "https://www.onlyoffice.com/rooms",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "Branding; Custom domain name; 'Your branding & custom domain'",
+     "plans": "'Your branding & custom domain' is in the Business plan list in the page script",
+     "quote": "Custom domain name",
+     "url": "https://www.onlyoffice.com/pricing",
+     "method": "curl"
+    }
+   }
+  },
+  "ONYX": {
+   "id": "onyx",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://onyxdataroom.com",
+    "https://onyxdataroom.com/assets/index-DMuVYsDe.js"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Investors can drop questions directly on your documents, on specific pages, with full context. You get instant notifications. Turn common questions into a public FAQ to save yourself from answering the same thing 50 times.",
+     "url": "https://onyxdataroom.com/assets/index-DMuVYsDe.js",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Track every view and download",
+     "url": "https://onyxdataroom.com/assets/index-DMuVYsDe.js",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "not_stated"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "not_stated"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "drag and drop of a folder structure; index numbering not stated",
+     "plans": "",
+     "quote": "Yes. Drag and drop your entire folder structure—ONYX keeps everything intact.",
+     "url": "https://onyxdataroom.com/assets/index-DMuVYsDe.js",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Control who can view, download, or print your documents with granular access controls.",
+     "url": "https://onyxdataroom.com/assets/index-DMuVYsDe.js",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "not_stated"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "no",
+     "value": "",
+     "plans": "",
+     "quote": "We only charge when you need more storage. No trials. No paywalls.",
+     "url": "https://onyxdataroom.com/assets/index-DMuVYsDe.js",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "'real humans, not bots'; Priority support",
+     "plans": "Priority support is listed for Scale",
+     "quote": "When you reach out, you'll get fast, thoughtful support from people who understand what a cap table is and why your data room matters.",
+     "url": "https://onyxdataroom.com/assets/index-DMuVYsDe.js",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "not_stated"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "logo, colors",
+     "plans": "",
+     "quote": "Yes. Add your company logo and customize colors to match your brand.",
+     "url": "https://onyxdataroom.com/assets/index-DMuVYsDe.js",
+     "method": "curl"
+    }
+   }
+  },
+  "Orangedox": {
+   "id": "orangedox",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.orangedox.com/pricing",
+    "https://www.orangedox.com/features/virtual-data-room",
+    "https://www.orangedox.com/features/secure-sharing",
+    "https://www.orangedox.com/features/recipients",
+    "https://www.orangedox.com/security",
+    "https://www.orangedox.com/security/hipaa",
+    "https://www.orangedox.com/security/casa",
+    "https://www.orangedox.com/features"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "not_stated"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Your full audit trail is kept, including page-by-page viewing history, views and downloads, access requests, NDA acceptances and signing records.",
+     "url": "https://www.orangedox.com/pricing",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "Google, Dropbox",
+     "plans": "",
+     "quote": "Login to Orangedox using your existing Google Drive or Dropbox account.",
+     "url": "https://www.orangedox.com/pricing",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "not_stated"
+    },
+    "P05_esignature": {
+     "state": "yes",
+     "value": "",
+     "plans": "'Document Signing' is listed on the Teams plan card",
+     "quote": "Send Google Docs, Sheets, Slides, PDF, Word and PowerPoint files out for signature straight from your Google Drive or Dropbox.",
+     "url": "https://www.orangedox.com/pricing",
+     "method": "curl"
+    },
+    "P06_ai_features": {
+     "state": "not_stated"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "not_stated"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Enable view only access and prevent downloading, printing, or saving of your confidential documents.",
+     "url": "https://www.orangedox.com/features/secure-sharing",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "CASA - AL1 Certified",
+     "plans": "",
+     "quote": "CASA - AL1 Certified Data protection with the Cloud Application Security Assessment (CASA) Assurance Level 1.",
+     "url": "https://www.orangedox.com/security",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "14 days",
+     "plans": "",
+     "quote": "Start a 14-day free trial, no credit card required.",
+     "url": "https://www.orangedox.com/pricing",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "Help documentation; Email support; Onboarding support; Dedicated support rep; 'customer service 24 hours a day'",
+     "plans": "Email support on any plan; 'Onboarding Support' on the Business and Teams cards; dedicated support rep for Teams plan customers",
+     "quote": "Reach the Orangedox support team directly by email on any plan.",
+     "url": "https://www.orangedox.com/pricing",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "Google Drive, Dropbox, Gmail (Google Workspace)",
+     "plans": "",
+     "quote": "We support a full integration with both Google Drive and Dropbox.",
+     "url": "https://www.orangedox.com/features/secure-sharing",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "Remove Orangedox branding; Custom logo; Custom colours; Custom layout; Multiple branded viewers; Custom url for published files",
+     "plans": "'Custom Branding' on the Business and Teams cards (Starter card: 'No Custom Branding'); 'Multiple Branded Viewers' on Teams",
+     "quote": "Add your company logo to your data rooms and shared documents.",
+     "url": "https://www.orangedox.com/pricing",
+     "method": "curl"
+    }
+   }
+  },
+  "PandaDoc": {
+   "id": "pandadoc",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://support.pandadoc.com/en/articles/9714807-rooms-in-pandadoc-organize-and-collaborate-in-one-secure-space",
+    "https://support.pandadoc.com/en/articles/9715033-compare-subscription-plan-features",
+    "https://support.pandadoc.com/en/articles/9715030-pandadoc-free-plan-guide",
+    "https://support.pandadoc.com/en/articles/9715012-two-factor-authentication-2fa",
+    "https://support.pandadoc.com/en/articles/9715050-sso-implementation",
+    "https://support.pandadoc.com/en/articles/9997637-pandadoc-eu-vs-us",
+    "https://support.pandadoc.com/en/articles/11100873-pandadoc-ai-assistant",
+    "https://support.pandadoc.com/en/articles/11704695-customize-your-branding-in-pandadoc",
+    "https://support.pandadoc.com/en/articles/16640382-pandadoc-esignature-compliance"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "not_stated"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "Rooms: Business and Enterprise",
+     "quote": "Audit trail is a record of all actions performed in a room, including who performed an action, when it was performed, and what the action was.",
+     "url": "https://support.pandadoc.com/en/articles/9714807-rooms-in-pandadoc-organize-and-collaborate-in-one-secure-space",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "SAML 2.0; Okta, OneLogin, Microsoft AD FS",
+     "plans": "Enterprise plan; Business plan: available as a paid add-on ($20/month or $240/year per seat)",
+     "quote": "PandaDoc supports SSO via IdPs like Okta or OneLogin, using SAML 2.0 for secure, password-free, and fast access across domains.",
+     "url": "https://support.pandadoc.com/en/articles/9715050-sso-implementation",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "authenticator app; SMS",
+     "plans": "App authentication: all plans. SMS authentication: Starter, Business, and Enterprise plans",
+     "quote": "Enable 2FA on PandaDoc via app or SMS for added security.",
+     "url": "https://support.pandadoc.com/en/articles/9715012-two-factor-authentication-2fa",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "If the participant is a signer on a document, they will see Sign now at the top of the page.",
+     "url": "https://support.pandadoc.com/en/articles/9714807-rooms-in-pandadoc-organize-and-collaborate-in-one-secure-space",
+     "method": "curl"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AI Assistant: Search, Document Q&A",
+     "plans": "Starter, Business, and Enterprise",
+     "quote": "Ask it questions in plain language to find, understand, and organize your agreements",
+     "url": "https://support.pandadoc.com/en/articles/11100873-pandadoc-ai-assistant",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "not_stated"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "not_stated"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "SOC 2 Type II certification; certified participation in the EU-U.S. Data Privacy Framework",
+     "plans": "",
+     "quote": "It is backed by SOC 2 Type II certification, FIPS 186-5 cryptographic standards, and certified participation in the EU-U.S. Data Privacy Framework",
+     "url": "https://support.pandadoc.com/en/articles/16640382-pandadoc-esignature-compliance",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "US servers; EU servers (pandadoc.eu accounts)",
+     "plans": "",
+     "quote": "Key differences between EU server service versus US server",
+     "url": "https://support.pandadoc.com/en/articles/9997637-pandadoc-eu-vs-us",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "14 days",
+     "plans": "",
+     "quote": "From the moment you sign up, you can send up to 5 documents over the next 14 days.",
+     "url": "https://support.pandadoc.com/en/articles/9715030-pandadoc-free-plan-guide",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "support chat (Help > Contact Support)",
+     "plans": "",
+     "quote": "Open the support chat in the lower-left corner and select Ask question.",
+     "url": "https://support.pandadoc.com/en/articles/9715030-pandadoc-free-plan-guide",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "API; Webhooks; Zapier and Make; Salesforce, HubSpot, Dynamics365; Stripe",
+     "plans": "plan comparison lists API, Webhooks, Zapier and CRM integrations by plan",
+     "quote": "Only Salesforce, HubSpot, and Dynamics365 are supported on the EU servers",
+     "url": "https://support.pandadoc.com/en/articles/9997637-pandadoc-eu-vs-us",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "room logo and description; workspace Branding (logo, brand colors)",
+     "plans": "Rooms: Business and Enterprise; Branding settings: Business and Enterprise plans",
+     "quote": "You can give the room a more personalized touch by uploading a logo image and adding a brief description to display in the room.",
+     "url": "https://support.pandadoc.com/en/articles/9714807-rooms-in-pandadoc-organize-and-collaborate-in-one-secure-space",
+     "method": "curl"
+    }
+   }
+  },
+  "Papermark": {
+   "id": "papermark",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.papermark.com/pricing",
+    "https://www.papermark.com/data-room-questions-and-answers",
+    "https://www.papermark.com/security",
+    "https://www.papermark.com/ai",
+    "https://www.papermark.com/ai-redaction",
+    "https://www.papermark.com/screenshot-protection",
+    "https://www.papermark.com/data-room"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "conversations are a feature in Papermark that allows viewers to ask questions about specific documents or the dataroom in general.",
+     "url": "https://www.papermark.com/data-room-questions-and-answers",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Export audit logs for compliance and reporting purposes",
+     "url": "https://www.papermark.com/security",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "SAML",
+     "plans": "pricing comparison: 'Single Sign-On (SSO)' marked Enterprise",
+     "quote": "Enterprise single sign-on support with SAML for seamless and secure authentication.",
+     "url": "https://www.papermark.com/security",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "2FA & SSO Advanced user security authentification",
+     "url": "https://www.papermark.com/data-room",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "document question answering for visitors; AI room building; AI redaction; agents via MCP, API and CLI",
+     "plans": "",
+     "quote": "Let investors and buyers ask your documents questions, build rooms in seconds, and run Papermark from Claude, ChatGPT or Perplexity.",
+     "url": "https://www.papermark.com/ai",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "manual and AI redaction",
+     "plans": "AI redaction is included on Data Rooms Premium",
+     "quote": "Scan every page for personal data and your own custom terms, review each detection, and burn the accepted ones into a new version.",
+     "url": "https://www.papermark.com/ai-redaction",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "Bulk upload; drag and drop; 'Files are automatically indexed for search'",
+     "plans": "",
+     "quote": "Easy document upload with drag and drop",
+     "url": "https://www.papermark.com/data-room",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "yes",
+     "value": "",
+     "plans": "listed on the Business plan card",
+     "quote": "Protect your sensitive documents from unauthorized screenshots and screen captures with advanced security features.",
+     "url": "https://www.papermark.com/screenshot-protection",
+     "method": "curl"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Allow/block document downloading",
+     "url": "https://www.papermark.com/pricing",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "SOC 2 Type II certification; ISO 27001",
+     "plans": "",
+     "quote": "Papermark has achieved SOC 2 Type II certification, demonstrating our commitment to the highest standards of security, availability, and confidentiality.",
+     "url": "https://www.papermark.com/security",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "EU eu-central-1 (Frankfurt), hosted in Europe by default; US us-east-1 (N. Virginia)",
+     "plans": "'Choose your preferred hosting region via Enterprise plan'",
+     "quote": "EU Region GDPR-compliant hosting in eu-central-1 (Frankfurt) for European customers requiring data residency.",
+     "url": "https://www.papermark.com/security",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "7 days",
+     "plans": "button on the Data Rooms plan card",
+     "quote": "Start 7-day free trial",
+     "url": "https://www.papermark.com/pricing",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7 Email support; Email support; 48h support; 24h support; dedicated support team (Enterprise)",
+     "plans": "'24/7 Email support' is on the Data Rooms plan card",
+     "quote": "24/7 Email support",
+     "url": "https://www.papermark.com/pricing",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "MCP, API, CLI; Webhooks",
+     "plans": "'Webhooks' and 'MCP, API, CLI' are on the Business plan card",
+     "quote": "Full API access for custom integrations and automation",
+     "url": "https://www.papermark.com/security",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "Custom branding; Custom domain for documents; Custom domain for data rooms; Full white-labeling",
+     "plans": "'Custom branding' on Pro; 'Custom domain for documents' on Business; 'Custom domain for data rooms' and 'Data Room branding' on Data Rooms; 'Full white-labeling' marked Enterprise",
+     "quote": "With Papermark you can have unlimited branded data rooms for your business.",
+     "url": "https://www.papermark.com/data-room",
+     "method": "curl"
+    }
+   }
+  },
+  "Peony": {
+   "id": "peony",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.peony.ink/pricing",
+    "https://www.peony.ink/features/security",
+    "https://www.peony.ink/features/2fa",
+    "https://www.peony.ink/features/esignatures",
+    "https://www.peony.ink/features/screenshot-protection",
+    "https://www.peony.ink/features/datarooms"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "Basic Q&A: Data Room, Deal Team, Enterprise. Advanced Q&A module: Deal Team, Enterprise",
+     "quote": "viewers ask questions and your team replies inside the room.",
+     "url": "https://www.peony.ink/pricing",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "pricing comparison: 'Audit trail' included on Data Room, Deal Team, Enterprise",
+     "quote": "Every view, download, and access attempt is logged with timestamps, IP addresses, and device details.",
+     "url": "https://www.peony.ink/features/security",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "SAML 2.0 (Okta, Azure AD, OneLogin, Ping); OAuth SSO (Google & Microsoft)",
+     "plans": "Enterprise",
+     "quote": "Enterprise-grade Single Sign-On via SAML 2.0 — Okta, Azure AD, OneLogin, Ping, and any IdP your security team mandates.",
+     "url": "https://www.peony.ink/pricing",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "one-time code for viewers",
+     "plans": "",
+     "quote": "Two-factor authentication (2FA) requires viewers to verify their identity with a one-time code before they can access your documents.",
+     "url": "https://www.peony.ink/features/2fa",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "yes",
+     "value": "",
+     "plans": "pricing comparison: eSignature 3/month on Free, Unlimited on Business, Data Room, Deal Team, Enterprise",
+     "quote": "Built-in e-signatures let you send signature requests, track signing progress, and store executed documents — all inside Peony.",
+     "url": "https://www.peony.ink/features/esignatures",
+     "method": "curl"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AI document Q&A; AI room generation",
+     "plans": "AI document Q&A: Business, Data Room, Deal Team, Enterprise. AI room generation: Data Room, Deal Team, Enterprise",
+     "quote": "Ask questions across your shared documents and get instant AI answers.",
+     "url": "https://www.peony.ink/pricing",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "",
+     "plans": "Advanced Redaction: Deal Team, Enterprise",
+     "quote": "Permanently black out sensitive information — names, financials, dates — anywhere in your data room before you share it.",
+     "url": "https://www.peony.ink/pricing",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "Drag-and-drop bulk upload; Auto-indexing",
+     "plans": "Bulk upload: Business, Data Room, Deal Team, Enterprise. Auto-indexing: Data Room, Deal Team, Enterprise",
+     "quote": "Automatically number and organize uploaded documents into a structured index for easy navigation.",
+     "url": "https://www.peony.ink/pricing",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "yes",
+     "value": "Screenshot protection; Screenshield",
+     "plans": "Screenshot protection: Business, Data Room, Deal Team, Enterprise. Screenshield: Data Room, Deal Team, Enterprise",
+     "quote": "Prevent viewers from taking screenshots of your documents. A visible overlay deters screen capture.",
+     "url": "https://www.peony.ink/pricing",
+     "method": "curl"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "Download prevention: Business, Data Room, Deal Team, Enterprise",
+     "quote": "Completely disable file downloads so documents can only be viewed inside the secure viewer.",
+     "url": "https://www.peony.ink/pricing",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "not_stated"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "United States (AWS us-east-1 region); custom data residency (e.g. EU server)",
+     "plans": "Custom data residency (e.g. EU server): Enterprise",
+     "quote": "Peony processes data in the United States (AWS us-east-1 region), with Vercel, Cloudflare, and Stripe as the other published sub-processors.",
+     "url": "https://www.peony.ink/features/security",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "7 days",
+     "plans": "Data Room",
+     "quote": "Start 7-day free trial",
+     "url": "https://www.peony.ink/pricing",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "Priority support; 'aims to reply within 12 hours, around the clock'; dedicated account manager",
+     "plans": "Priority support: Deal Team, Enterprise",
+     "quote": "Dedicated support queue with faster response times and direct access to senior support engineers.",
+     "url": "https://www.peony.ink/pricing",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "API; native MCP connection (Enterprise); custom integrations",
+     "plans": "'Each admin unlocks Redaction, Advanced Q&A, API, archive downloads, and integrations' is said of Deal Team; Enterprise adds a native MCP connection",
+     "quote": "Automate data room creation, user management, and document uploads, or call the API from your own agent built on Claude or ChatGPT.",
+     "url": "https://www.peony.ink/pricing",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "",
+     "plans": "Custom logo and background: Business, Data Room, Deal Team, Enterprise. Custom domain & branding: Data Room, Deal Team, Enterprise. Per data room domain & branding: Deal Team, Enterprise",
+     "quote": "Share documents from your own custom domain (e.g., docs.yourcompany.com), with full custom branding — logo, colors, and theme — across the viewer and link pages.",
+     "url": "https://www.peony.ink/pricing",
+     "method": "curl"
+    }
+   }
+  },
+  "Pitchroom": {
+   "id": "pitchroom",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.pitchroom.net/platform/data-room",
+    "https://www.pitchroom.net/pricing",
+    "https://www.pitchroom.net/faq",
+    "https://www.pitchroom.net/platform/security",
+    "https://www.pitchroom.net/support"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "not_stated"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "data rooms are part of the Startup plan and above",
+     "quote": "Every room keeps a record of what happened: who opened it, which files they viewed, and when.",
+     "url": "https://www.pitchroom.net/platform/data-room",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "not_stated"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AI investor search; AI assisted outreach",
+     "plans": "'AI investor search' on the Startup card; 'AI assisted outreach' on the Scaleup card",
+     "quote": "The AI scores and drafts. You decide who to contact.",
+     "url": "https://www.pitchroom.net/pricing",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "not_stated"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Keep documents view-only, or allow downloads when you choose to.",
+     "url": "https://www.pitchroom.net/platform/data-room",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "not_stated"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "EU: Scaleway in Amsterdam, DigitalOcean in Frankfurt",
+     "plans": "",
+     "quote": "The platform runs on Scaleway in Amsterdam and DigitalOcean in Frankfurt.",
+     "url": "https://www.pitchroom.net/platform/security",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "no",
+     "value": "",
+     "plans": "",
+     "quote": "No trial needed. The Free plan gives full access to core features with no time limit, so you can upgrade whenever your raise demands it.",
+     "url": "https://www.pitchroom.net/faq",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "Email; contact form; help center",
+     "plans": "",
+     "quote": "Send us an email directly at hi@pitchroom.net",
+     "url": "https://www.pitchroom.net/support",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "MCP server, REST API, webhooks",
+     "plans": "Agent-mode add-on to any paid plan",
+     "quote": "Agent-mode is a developer add-on that connects your own AI agents and workflows to Pitchroom through an MCP server, REST API, and webhooks.",
+     "url": "https://www.pitchroom.net/faq",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "",
+     "plans": "'Custom Domain' is on the Scaleup card; data rooms from Startup",
+     "quote": "Add your logo and accent colour, and serve the room on your own custom domain so it feels like part of your company, not a third-party tool.",
+     "url": "https://www.pitchroom.net/platform/data-room",
+     "method": "curl"
+    }
+   }
+  },
+  "Pitchwise": {
+   "id": "pitchwise",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.pitchwise.se",
+    "https://www.pitchwise.se/pricing",
+    "https://www.pitchwise.se/data-rooms",
+    "https://www.pitchwise.se/secure-file-sharing"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "not_stated"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "'Audit logs' is on the Teams plan card",
+     "quote": "A complete, exportable record of everything that happened in your room.",
+     "url": "https://www.pitchwise.se/data-rooms",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "not_stated"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "not_stated"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "drag and drop; bulk upload; index numbering not stated",
+     "plans": "pricing comparison: 'Bulk uploads' on Pro and Teams",
+     "quote": "Drag and drop documents into folders, bulk upload entire packages, or import from Google Drive, OneDrive, and Dropbox.",
+     "url": "https://www.pitchwise.se/data-rooms",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "'Disable downloads' is on the Starter card",
+     "quote": "Gate by email, block domains, disable downloads and set expiry dates.",
+     "url": "https://www.pitchwise.se",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "not_stated"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "",
+     "plans": "button on the Starter, Pro and Teams cards",
+     "quote": "Start Free Trial",
+     "url": "https://www.pitchwise.se/pricing",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "Priority support",
+     "plans": "Teams",
+     "quote": "Priority supporty",
+     "url": "https://www.pitchwise.se/pricing",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "import from Google Drive, OneDrive, Dropbox",
+     "plans": "pricing comparison: 'Upload from Cloud' from Starter",
+     "quote": "Bulk upload entire packages or import from Google Drive, OneDrive, Dropbox.",
+     "url": "https://www.pitchwise.se/data-rooms",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "",
+     "plans": "'Custom branding' on the Pro card; 'Full custom branding' on the Teams card",
+     "quote": "Custom URL slug, logo, and colours.",
+     "url": "https://www.pitchwise.se/data-rooms",
+     "method": "curl"
+    }
+   }
+  },
+  "Plox": {
+   "id": "plox",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.tryplox.com/pricing",
+    "https://www.tryplox.com/data-rooms",
+    "https://www.tryplox.com/docs/faq",
+    "https://www.tryplox.com/docs/security-overview",
+    "https://www.tryplox.com/developers",
+    "https://www.tryplox.com/integrations",
+    "https://www.tryplox.com/docs/plox-ai",
+    "https://www.tryplox.com/",
+    "https://www.tryplox.com/document-control",
+    "https://www.tryplox.com/one-click-nda"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "Data Rooms plan",
+     "quote": "Yes. The Data Rooms plan includes a Q&A module, so parties can raise and track questions inside the room during due diligence without resorting to scattered email threads.",
+     "url": "https://www.tryplox.com/data-rooms",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "a Plox data room adds file-level permissions, dynamic watermarking, verified-email and NDA gating, and a full audit trail of every view.",
+     "url": "https://www.tryplox.com/data-rooms",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "not_stated"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "Plox AI (pitch deck metrics dashboard and summaries); Ploxie AI answers viewers' questions",
+     "plans": "",
+     "quote": "Plox AI is built directly into your data rooms to transform static pitch decks into actionable insights.",
+     "url": "https://www.tryplox.com/docs/plox-ai",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "bulk upload; 'file indexing' listed separately on the Data Rooms plan",
+     "plans": "Folders & bulk upload: Team and Data Rooms; 'Q&A module + file indexing': Data Rooms",
+     "quote": "1 data room with folders & bulk upload",
+     "url": "https://www.tryplox.com/pricing",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "yes",
+     "value": "mobile screenshots blocked; desktop screenshots carry the watermark",
+     "plans": "Team and above (listed under Team: 'Everything in Pro, plus')",
+     "quote": "Dynamic watermarking + screenshot protection",
+     "url": "https://www.tryplox.com/pricing",
+     "method": "curl"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "Pro and above",
+     "quote": "Require email & disable downloads",
+     "url": "https://www.tryplox.com/pricing",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "not_stated"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "14 days",
+     "plans": "",
+     "quote": "Every plan starts with a 14-day free trial.",
+     "url": "https://www.tryplox.com/pricing",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "email; pricing table lists Support as Email (Pro), Priority (Team), Priority + onboarding (Data Rooms)",
+     "plans": "Pro: Email; Team: Priority; Data Rooms: Priority + onboarding",
+     "quote": "Email our support team at rohan@tryplox.com",
+     "url": "https://www.tryplox.com/docs/faq",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "REST API (OAuth 2.0); integrations page lists Google Drive, Dropbox and Slack as Available",
+     "plans": "",
+     "quote": "A REST API for documents, data rooms, and view-tracking — secured with OAuth 2.0.",
+     "url": "https://www.tryplox.com/developers",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "",
+     "plans": "Pro and above; 'Custom domain for data rooms' listed under the Data Rooms plan",
+     "quote": "Custom branding & custom domain",
+     "url": "https://www.tryplox.com/pricing",
+     "method": "curl"
+    }
+   }
+  },
+  "Rounds": {
+   "id": "rounds",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://rounds.vc/",
+    "https://rounds.vc/compare/docsend-alternatives",
+    "https://rounds.vc/guides/pitch-deck-tracking-tools",
+    "https://rounds.vc/support",
+    "https://rounds.vc/skill.md",
+    "https://rounds.vc/privacy",
+    "https://rounds.vc/terms"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "not_stated"
+    },
+    "P02_audit_log": {
+     "state": "not_stated"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "not_stated"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AI deck score, investor matching and drafted outreach emails",
+     "plans": "",
+     "quote": "Your deck, profile and investor threads are sent to an AI model (Anthropic's Claude) to score your deck, match investors and draft your emails.",
+     "url": "https://rounds.vc/privacy",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "not_stated"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "not_stated"
+    },
+    "P11_certifications": {
+     "state": "not_stated"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "7 days",
+     "plans": "",
+     "quote": "Outreach starts when you pick a plan, and the first 7 days are free.",
+     "url": "https://rounds.vc/",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "email (contact@rounds.vc); a person answers within one working day",
+     "plans": "",
+     "quote": "A person answers within one working day.",
+     "url": "https://rounds.vc/support",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "MCP server (https://rounds.vc/mcp), ChatGPT plugin, Gmail and Outlook mailbox connection",
+     "plans": "",
+     "quote": "You can run your raise from ChatGPT, Claude, Grok or any app that speaks MCP.",
+     "url": "https://rounds.vc/support",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "SecureDocs": {
+   "id": "securedocs",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.onit.com/products/clm/securedocs/",
+    "https://www.onit.com/products/clm/securedocs/free-trial/"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Audit trail reporting, activity alerts, dashboards, and Q&A provide the visibility you need to gauge buyer or investor interest.",
+     "url": "https://www.onit.com/products/clm/securedocs/",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Granular user permissions, watermarking, customizable NDAs, and an exportable activity log make it easy to manage sensitive information confidently.",
+     "url": "https://www.onit.com/products/clm/securedocs/",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "SAML 2.0",
+     "plans": "",
+     "quote": "Single Sign-On (SSO) using the SAML 2.0 standard enables easy password management and eliminates the need to remember multiple logins.",
+     "url": "https://www.onit.com/products/clm/securedocs/",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "text message code or authentication application (help desk section)",
+     "plans": "",
+     "quote": "Multi-factor authentication keeps your secure data room safe and your confidential documents private by protecting against threats.",
+     "url": "https://www.onit.com/products/clm/securedocs/",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Click ‘Send’ and the document will be routed to the appropriate parties for signature.",
+     "url": "https://www.onit.com/products/clm/securedocs/",
+     "method": "curl"
+    },
+    "P06_ai_features": {
+     "state": "not_stated"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "drag-and-drop upload of folders; automatic index numbering not stated",
+     "plans": "",
+     "quote": "Documents and folders can be uploaded by drag and drop.",
+     "url": "https://www.onit.com/products/clm/securedocs/",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Downloading documents requires that you have download permission.",
+     "url": "https://www.onit.com/products/clm/securedocs/",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "SOC 2, Type 2 audit",
+     "plans": "",
+     "quote": "With a successful SOC 2 ®, Type 2 audit, SecureDocs adheres to one of the most stringent, industry-accepted auditing standards for service companies.",
+     "url": "https://www.onit.com/products/clm/securedocs/",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "United States, Ireland, Germany (choice of U.S. or Europe)",
+     "plans": "",
+     "quote": "SecureDocs utilizes AWS data centers that are physically located in the United States, Ireland, and Germany, giving you the choice to have your data hosted in the U.S. or Europe.",
+     "url": "https://www.onit.com/products/clm/securedocs/",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "14 days",
+     "plans": "",
+     "quote": "Get started today with a 14-day free trial and see how simple secure file sharing can be.",
+     "url": "https://www.onit.com/products/clm/securedocs/",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7 support; phone 866.700.7975 and email listed in the help desk section",
+     "plans": "",
+     "quote": "Flat-fee pricing starts at $250/month and includes unlimited users, unlimited documents, and 24/7 support.",
+     "url": "https://www.onit.com/products/clm/securedocs/",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "not_stated"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "ShareFile": {
+   "id": "sharefile",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://www.sharefile.com/plans",
+    "https://www.sharefile.com/plans/sharefile-virtual-data-room",
+    "https://www.sharefile.com/buy/virtual-data-room-plan/plan-details",
+    "https://www.sharefile.com/product-feature/regulatory-compliance-support",
+    "https://www.sharefile.com/try/virtual-data-room-plan/email-address",
+    "https://www.sharefile.com/built-secure-and-compliant"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "Virtual Data Room plan",
+     "quote": "Manage questions, responses, requests and clarifications inside the data room so every discussion stays connected to the right document folders.",
+     "url": "https://www.sharefile.com/plans/sharefile-virtual-data-room",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "ShareFile VDR maintains a record of document activity, including views, downloads and other interactions so teams can reference what happened during a transaction.",
+     "url": "https://www.sharefile.com/plans/sharefile-virtual-data-room",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "Active Directory SSO",
+     "plans": "all plans including Virtual Data Room",
+     "quote": "Integrate ShareFile with Active Directory to enable single sign-on (SSO) for users with AD credentials.",
+     "url": "https://www.sharefile.com/plans",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "",
+     "plans": "all plans including Virtual Data Room",
+     "quote": "Supports various two-factor and two-step authentication methods including forms and token-based authentication as well as SMS, voice and backup codes.",
+     "url": "https://www.sharefile.com/plans",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "yes",
+     "value": "",
+     "plans": "Premium, Enterprise and Virtual Data Room",
+     "quote": "Send up to 100,000 documents for e-signature per month, applied at the account level.",
+     "url": "https://www.sharefile.com/plans",
+     "method": "curl"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AI Document Assistant; AI file renaming, request list generation, secure share recommendations",
+     "plans": "Premium, Enterprise and Virtual Data Room",
+     "quote": "Use AI to summarize, extract key details, and answer questions about your documents—saving time and improving productivity.",
+     "url": "https://www.sharefile.com/plans",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "not_stated"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "all plans including Virtual Data Room",
+     "quote": "Administrators can prevent users from downloading, editing, copying, or distributing documents with account wide controls.",
+     "url": "https://www.sharefile.com/plans",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "SOC 2 Type II, ISO 27001, ISO 27701",
+     "plans": "",
+     "quote": "ShareFile software also maintains a disaster recovery plan, with SOC 2 Type II and ISO 27001 reports available in the ShareFile Trust Center",
+     "url": "https://www.sharefile.com/product-feature/regulatory-compliance-support",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "AWS: United States, Canada, Germany, Ireland",
+     "plans": "",
+     "quote": "Hosting runs on AWS in the United States, Canada, Germany and Ireland.",
+     "url": "https://www.sharefile.com/product-feature/regulatory-compliance-support",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "7 days",
+     "plans": "",
+     "quote": "You're Minutes Away from Your ShareFile 7 Day Free Trial!",
+     "url": "https://www.sharefile.com/try/virtual-data-room-plan/email-address",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "Dedicated Support (Customer Care team); sales phone 1.800.441.3453 and live chat",
+     "plans": "all plans including Virtual Data Room",
+     "quote": "Speak with dedicated onboarding specialists on our Customer Care team for help with setup and support.",
+     "url": "https://www.sharefile.com/plans",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "Developer API; Outlook and Google Workspace plug-ins; connectors for SharePoint Online, OneDrive, Dropbox, Box, Google Drive",
+     "plans": "all plans including Virtual Data Room",
+     "quote": "Integrate with other services and build tools and applications on top of ShareFile.",
+     "url": "https://www.sharefile.com/plans",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "",
+     "plans": "all plans including Virtual Data Room",
+     "quote": "Customize ShareFile to match your brand by using your brand logo and colors.",
+     "url": "https://www.sharefile.com/plans",
+     "method": "curl"
+    }
+   }
+  },
+  "ShareVault": {
+   "id": "sharevault",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://sharevault.com/pricing/",
+    "https://sharevault.com/security/",
+    "https://sharevault.com/integrations/"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "Pro and Enterprise; 'Q & A Workflow' (forwarding questions to experts) on Enterprise only",
+     "quote": "Q & A Module – Users can ask easily questions and get answers from your team",
+     "url": "https://sharevault.com/pricing/",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "Express, Pro and Enterprise",
+     "quote": "Comprehensive Activity Logging – Record all user activity for 100% auditability",
+     "url": "https://sharevault.com/pricing/",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "Okta, Microsoft Entra and others named on the integrations page",
+     "plans": "Enterprise; 'Optional' on Pro; not on Express",
+     "quote": "Your internal users can securely login to ShareVault with no password thanks to SSO integration with your enterprise identity management solution",
+     "url": "https://sharevault.com/integrations/",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "",
+     "plans": "Express, Pro and Enterprise",
+     "quote": "Two Factor Authentication – For streamlined bank-grade user authentication",
+     "url": "https://sharevault.com/pricing/",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "yes",
+     "value": "through the DocuSign connector (an integration, not a built-in signature tool)",
+     "plans": "'Connector for DocuSign®': Enterprise; 'Optional' on Pro; not on Express",
+     "quote": "implementing eSignature workflows with the DocuSign connector",
+     "url": "https://sharevault.com/integrations/",
+     "method": "curl"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AI Redaction",
+     "plans": "Enterprise only",
+     "quote": "AI Redaction – Automatically detect & redact PII or PHI to sanitize documents, saving hours of manual work.",
+     "url": "https://sharevault.com/pricing/",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "",
+     "plans": "Pro and Enterprise; AI Redaction on Enterprise only",
+     "quote": "Redaction – Permanently scrub sensitive content using targeted manual selection or automated term search.",
+     "url": "https://sharevault.com/pricing/",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "Index Auto-Numbering; Drag-and-Drop Upload of multiple files and folders",
+     "plans": "Express, Pro and Enterprise",
+     "quote": "Index Auto-Numbering – Automates the numbering of your hierarchical index",
+     "url": "https://sharevault.com/pricing/",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "yes",
+     "value": "",
+     "plans": "Pro and Enterprise",
+     "quote": "Screen Capture Blocking – Prevents screenshots, screen recording & screen sharing",
+     "url": "https://sharevault.com/pricing/",
+     "method": "curl"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "Express, Pro and Enterprise",
+     "quote": "Disable Print, Save & Copy – Prevent unauthorized sharing of content",
+     "url": "https://sharevault.com/pricing/",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "not_stated",
+     "related_quote": "ShareVault complies with top security standards such as ISO/IEC 27001:2013",
+     "url": "https://sharevault.com/security/"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "US, EU or APAC",
+     "plans": "Express, Pro and Enterprise",
+     "quote": "Data Residency – Choose US, EU or APAC hosting to meet regional compliance.",
+     "url": "https://sharevault.com/pricing/",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Free trial available to evaluate the platform and its benefits before committing.",
+     "url": "https://sharevault.com/pricing/",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7/365 support",
+     "plans": "24/7/365 Support on Express, Pro and Enterprise; Priority Support from Pro",
+     "quote": "Get connected to our dedicated 24/7 support team.",
+     "url": "https://sharevault.com/pricing/",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "connectors for SharePoint, OneDrive, Google Drive, Box, Dropbox, DocuSign; RESTful API",
+     "plans": "connectors: Enterprise, 'Optional' on Pro; RESTful API: 'Optional' on Enterprise only",
+     "quote": "Integration with Box, Dropbox, Google Drive, OneDrive, SharePoint or DocuSign",
+     "url": "https://sharevault.com/pricing/",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "",
+     "plans": "Express, Pro and Enterprise",
+     "quote": "Custom Branding – Branded login page, custom subdomain and logo",
+     "url": "https://sharevault.com/pricing/",
+     "method": "curl"
+    }
+   }
+  },
+  "SmartRoom": {
+   "id": "smartroom",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://smartroom.com/products/smartroom-virtual-data-room/",
+    "https://smartroom.com/",
+    "https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/",
+    "https://smartroom.com/products/smartroom-virtual-data-room/virtual-data-room/",
+    "https://smartroom.com/ai-powered-tools/",
+    "https://smartroom.com/qa-tool/"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "SmartRoom’s highly customizable Q&A software allows you to centralize your entire Q&A workflow within the security of the data room.",
+     "url": "https://smartroom.com/qa-tool/",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Customize, schedule, and drill down reports to monitor & analyze all data room activity.",
+     "url": "https://smartroom.com/products/smartroom-virtual-data-room/",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "not_stated"
+    },
+    "P05_esignature": {
+     "state": "yes",
+     "value": "through the DocuSign integration",
+     "plans": "",
+     "quote": "Send and save NDA’s and electronic contract signatures directly within SmartRoom.",
+     "url": "https://smartroom.com/products/smartroom-virtual-data-room/",
+     "method": "curl"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "SmartSearch (questions across the room), SmartSummary, document comparison, auto-answer Q&A drafts, MCP connector",
+     "plans": "",
+     "quote": "Open a file and SmartSummary gives you an instant summary, then lets you keep asking questions about that document.",
+     "url": "https://smartroom.com/ai-powered-tools/",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Automatically apply redactions to keywords and various data patterns within documents.",
+     "url": "https://smartroom.com/products/smartroom-virtual-data-room/",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "zip upload; automatic index numbering not stated",
+     "plans": "",
+     "quote": "Zip large data volumes into a single folder for faster upload speeds",
+     "url": "https://smartroom.com/products/smartroom-virtual-data-room/",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Restrict view, print, save, and modify rights for any user down to the document level.",
+     "url": "https://smartroom.com/products/smartroom-virtual-data-room/",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "not_stated"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "not_stated"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7/365 in-house support by phone; dedicated project manager",
+     "plans": "",
+     "quote": "Not only will any user have access to 24/7/365 in-house support, you’ll be assigned a dedicated project manager",
+     "url": "https://smartroom.com/products/smartroom-virtual-data-room/",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "open API; Salesforce, Intapp DealCloud, Office365 user import, Box import, DocuSign, Office Online, MCP connector",
+     "plans": "",
+     "quote": "SmartRoom's API connects other applications to the room, so the systems your team already runs on can work with it too.",
+     "url": "https://smartroom.com/ai-powered-tools/",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "not_stated"
+    }
+   }
+  },
+  "Virtual Vaults": {
+   "id": "virtual-vaults",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://virtualvaults.com/pricing",
+    "https://virtualvaults.com/resources/security",
+    "https://virtualvaults.com/platform/our-platform",
+    "https://cdn.prod.website-files.com/6a43ab10fefd48e76e9325a8/6b16a105a5b12efae4ae9ae9_VV_Pricing_EN_EUR.pdf",
+    "https://support.virtualvaults.com/hc/en-us/articles/4410756395282-Setting-up-Buy-side-permissions",
+    "https://support.virtualvaults.com/hc/en-us/articles/360020565332-Documents-Audit-Legend"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "In the Data Room, your team gets the visibility and control it needs to manage documents, buyer access, Q&A, and engagement in one secure environment.",
+     "url": "https://virtualvaults.com/platform/our-platform",
+     "method": "curl"
+    },
+    "P02_audit_log": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "A record of every action and change, down to the document and user.",
+     "url": "https://virtualvaults.com/pricing",
+     "method": "curl"
+    },
+    "P03_sso": {
+     "state": "yes",
+     "value": "",
+     "plans": "available on request",
+     "quote": "Logging in with your company account (single sign-on) is available on request.",
+     "url": "https://virtualvaults.com/resources/security",
+     "method": "curl"
+    },
+    "P04_two_factor": {
+     "state": "yes",
+     "value": "second login step such as a code from an authenticator app",
+     "plans": "",
+     "quote": "Every user can protect their account with a second login step, and Admins can require it at every login for their project.",
+     "url": "https://virtualvaults.com/resources/security",
+     "method": "curl"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "AI Document Assistant, AI Semantic Search, AI Duplicate Question Detection, AI Translation, AI Redaction Assistant, AI IRL importer, MCP access",
+     "plans": "",
+     "quote": "Ask a document a question or get a summary, with answers drawn from its content.",
+     "url": "https://virtualvaults.com/pricing",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "yes",
+     "value": "",
+     "plans": "described under Workspaces",
+     "quote": "Redact and edit files in the platform and use AI to summarize or translate them into 25+ languages.",
+     "url": "https://virtualvaults.com/platform/our-platform",
+     "method": "curl"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "mass upload; automatic index numbering not stated",
+     "plans": "",
+     "quote": "Import many documents into the Data Room at once.",
+     "url": "https://virtualvaults.com/pricing",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Set access per document to view online only, a watermarked PDF, or the original file.",
+     "url": "https://virtualvaults.com/pricing",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "ISO/IEC 27001:2022 (certified since 2015, audited by Kiwa)",
+     "plans": "",
+     "quote": "Virtual Vaults is ISO/IEC 27001:2022 certified and audited by Kiwa.",
+     "url": "https://virtualvaults.com/resources/security",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "yes",
+     "value": "European Union (Netherlands and Ireland), Germany, Switzerland or United Kingdom; Microsoft Azure",
+     "plans": "",
+     "quote": "You choose the region for each project: the European Union, Germany, Switzerland, or the United Kingdom.",
+     "url": "https://virtualvaults.com/resources/security",
+     "method": "curl"
+    },
+    "P13_free_trial": {
+     "state": "yes",
+     "value": "60 days",
+     "plans": "",
+     "quote": "Start with 60 days free, no credit card required.",
+     "url": "https://virtualvaults.com/pricing",
+     "method": "curl"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "24/7 support by phone and email; Help Center",
+     "plans": "",
+     "quote": "A tailored onboarding session for every project, then support by phone, email and our Help Center.",
+     "url": "https://virtualvaults.com/pricing",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "Virtual Vaults API, MCP access, Microsoft 365 integration",
+     "plans": "",
+     "quote": "Virtual Vaults offers integrations and API options to support key workflow connections, helping the platform fit into the way your team already works.",
+     "url": "https://virtualvaults.com/platform/our-platform",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Add your own logo and company color to the Data Room.",
+     "url": "https://virtualvaults.com/pricing",
+     "method": "curl"
+    }
+   }
+  },
+  "Visible": {
+   "id": "visible",
+   "read_date": "2026-12-09",
+   "pages_read": [
+    "https://visible.vc/pricing/",
+    "https://visible.vc/product/data-rooms/",
+    "https://visible.vc/product/pitch-decks/",
+    "https://visible.vc/security/",
+    "https://visible.vc/integrations/",
+    "https://help.visible.vc/en/articles/9823172-how-to-disable-data-room-downloads",
+    "https://help.visible.vc/en/articles/17155231-using-drag-and-drop-to-move-or-add-files-and-folders-in-your-data-room",
+    "https://help.visible.vc/en/articles/14659597-how-to-download-a-data-room-index",
+    "https://help.visible.vc/en/articles/17780309-using-data-room-mcp-tools-to-manage-your-data-room-from-an-ai-client",
+    "https://help.visible.vc/en/articles/9761914-how-to-view-your-data-room-analytics"
+   ],
+   "profile": {
+    "P01_qa_workflow": {
+     "state": "not_stated"
+    },
+    "P02_audit_log": {
+     "state": "not_stated"
+    },
+    "P03_sso": {
+     "state": "not_stated"
+    },
+    "P04_two_factor": {
+     "state": "not_stated"
+    },
+    "P05_esignature": {
+     "state": "not_stated"
+    },
+    "P06_ai_features": {
+     "state": "yes",
+     "value": "MCP Server; AI Inbox",
+     "plans": "pricing table 'AI Features': AI Inbox on all plans; MCP Server on Base, Core and Growth",
+     "quote": "Connect an AI client such as Claude to Visible over MCP to create and organize Data Room folders, upload and download files, and keep your fundraising room tidy without switching apps.",
+     "url": "https://help.visible.vc/en/articles/17780309-using-data-room-mcp-tools-to-manage-your-data-room-from-an-ai-client",
+     "method": "curl"
+    },
+    "P07_redaction": {
+     "state": "not_stated"
+    },
+    "P08_bulk_upload_index": {
+     "state": "yes",
+     "value": "folder upload by drag and drop; automatic index numbering not stated",
+     "plans": "",
+     "quote": "When you upload a folder, its full structure comes with it, including all of its subfolders",
+     "url": "https://help.visible.vc/en/articles/17155231-using-drag-and-drop-to-move-or-add-files-and-folders-in-your-data-room",
+     "method": "curl"
+    },
+    "P09_screenshot_protection": {
+     "state": "not_stated"
+    },
+    "P10_view_only": {
+     "state": "yes",
+     "value": "",
+     "plans": "",
+     "quote": "Toggle enable data room downloads to the off position to prevent viewers from downloading your data room content.",
+     "url": "https://help.visible.vc/en/articles/9823172-how-to-disable-data-room-downloads",
+     "method": "curl"
+    },
+    "P11_certifications": {
+     "state": "yes",
+     "value": "SOC 2 Type II",
+     "plans": "",
+     "quote": "Visible undergoes an independent SOC 2 Type II audit annually.",
+     "url": "https://visible.vc/security/",
+     "method": "curl"
+    },
+    "P12_data_residency": {
+     "state": "not_stated"
+    },
+    "P13_free_trial": {
+     "state": "not_stated"
+    },
+    "P14_support": {
+     "state": "yes",
+     "value": "Support Chat and knowledge base; onboarding/support calls; dedicated customer support manager; email support@visible.vc",
+     "plans": "pricing table: Support Chat and Knowledge Base on all plans; Onboarding/Support Calls on Core and Growth; Dedicated CS on Growth",
+     "quote": "Receive additional service with a dedicated customer support manager",
+     "url": "https://visible.vc/pricing/",
+     "method": "curl"
+    },
+    "P15_api_integrations": {
+     "state": "yes",
+     "value": "Google Sheets, QuickBooks, Google Analytics, HubSpot, Stripe, Xero, Salesforce, Mercury, Mixpanel, ProfitWell, ChartMogul, Slack, Zapier, Visible API",
+     "plans": "pricing table 'Integrations (including Zapier + API)': none on Starter, one on Base, three on Core, five on Growth",
+     "quote": "Visible integrates with the applications you're already using to run your business.",
+     "url": "https://visible.vc/integrations/",
+     "method": "curl"
+    },
+    "P16_custom_branding": {
+     "state": "yes",
+     "value": "row 'Branding and Cover Photos' under 'Data Rooms Features'",
+     "plans": "Base, Core and Growth; not on Starter",
+     "quote": "Branding and Cover Photos",
+     "url": "https://visible.vc/pricing/",
+     "method": "curl"
+    }
+   }
+  }
+ }
+}

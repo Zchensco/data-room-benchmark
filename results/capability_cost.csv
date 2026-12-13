@@ -1,0 +1,403 @@
+product,item,plans_counted,scenarios_covered,scenarios,median_total_usd,plan_note,reading
+Ansarada,P01_qa_workflow,all,17,37,11748.00,,
+Ansarada,P02_audit_log,all,17,37,11748.00,,
+Ansarada,P03_sso,all,17,37,11748.00,,
+Ansarada,P04_two_factor,all,17,37,11748.00,,
+Ansarada,P06_ai_features,all,17,37,11748.00,,
+Ansarada,P07_redaction,all,17,37,11748.00,,
+Ansarada,P08_bulk_upload_index,all,17,37,11748.00,,
+Ansarada,P10_view_only,all,17,37,11748.00,,
+Ansarada,P11_certifications,all,17,37,11748.00,,
+Ansarada,P12_data_residency,all,17,37,11748.00,,
+Ansarada,P13_free_trial,all,17,37,11748.00,,
+Ansarada,P14_support,all,17,37,11748.00,,
+Ansarada,P15_api_integrations,all,17,37,11748.00,,
+Brainloop,P01_qa_workflow,all,0,37,,,
+Brainloop,P02_audit_log,all,0,37,,,
+Brainloop,P04_two_factor,all,0,37,,,
+Brainloop,P08_bulk_upload_index,all,0,37,,,
+Brainloop,P11_certifications,all,0,37,,,
+Brainloop,P12_data_residency,all,0,37,,,
+Brainloop,P13_free_trial,all,0,37,,,
+Brainloop,P14_support,all,0,37,,,
+Brainloop,P15_api_integrations,all,0,37,,,
+CapLinked,P01_qa_workflow,all,5,37,798.00,,
+CapLinked,P02_audit_log,all,5,37,798.00,,
+CapLinked,P03_sso,Enterprise,0,37,,Enterprise Plan,Enterprise only
+CapLinked,P04_two_factor,all,5,37,798.00,,
+CapLinked,P05_esignature,all,5,37,798.00,,
+CapLinked,P07_redaction,Enterprise,0,37,,Enterprise Plan,Enterprise only
+CapLinked,P08_bulk_upload_index,all,5,37,798.00,,
+CapLinked,P10_view_only,all,5,37,798.00,,
+CapLinked,P13_free_trial,Team,5,37,798.00,Team Plan,the trial is of the Team plan
+CapLinked,P14_support,all,5,37,798.00,Team Plan: unlimited support and training. Enterprise Plan: 24/7 priority support,support is stated for both plans
+CapLinked,P15_api_integrations,all,5,37,798.00,Custom API integrations: Enterprise users,the listed integrations are not tied to a plan; only custom API integrations are Enterprise
+CapLinked,P16_custom_branding,all,5,37,798.00,,
+Carta,P02_audit_log,all,0,37,,,
+Carta,P04_two_factor,all,0,37,,,
+Carta,P08_bulk_upload_index,all,0,37,,,
+Carta,P11_certifications,all,0,37,,,
+Carta,P12_data_residency,all,0,37,,,
+Carta,P14_support,all,0,37,,,
+Clinked,P01_qa_workflow,all,23,37,4314.00,,
+Clinked,P02_audit_log,all,23,37,4314.00,,
+Clinked,P03_sso,all,23,37,4314.00,The Virtual Data Room plan card on the pricing page lists 'SSO & SLA Options'.,the one plan read lists it
+Clinked,P04_two_factor,all,23,37,4314.00,,
+Clinked,P05_esignature,all,23,37,4314.00,,
+Clinked,P07_redaction,all,23,37,4314.00,,
+Clinked,P08_bulk_upload_index,all,23,37,4314.00,,
+Clinked,P10_view_only,all,23,37,4314.00,,
+Clinked,P11_certifications,all,23,37,4314.00,,
+Clinked,P12_data_residency,all,23,37,4314.00,,
+Clinked,P13_free_trial,all,23,37,4314.00,,
+Clinked,P15_api_integrations,all,23,37,4314.00,,
+Clinked,P16_custom_branding,all,23,37,4314.00,,
+Datasite,P01_qa_workflow,all,0,37,,,
+Datasite,P03_sso,all,0,37,,,
+Datasite,P04_two_factor,all,0,37,,,
+Datasite,P06_ai_features,all,0,37,,,
+Datasite,P07_redaction,all,0,37,,,
+Datasite,P08_bulk_upload_index,all,0,37,,,
+Datasite,P11_certifications,all,0,37,,,
+Datasite,P12_data_residency,all,0,37,,,
+Datasite,P13_free_trial,all,0,37,,,
+Datasite,P14_support,all,0,37,,,
+Datasite,P15_api_integrations,all,0,37,,,
+DealRoom,P01_qa_workflow,all,0,37,,,
+DealRoom,P02_audit_log,all,0,37,,,
+DealRoom,P03_sso,all,0,37,,,
+DealRoom,P04_two_factor,all,0,37,,,
+DealRoom,P06_ai_features,all,0,37,,The pricing page lists 'DealRoom AI for Diligence' and 'AI-powered document analysis & organization' as an add on.,
+DealRoom,P08_bulk_upload_index,all,0,37,,,
+DealRoom,P10_view_only,all,0,37,,,
+DealRoom,P11_certifications,all,0,37,,,
+DealRoom,P12_data_residency,all,0,37,,,
+DealRoom,P15_api_integrations,all,0,37,,API: available on request,
+DFIN,P01_qa_workflow,all,0,37,,,
+DFIN,P02_audit_log,all,0,37,,,
+DFIN,P03_sso,all,0,37,,,
+DFIN,P04_two_factor,all,0,37,,,
+DFIN,P06_ai_features,all,0,37,,,
+DFIN,P07_redaction,all,0,37,,,
+DFIN,P10_view_only,all,0,37,,,
+DFIN,P11_certifications,all,0,37,,,
+DFIN,P14_support,all,0,37,,,
+DFIN,P15_api_integrations,all,0,37,,,
+Digify,P01_qa_workflow,all,37,37,1650.00,,
+Digify,P02_audit_log,all,37,37,1650.00,all paid plans,every plan read is a paid plan
+Digify,P03_sso,all,37,37,1650.00,,
+Digify,P04_two_factor,all,37,37,1650.00,,
+Digify,P08_bulk_upload_index,all,37,37,1650.00,,
+Digify,P09_screenshot_protection,all,37,37,1650.00,,
+Digify,P10_view_only,all,37,37,1650.00,,
+Digify,P11_certifications,all,37,37,1650.00,,
+Digify,P12_data_residency,all,37,37,1650.00,,
+Digify,P13_free_trial,all,37,37,1650.00,,
+Digify,P14_support,all,37,37,1650.00,,
+Digify,P15_api_integrations,all,37,37,1650.00,,
+Digify,P16_custom_branding,all,37,37,1650.00,,
+Diligent,P02_audit_log,all,0,37,,,
+Diligent,P11_certifications,all,0,37,,,
+Diligent,P15_api_integrations,all,0,37,,,
+Dillien,P01_qa_workflow,all,0,37,,,
+Dillien,P02_audit_log,all,0,37,,,
+Dillien,P04_two_factor,all,0,37,,,
+Dillien,P06_ai_features,all,0,37,,,
+Dillien,P08_bulk_upload_index,all,0,37,,,
+Dillien,P10_view_only,all,0,37,,,
+Dillien,P11_certifications,all,0,37,,,
+Dillien,P12_data_residency,all,0,37,,,
+Dillien,P13_free_trial,all,0,37,,,
+Dillien,P14_support,all,0,37,,,
+Dillien,P15_api_integrations,all,0,37,,,
+DocSend,P01_qa_workflow,all,0,37,,Advanced Data Room customers,
+DocSend,P02_audit_log,all,0,37,,Advanced Data Rooms,
+DocSend,P03_sso,all,0,37,,"Enterprise plan or add-on, contact Sales for availability",
+DocSend,P05_esignature,all,0,37,,,
+DocSend,P06_ai_features,all,0,37,,,
+DocSend,P08_bulk_upload_index,all,0,37,,Advanced Data Rooms,
+DocSend,P09_screenshot_protection,all,0,37,,Advanced and Advanced Data Rooms plans,
+DocSend,P10_view_only,all,0,37,,"Standard, Advanced, Advanced Data Rooms",
+DocSend,P13_free_trial,all,0,37,,,
+DocSend,P15_api_integrations,all,0,37,,,
+DocSend,P16_custom_branding,all,0,37,,"Standard, Advanced, Advanced Data Rooms, and Enterprise",
+Drooms,P01_qa_workflow,all,0,37,,"Business, Enterprise",
+Drooms,P02_audit_log,all,0,37,,"Professional, Business, Enterprise",
+Drooms,P03_sso,all,0,37,,Paid add-on on Business and Enterprise; not included on Starter and Professional,
+Drooms,P04_two_factor,all,0,37,,"Business, Enterprise",
+Drooms,P06_ai_features,all,0,37,,"Professional, Business, Enterprise",
+Drooms,P07_redaction,all,0,37,,Starter and Professional limited to 20 pages; Business and Enterprise included,
+Drooms,P08_bulk_upload_index,all,0,37,,all plans,
+Drooms,P10_view_only,all,0,37,,all plans,
+Drooms,P11_certifications,all,0,37,,,
+Drooms,P12_data_residency,all,0,37,,,
+Drooms,P14_support,all,0,37,,all plans,
+Drooms,P16_custom_branding,all,0,37,,Branding on all plans; 'Branding +' is a paid add-on on Business and Enterprise,
+EthosData,P01_qa_workflow,all,0,37,,,
+EthosData,P02_audit_log,all,0,37,,,
+EthosData,P03_sso,all,0,37,,Enterprise,
+EthosData,P04_two_factor,all,0,37,,,
+EthosData,P05_esignature,all,0,37,,Core and above,
+EthosData,P06_ai_features,all,0,37,,AI-powered redaction from Core; AI chat with documents from Premier,
+EthosData,P07_redaction,all,0,37,,Core and above,
+EthosData,P08_bulk_upload_index,all,0,37,,,
+EthosData,P09_screenshot_protection,all,0,37,,,
+EthosData,P10_view_only,all,0,37,,,
+EthosData,P13_free_trial,all,0,37,,,
+EthosData,P14_support,all,0,37,,,
+EthosData,P15_api_integrations,all,0,37,,Enterprise,
+Firmex,P01_qa_workflow,all,0,37,,,
+Firmex,P02_audit_log,all,0,37,,,
+Firmex,P03_sso,all,0,37,,,
+Firmex,P04_two_factor,all,0,37,,,
+Firmex,P07_redaction,all,0,37,,,
+Firmex,P08_bulk_upload_index,all,0,37,,,
+Firmex,P10_view_only,all,0,37,,,
+Firmex,P11_certifications,all,0,37,,,
+Firmex,P12_data_residency,all,0,37,,,
+Firmex,P13_free_trial,all,0,37,,,
+Firmex,P14_support,all,0,37,,,
+Firmex,P16_custom_branding,all,0,37,,,
+FirmRoom,P02_audit_log,all,23,37,8085.00,,
+FirmRoom,P04_two_factor,all,23,37,8085.00,,
+FirmRoom,P06_ai_features,all,23,37,8085.00,,
+FirmRoom,P07_redaction,all,23,37,8085.00,,
+FirmRoom,P08_bulk_upload_index,all,23,37,8085.00,,
+FirmRoom,P10_view_only,all,23,37,8085.00,,
+FirmRoom,P11_certifications,all,23,37,8085.00,,
+FirmRoom,P13_free_trial,all,23,37,8085.00,,
+FirmRoom,P14_support,all,23,37,8085.00,,
+FirmRoom,P15_api_integrations,all,23,37,8085.00,,
+FORDATA,P01_qa_workflow,BUSINESS; ENTERPRISE (PRO),0,37,,"pricing page lists 'Q&A module for investors communication with investors' under BUSINESS; the LITE cart lists 'Q&A module' as an extra feature at € 60,00 a month",included from BUSINESS; on LITE it is a paid extra
+FORDATA,P02_audit_log,all,23,37,12641.01,,
+FORDATA,P03_sso,all,23,37,12641.01,available as part of a premium package,the note names no plan
+FORDATA,P04_two_factor,BUSINESS; ENTERPRISE (PRO),0,37,,"pricing page lists '2FA via app, email, or SMS (add-on)' under BUSINESS",listed under BUSINESS; read as included there
+FORDATA,P06_ai_features,,0,37,,"pricing page lists 'AI-powered redaction (add-on)' and 'AI document translation: side-by-side view, 59 languages (add-on)' under BUSINESS",every form is listed as an add-on
+FORDATA,P07_redaction,BUSINESS; ENTERPRISE (PRO),0,37,,pricing page lists 'Basic redaction tool' and 'AI-powered redaction (add-on)' under BUSINESS,the basic redaction tool is listed under BUSINESS
+FORDATA,P08_bulk_upload_index,all,23,37,12641.01,listed under 'Key LITE features',a LITE feature
+FORDATA,P09_screenshot_protection,all,23,37,12641.01,listed under 'Key LITE features',a LITE feature
+FORDATA,P10_view_only,all,23,37,12641.01,listed under 'Key LITE features',a LITE feature
+FORDATA,P11_certifications,all,23,37,12641.01,,
+FORDATA,P12_data_residency,all,23,37,12641.01,,
+FORDATA,P13_free_trial,all,23,37,12641.01,,
+FORDATA,P14_support,all,23,37,12641.01,pricing page: LITE 'Technical support for users'; BUSINESS and ENTERPRISE (PRO) 'Dedicated 24/7 support',support is stated for every plan
+FORDATA,P16_custom_branding,BUSINESS; ENTERPRISE (PRO),0,37,,"LITE cart: extra feature at € 30,00 a month; pricing page lists 'Full system customization' and 'Dedicated VDR name & link' under BUSINESS",included from BUSINESS; on LITE it is a paid extra
+iDeals,P01_qa_workflow,all,0,37,,pricing page: 'Core plan includes: ... Standard Q&A management'; the comparison table shows 'Customizable Q&A workflows' with Advanced on two plans,
+iDeals,P02_audit_log,all,0,37,,,
+iDeals,P03_sso,all,0,37,,,
+iDeals,P04_two_factor,all,0,37,,,
+iDeals,P05_esignature,all,0,37,,pricing page: 'Core plan includes: ... eSignature',
+iDeals,P06_ai_features,all,0,37,,,
+iDeals,P07_redaction,all,0,37,,pricing page: 'Core plan includes: ... AI-powered redaction',
+iDeals,P08_bulk_upload_index,all,0,37,,,
+iDeals,P09_screenshot_protection,all,0,37,,,
+iDeals,P12_data_residency,all,0,37,,,
+iDeals,P13_free_trial,all,0,37,,,
+iDeals,P14_support,all,0,37,,"pricing table: Core '24/7 email, chat & phone'; Premier and Enterprise 'Premier: 24/7 email, chat & phone'",
+iDeals,P15_api_integrations,all,0,37,,pricing table: 'API integration add-on Upon request Upon request',
+iDeals,P16_custom_branding,all,0,37,,"pricing table cells read 'Standard Advanced Full' across Core, Premier, Enterprise",
+Imprima,P01_qa_workflow,all,0,37,,,
+Imprima,P02_audit_log,all,0,37,,,
+Imprima,P03_sso,all,0,37,,,
+Imprima,P04_two_factor,all,0,37,,,
+Imprima,P06_ai_features,all,0,37,,,
+Imprima,P07_redaction,all,0,37,,,
+Imprima,P08_bulk_upload_index,all,0,37,,,
+Imprima,P11_certifications,all,0,37,,,
+Imprima,P12_data_residency,all,0,37,,,
+Imprima,P13_free_trial,all,0,37,,,
+Imprima,P14_support,all,0,37,,,
+Imprima,P15_api_integrations,all,0,37,,,
+Imprima,P16_custom_branding,all,0,37,,,
+Intralinks,P01_qa_workflow,all,0,37,,,
+Intralinks,P02_audit_log,all,0,37,,,
+Intralinks,P03_sso,all,0,37,,,
+Intralinks,P04_two_factor,all,0,37,,,
+Intralinks,P06_ai_features,all,0,37,,,
+Intralinks,P07_redaction,all,0,37,,,
+Intralinks,P11_certifications,all,0,37,,,
+Intralinks,P12_data_residency,all,0,37,,,
+Intralinks,P14_support,all,0,37,,,
+Intralinks,P15_api_integrations,all,0,37,,,
+Locklizard,P02_audit_log,all,0,37,,the PDF tracking page ties tracking of opens and prints to Safeguard Enterprise,
+Locklizard,P09_screenshot_protection,all,0,37,,,
+Locklizard,P10_view_only,all,0,37,,,
+Locklizard,P13_free_trial,all,0,37,,,
+Locklizard,P14_support,all,0,37,,,
+Locklizard,P15_api_integrations,all,0,37,,product add-ons,
+Locklizard,P16_custom_branding,all,0,37,,product add-on ('Viewer own branding' on the purchase page); the Enterprise page says 'additional fee',
+Mage,P08_bulk_upload_index,all,5,37,0.00,,
+Mage,P10_view_only,all,5,37,0.00,,
+Mage,P11_certifications,all,5,37,0.00,,
+Mage,P15_api_integrations,all,5,37,0.00,,
+Onehub,P02_audit_log,all,23,37,2250.00,"Audit Trails is listed under Advanced, Data Room Edition and Enterprise Edition on the pricing page, not under Standard",both plans read are named
+Onehub,P04_two_factor,all,23,37,2250.00,"Enforce Two-Factor Authentication is listed under Advanced, Data Room Edition and Enterprise Edition on the pricing page",both plans read are named
+Onehub,P05_esignature,all,23,37,2250.00,"DocuSign Integration is listed under Advanced, Data Room Edition and Enterprise Edition on the pricing page",both plans read are named
+Onehub,P08_bulk_upload_index,all,23,37,2250.00,Automatic Indexing is listed under Data Room Edition and Enterprise Edition on the pricing page,both plans read are named
+Onehub,P10_view_only,all,23,37,2250.00,,
+Onehub,P13_free_trial,Data Room Edition,23,37,2250.00,"shown under Standard, Advanced and Data Room Edition","the trial is shown for Data Room Edition, not Enterprise Edition"
+Onehub,P14_support,all,23,37,2250.00,,
+Onehub,P15_api_integrations,all,23,37,2250.00,,
+Onehub,P16_custom_branding,all,23,37,2250.00,"Custom Branding on every plan; Custom Domain & White Label: Not available on Standard, $100 per month add-on on Advanced, No additional cost on Data Room Edition and Enterprise Edition",custom branding is on every plan
+ONLYOFFICE,P02_audit_log,all,0,37,,,
+ONLYOFFICE,P03_sso,all,0,37,,,
+ONLYOFFICE,P04_two_factor,all,0,37,,,
+ONLYOFFICE,P06_ai_features,all,0,37,,,
+ONLYOFFICE,P08_bulk_upload_index,all,0,37,,,
+ONLYOFFICE,P10_view_only,all,0,37,,,
+ONLYOFFICE,P14_support,all,0,37,,Email support and the response time are marked for Business and above in the page script; Community support on every plan,
+ONLYOFFICE,P15_api_integrations,all,0,37,,,
+ONLYOFFICE,P16_custom_branding,all,0,37,,'Your branding & custom domain' is in the Business plan list in the page script,
+ONYX,P01_qa_workflow,all,3,37,50.00,,
+ONYX,P02_audit_log,all,3,37,50.00,,
+ONYX,P08_bulk_upload_index,all,3,37,50.00,,
+ONYX,P10_view_only,all,3,37,50.00,,
+ONYX,P14_support,all,3,37,50.00,Priority support is listed for Scale,support is stated for every plan; priority support is Scale
+ONYX,P16_custom_branding,all,3,37,50.00,,
+Orangedox,P02_audit_log,all,5,37,190.00,,
+Orangedox,P03_sso,all,5,37,190.00,,
+Orangedox,P05_esignature,Teams,5,37,390.00,'Document Signing' is listed on the Teams plan card,Teams only
+Orangedox,P10_view_only,all,5,37,190.00,,
+Orangedox,P11_certifications,all,5,37,190.00,,
+Orangedox,P13_free_trial,all,5,37,190.00,,
+Orangedox,P14_support,all,5,37,190.00,Email support on any plan; 'Onboarding Support' on the Business and Teams cards; dedicated support rep for Teams plan customers,email support on any plan
+Orangedox,P15_api_integrations,all,5,37,190.00,,
+Orangedox,P16_custom_branding,Business; Teams,5,37,190.00,'Custom Branding' on the Business and Teams cards (Starter card: 'No Custom Branding'); 'Multiple Branded Viewers' on Teams,not on Starter
+PandaDoc,P02_audit_log,Business; Enterprise,12,37,390.00,Rooms: Business and Enterprise,Business and Enterprise
+PandaDoc,P03_sso,Enterprise,0,37,,Enterprise plan; Business plan: available as a paid add-on ($20/month or $240/year per seat),Enterprise; on Business it is a paid add-on
+PandaDoc,P04_two_factor,all,12,37,390.00,"App authentication: all plans. SMS authentication: Starter, Business, and Enterprise plans",app authentication is on all plans
+PandaDoc,P05_esignature,all,12,37,390.00,,
+PandaDoc,P06_ai_features,Starter; Business; Enterprise,12,37,390.00,"Starter, Business, and Enterprise",not on Free eSign
+PandaDoc,P11_certifications,all,12,37,390.00,,
+PandaDoc,P12_data_residency,all,12,37,390.00,,
+PandaDoc,P13_free_trial,all,12,37,390.00,,
+PandaDoc,P14_support,all,12,37,390.00,,
+PandaDoc,P15_api_integrations,all,12,37,390.00,"plan comparison lists API, Webhooks, Zapier and CRM integrations by plan",the note names no plan
+PandaDoc,P16_custom_branding,Business; Enterprise,12,37,390.00,Rooms: Business and Enterprise; Branding settings: Business and Enterprise plans,Business and Enterprise
+Papermark,P01_qa_workflow,all,37,37,1074.00,,
+Papermark,P02_audit_log,all,37,37,1074.00,,
+Papermark,P03_sso,Data Rooms Unlimited; Data Rooms Custom,0,37,,pricing comparison: 'Single Sign-On (SSO)' marked Enterprise,marked Enterprise: only the plans sold by quote
+Papermark,P04_two_factor,all,37,37,1074.00,,
+Papermark,P06_ai_features,all,37,37,1074.00,,
+Papermark,P07_redaction,Data Rooms Premium; Data Rooms Unlimited; Data Rooms Custom,37,37,4794.00,AI redaction is included on Data Rooms Premium,from Data Rooms Premium
+Papermark,P08_bulk_upload_index,all,37,37,1074.00,,
+Papermark,P09_screenshot_protection,Business; Data Rooms; Data Rooms Plus; Data Rooms Premium; Data Rooms Unlimited; Data Rooms Custom,37,37,1074.00,listed on the Business plan card,from Business
+Papermark,P10_view_only,all,37,37,1074.00,,
+Papermark,P11_certifications,all,37,37,1074.00,,
+Papermark,P12_data_residency,all,37,37,1074.00,'Choose your preferred hosting region via Enterprise plan',a hosting region is stated for every plan; choosing one is Enterprise
+Papermark,P13_free_trial,Data Rooms,37,37,1074.00,button on the Data Rooms plan card,the trial is of the Data Rooms plan
+Papermark,P14_support,all,37,37,1074.00,'24/7 Email support' is on the Data Rooms plan card,email support is stated for every plan
+Papermark,P15_api_integrations,Business; Data Rooms; Data Rooms Plus; Data Rooms Premium; Data Rooms Unlimited; Data Rooms Custom,37,37,1074.00,"'Webhooks' and 'MCP, API, CLI' are on the Business plan card",from Business
+Papermark,P16_custom_branding,Pro; Business; Data Rooms; Data Rooms Plus; Data Rooms Premium; Data Rooms Unlimited; Data Rooms Custom,37,37,1074.00,'Custom branding' on Pro; 'Custom domain for documents' on Business; 'Custom domain for data rooms' and 'Data Room branding' on Data Rooms; 'Full white-labeling' marked Enterprise,custom branding from Pro
+Peony,P01_qa_workflow,Data Room; Deal Team; Enterprise,37,37,900.00,"Basic Q&A: Data Room, Deal Team, Enterprise. Advanced Q&A module: Deal Team, Enterprise",basic Q&A from Data Room
+Peony,P02_audit_log,Data Room; Deal Team; Enterprise,37,37,900.00,"pricing comparison: 'Audit trail' included on Data Room, Deal Team, Enterprise",from Data Room
+Peony,P03_sso,Enterprise,0,37,,Enterprise,Enterprise only
+Peony,P04_two_factor,all,37,37,900.00,,
+Peony,P05_esignature,all,37,37,900.00,"pricing comparison: eSignature 3/month on Free, Unlimited on Business, Data Room, Deal Team, Enterprise","on every plan, three a month on Free"
+Peony,P06_ai_features,Business; Data Room; Deal Team; Enterprise,37,37,900.00,"AI document Q&A: Business, Data Room, Deal Team, Enterprise. AI room generation: Data Room, Deal Team, Enterprise",AI document Q&A from Business
+Peony,P07_redaction,Deal Team; Enterprise,37,37,2136.00,"Advanced Redaction: Deal Team, Enterprise",from Deal Team
+Peony,P08_bulk_upload_index,Business; Data Room; Deal Team; Enterprise,37,37,900.00,"Bulk upload: Business, Data Room, Deal Team, Enterprise. Auto-indexing: Data Room, Deal Team, Enterprise",bulk upload from Business
+Peony,P09_screenshot_protection,Business; Data Room; Deal Team; Enterprise,37,37,900.00,"Screenshot protection: Business, Data Room, Deal Team, Enterprise. Screenshield: Data Room, Deal Team, Enterprise",screenshot protection from Business
+Peony,P10_view_only,Business; Data Room; Deal Team; Enterprise,37,37,900.00,"Download prevention: Business, Data Room, Deal Team, Enterprise",from Business
+Peony,P12_data_residency,all,37,37,900.00,Custom data residency (e.g. EU server): Enterprise,a hosting region is stated for every plan; choosing one is Enterprise
+Peony,P13_free_trial,Data Room,37,37,900.00,Data Room,the trial is of the Data Room plan
+Peony,P14_support,all,37,37,900.00,"Priority support: Deal Team, Enterprise",support is stated for every plan; priority support is from Deal Team
+Peony,P15_api_integrations,Deal Team; Enterprise,37,37,2136.00,"'Each admin unlocks Redaction, Advanced Q&A, API, archive downloads, and integrations' is said of Deal Team; Enterprise adds a native MCP connection",API and integrations from Deal Team
+Peony,P16_custom_branding,Business; Data Room; Deal Team; Enterprise,37,37,900.00,"Custom logo and background: Business, Data Room, Deal Team, Enterprise. Custom domain & branding: Data Room, Deal Team, Enterprise. Per data room domain & branding: Deal Team, Enterprise",custom logo from Business
+Pitchroom,P02_audit_log,Startup; Scaleup,4,37,54.23,data rooms are part of the Startup plan and above,from Startup
+Pitchroom,P06_ai_features,Startup; Scaleup,4,37,54.23,'AI investor search' on the Startup card; 'AI assisted outreach' on the Scaleup card,from Startup
+Pitchroom,P10_view_only,all,4,37,27.11,,
+Pitchroom,P12_data_residency,all,4,37,27.11,,
+Pitchroom,P14_support,all,4,37,27.11,,
+Pitchroom,P15_api_integrations,,0,37,,Agent-mode add-on to any paid plan,a paid add-on
+Pitchroom,P16_custom_branding,Scaleup,4,37,216.92,'Custom Domain' is on the Scaleup card; data rooms from Startup,the custom domain is on Scaleup; no other form is stated
+Pitchwise,P02_audit_log,Teams,13,37,207.00,'Audit logs' is on the Teams plan card,Teams only
+Pitchwise,P08_bulk_upload_index,Pro; Teams,13,37,207.00,pricing comparison: 'Bulk uploads' on Pro and Teams,Pro and Teams
+Pitchwise,P10_view_only,Starter; Pro; Teams,13,37,207.00,'Disable downloads' is on the Starter card,from Starter
+Pitchwise,P13_free_trial,Starter; Pro; Teams,13,37,207.00,"button on the Starter, Pro and Teams cards",a trial of each paid plan
+Pitchwise,P14_support,Teams,13,37,207.00,Teams,"the only form stated is priority support, on Teams"
+Pitchwise,P15_api_integrations,Starter; Pro; Teams,13,37,207.00,pricing comparison: 'Upload from Cloud' from Starter,from Starter
+Pitchwise,P16_custom_branding,Pro; Teams,13,37,207.00,'Custom branding' on the Pro card; 'Full custom branding' on the Teams card,from Pro
+Plox,P01_qa_workflow,Data Rooms,37,37,1194.00,Data Rooms plan,Data Rooms only
+Plox,P02_audit_log,all,37,37,1194.00,,
+Plox,P06_ai_features,all,37,37,1194.00,,
+Plox,P08_bulk_upload_index,Team; Data Rooms,37,37,1194.00,Folders & bulk upload: Team and Data Rooms; 'Q&A module + file indexing': Data Rooms,bulk upload from Team
+Plox,P09_screenshot_protection,Team; Data Rooms,37,37,1194.00,"Team and above (listed under Team: 'Everything in Pro, plus')",from Team
+Plox,P10_view_only,all,37,37,1194.00,Pro and above,"from Pro, the lowest plan read"
+Plox,P13_free_trial,all,37,37,1194.00,,
+Plox,P14_support,all,37,37,1194.00,Pro: Email; Team: Priority; Data Rooms: Priority + onboarding,support is stated for every plan
+Plox,P15_api_integrations,all,37,37,1194.00,,
+Plox,P16_custom_branding,all,37,37,1194.00,Pro and above; 'Custom domain for data rooms' listed under the Data Rooms plan,"from Pro, the lowest plan read"
+Rounds,P06_ai_features,all,6,37,598.00,,
+Rounds,P13_free_trial,all,6,37,598.00,,
+Rounds,P14_support,all,6,37,598.00,,
+Rounds,P15_api_integrations,all,6,37,598.00,,
+SecureDocs,P01_qa_workflow,all,0,37,,,
+SecureDocs,P02_audit_log,all,0,37,,,
+SecureDocs,P03_sso,all,0,37,,,
+SecureDocs,P04_two_factor,all,0,37,,,
+SecureDocs,P05_esignature,all,0,37,,,
+SecureDocs,P08_bulk_upload_index,all,0,37,,,
+SecureDocs,P10_view_only,all,0,37,,,
+SecureDocs,P11_certifications,all,0,37,,,
+SecureDocs,P12_data_residency,all,0,37,,,
+SecureDocs,P13_free_trial,all,0,37,,,
+SecureDocs,P14_support,all,0,37,,,
+ShareFile,P01_qa_workflow,all,23,37,4620.00,Virtual Data Room plan,the one plan read is named
+ShareFile,P02_audit_log,all,23,37,4620.00,,
+ShareFile,P03_sso,all,23,37,4620.00,all plans including Virtual Data Room,the one plan read is named
+ShareFile,P04_two_factor,all,23,37,4620.00,all plans including Virtual Data Room,the one plan read is named
+ShareFile,P05_esignature,all,23,37,4620.00,"Premium, Enterprise and Virtual Data Room",the one plan read is named
+ShareFile,P06_ai_features,all,23,37,4620.00,"Premium, Enterprise and Virtual Data Room",the one plan read is named
+ShareFile,P10_view_only,all,23,37,4620.00,all plans including Virtual Data Room,the one plan read is named
+ShareFile,P11_certifications,all,23,37,4620.00,,
+ShareFile,P12_data_residency,all,23,37,4620.00,,
+ShareFile,P13_free_trial,all,23,37,4620.00,,
+ShareFile,P14_support,all,23,37,4620.00,all plans including Virtual Data Room,the one plan read is named
+ShareFile,P15_api_integrations,all,23,37,4620.00,all plans including Virtual Data Room,the one plan read is named
+ShareFile,P16_custom_branding,all,23,37,4620.00,all plans including Virtual Data Room,the one plan read is named
+ShareVault,P01_qa_workflow,all,0,37,,Pro and Enterprise; 'Q & A Workflow' (forwarding questions to experts) on Enterprise only,
+ShareVault,P02_audit_log,all,0,37,,"Express, Pro and Enterprise",
+ShareVault,P03_sso,all,0,37,,Enterprise; 'Optional' on Pro; not on Express,
+ShareVault,P04_two_factor,all,0,37,,"Express, Pro and Enterprise",
+ShareVault,P05_esignature,all,0,37,,'Connector for DocuSign®': Enterprise; 'Optional' on Pro; not on Express,
+ShareVault,P06_ai_features,all,0,37,,Enterprise only,
+ShareVault,P07_redaction,all,0,37,,Pro and Enterprise; AI Redaction on Enterprise only,
+ShareVault,P08_bulk_upload_index,all,0,37,,"Express, Pro and Enterprise",
+ShareVault,P09_screenshot_protection,all,0,37,,Pro and Enterprise,
+ShareVault,P10_view_only,all,0,37,,"Express, Pro and Enterprise",
+ShareVault,P12_data_residency,all,0,37,,"Express, Pro and Enterprise",
+ShareVault,P13_free_trial,all,0,37,,,
+ShareVault,P14_support,all,0,37,,"24/7/365 Support on Express, Pro and Enterprise; Priority Support from Pro",
+ShareVault,P15_api_integrations,all,0,37,,"connectors: Enterprise, 'Optional' on Pro; RESTful API: 'Optional' on Enterprise only",
+ShareVault,P16_custom_branding,all,0,37,,"Express, Pro and Enterprise",
+SmartRoom,P01_qa_workflow,all,0,37,,,
+SmartRoom,P02_audit_log,all,0,37,,,
+SmartRoom,P05_esignature,all,0,37,,,
+SmartRoom,P06_ai_features,all,0,37,,,
+SmartRoom,P07_redaction,all,0,37,,,
+SmartRoom,P08_bulk_upload_index,all,0,37,,,
+SmartRoom,P10_view_only,all,0,37,,,
+SmartRoom,P14_support,all,0,37,,,
+SmartRoom,P15_api_integrations,all,0,37,,,
+Virtual Vaults,P01_qa_workflow,all,23,37,3429.51,,
+Virtual Vaults,P02_audit_log,all,23,37,3429.51,,
+Virtual Vaults,P03_sso,all,23,37,3429.51,available on request,the note names no plan
+Virtual Vaults,P04_two_factor,all,23,37,3429.51,,
+Virtual Vaults,P06_ai_features,all,23,37,3429.51,,
+Virtual Vaults,P07_redaction,all,23,37,3429.51,described under Workspaces,the note names no plan
+Virtual Vaults,P08_bulk_upload_index,all,23,37,3429.51,,
+Virtual Vaults,P10_view_only,all,23,37,3429.51,,
+Virtual Vaults,P11_certifications,all,23,37,3429.51,,
+Virtual Vaults,P12_data_residency,all,23,37,3429.51,,
+Virtual Vaults,P13_free_trial,all,23,37,3429.51,,
+Virtual Vaults,P14_support,all,23,37,3429.51,,
+Virtual Vaults,P15_api_integrations,all,23,37,3429.51,,
+Virtual Vaults,P16_custom_branding,all,23,37,3429.51,,
+Visible,P06_ai_features,all,37,37,1494.00,"pricing table 'AI Features': AI Inbox on all plans; MCP Server on Base, Core and Growth",AI Inbox is on all plans
+Visible,P08_bulk_upload_index,all,37,37,1494.00,,
+Visible,P10_view_only,all,37,37,1494.00,,
+Visible,P11_certifications,all,37,37,1494.00,,
+Visible,P14_support,all,37,37,1494.00,pricing table: Support Chat and Knowledge Base on all plans; Onboarding/Support Calls on Core and Growth; Dedicated CS on Growth,support chat is on all plans
+Visible,P15_api_integrations,Base; Core; Growth,37,37,1494.00,"pricing table 'Integrations (including Zapier + API)': none on Starter, one on Base, three on Core, five on Growth",none on Starter
+Visible,P16_custom_branding,Base; Core; Growth,37,37,1494.00,"Base, Core and Growth; not on Starter",not on Starter

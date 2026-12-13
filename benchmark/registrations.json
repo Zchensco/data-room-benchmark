@@ -285,6 +285,10 @@
     {
      "at": "2026-12-11T00:42:28Z",
      "text": "The published copy of data/profile.json leaves out three working fields of each entry (snapshot, verified and note), in the same way as the published copy of data/vendors.json leaves out four working fields of each vendor (source_batch, notes, left_out_plans and overrides). Its hash is therefore not the hash recorded for data/profile.json under inputs_sha256, which is the hash of the working file. The hash of the published copy is c18527a96ec978e0eb562d2ccf8fc72a493aa0e759d365601708db11a877c18f, the hash of its archived copy listed under read_back. The note written when the registration was opened names only vendors.json. registered.py and registered.js read none of the fields left out."
+    },
+    {
+     "at": "2026-12-13T17:26:57Z",
+     "text": "Spec 3.3.0 of 14 December 2026 moved one product, HelpRange, out of scope under vendor_inclusion.provider_rule. The four registered methods were run once, on 12 December 2026, on the 40 products of spec 3.2.0, and are not computed again. Their result files are kept unchanged in benchmark/registered_runs/R1 and are served at the same addresses with the same hashes. The pages of the four methods are built from those files and say so. The rules of the registered methods are unchanged."
     }
    ]
   }

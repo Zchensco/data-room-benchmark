@@ -1,0 +1,2387 @@
+{
+ "spec_version": "3.3.0",
+ "read_date": "2026-12-09",
+ "rule": {
+  "purpose": "A capability page used to show each product's median total over all its plans, which can be a plan that does not include the item. This block prices the item where the vendor ties it to named plans.",
+  "plans_that_count": "For a product whose pages state the item, the plans that count are the plans with a published price that the product's plan note for that item names as including it at no extra charge. The reading of each note is recorded in data/capability_plans.json next to the note it was read from. When the note names no plan, every plan of the product counts. When an item has more than one form (for example bulk upload or automatic indexing, a custom logo or a custom domain), a plan counts if it includes any form the item counts. A paid add-on does not count, and a plan sold by quote has no total.",
+  "total": "Each scenario is priced by the main price rule over the plans that count only, with the scenario's own requirements unchanged. The page shows how many scenarios the product then covers and the median of those totals.",
+  "favouring_reading": "Where a note can be read two ways, the reading that lets more of the product's plans count is taken, for every product.",
+  "not_scored": "These figures change no coverage, no total and no position in the main order. Capability pages stay in the main order."
+ },
+ "scenarios": 37,
+ "items": {
+  "P01_qa_workflow": {
+   "Ansarada": {
+    "plans_counted": "all",
+    "covered": 17,
+    "median_total_usd": 11748.0
+   },
+   "Brainloop": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "CapLinked": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 798.0
+   },
+   "Clinked": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4314.0
+   },
+   "Datasite": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DealRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DFIN": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Digify": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1650.0
+   },
+   "Dillien": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DocSend": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Drooms": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "EthosData": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Firmex": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FORDATA": {
+    "plans_counted": [
+     "BUSINESS",
+     "ENTERPRISE (PRO)"
+    ],
+    "covered": 0,
+    "median_total_usd": null,
+    "note": "pricing page lists 'Q&A module for investors communication with investors' under BUSINESS; the LITE cart lists 'Q&A module' as an extra feature at € 60,00 a month",
+    "reading": "included from BUSINESS; on LITE it is a paid extra"
+   },
+   "iDeals": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Imprima": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Intralinks": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ONYX": {
+    "plans_counted": "all",
+    "covered": 3,
+    "median_total_usd": 50.0
+   },
+   "Papermark": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1074.0
+   },
+   "Peony": {
+    "plans_counted": [
+     "Data Room",
+     "Deal Team",
+     "Enterprise"
+    ],
+    "covered": 37,
+    "median_total_usd": 900.0,
+    "note": "Basic Q&A: Data Room, Deal Team, Enterprise. Advanced Q&A module: Deal Team, Enterprise",
+    "reading": "basic Q&A from Data Room"
+   },
+   "Plox": {
+    "plans_counted": [
+     "Data Rooms"
+    ],
+    "covered": 37,
+    "median_total_usd": 1194.0,
+    "note": "Data Rooms plan",
+    "reading": "Data Rooms only"
+   },
+   "SecureDocs": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ShareFile": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4620.0,
+    "note": "Virtual Data Room plan",
+    "reading": "the one plan read is named"
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "SmartRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Virtual Vaults": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 3429.51
+   }
+  },
+  "P02_audit_log": {
+   "Ansarada": {
+    "plans_counted": "all",
+    "covered": 17,
+    "median_total_usd": 11748.0
+   },
+   "Brainloop": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "CapLinked": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 798.0
+   },
+   "Carta": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Clinked": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4314.0
+   },
+   "DealRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DFIN": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Digify": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1650.0,
+    "note": "all paid plans",
+    "reading": "every plan read is a paid plan"
+   },
+   "Diligent": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Dillien": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DocSend": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Drooms": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "EthosData": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Firmex": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FirmRoom": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 8085.0
+   },
+   "FORDATA": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 12641.01
+   },
+   "iDeals": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Imprima": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Intralinks": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Locklizard": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Onehub": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 2250.0,
+    "note": "Audit Trails is listed under Advanced, Data Room Edition and Enterprise Edition on the pricing page, not under Standard",
+    "reading": "both plans read are named"
+   },
+   "ONLYOFFICE": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ONYX": {
+    "plans_counted": "all",
+    "covered": 3,
+    "median_total_usd": 50.0
+   },
+   "Orangedox": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 190.0
+   },
+   "PandaDoc": {
+    "plans_counted": [
+     "Business",
+     "Enterprise"
+    ],
+    "covered": 12,
+    "median_total_usd": 390.0,
+    "note": "Rooms: Business and Enterprise",
+    "reading": "Business and Enterprise"
+   },
+   "Papermark": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1074.0
+   },
+   "Peony": {
+    "plans_counted": [
+     "Data Room",
+     "Deal Team",
+     "Enterprise"
+    ],
+    "covered": 37,
+    "median_total_usd": 900.0,
+    "note": "pricing comparison: 'Audit trail' included on Data Room, Deal Team, Enterprise",
+    "reading": "from Data Room"
+   },
+   "Pitchroom": {
+    "plans_counted": [
+     "Startup",
+     "Scaleup"
+    ],
+    "covered": 4,
+    "median_total_usd": 54.23,
+    "note": "data rooms are part of the Startup plan and above",
+    "reading": "from Startup"
+   },
+   "Pitchwise": {
+    "plans_counted": [
+     "Teams"
+    ],
+    "covered": 13,
+    "median_total_usd": 207.0,
+    "note": "'Audit logs' is on the Teams plan card",
+    "reading": "Teams only"
+   },
+   "Plox": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1194.0
+   },
+   "SecureDocs": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ShareFile": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4620.0
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "SmartRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Virtual Vaults": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 3429.51
+   }
+  },
+  "P03_sso": {
+   "Ansarada": {
+    "plans_counted": "all",
+    "covered": 17,
+    "median_total_usd": 11748.0
+   },
+   "CapLinked": {
+    "plans_counted": [
+     "Enterprise"
+    ],
+    "covered": 0,
+    "median_total_usd": null,
+    "note": "Enterprise Plan",
+    "reading": "Enterprise only"
+   },
+   "Clinked": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4314.0,
+    "note": "The Virtual Data Room plan card on the pricing page lists 'SSO & SLA Options'.",
+    "reading": "the one plan read lists it"
+   },
+   "Datasite": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DealRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DFIN": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Digify": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1650.0
+   },
+   "DocSend": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Drooms": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "EthosData": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Firmex": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FORDATA": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 12641.01,
+    "note": "available as part of a premium package",
+    "reading": "the note names no plan"
+   },
+   "iDeals": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Imprima": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Intralinks": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ONLYOFFICE": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Orangedox": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 190.0
+   },
+   "PandaDoc": {
+    "plans_counted": [
+     "Enterprise"
+    ],
+    "covered": 0,
+    "median_total_usd": null,
+    "note": "Enterprise plan; Business plan: available as a paid add-on ($20/month or $240/year per seat)",
+    "reading": "Enterprise; on Business it is a paid add-on"
+   },
+   "Papermark": {
+    "plans_counted": [
+     "Data Rooms Unlimited",
+     "Data Rooms Custom"
+    ],
+    "covered": 0,
+    "median_total_usd": null,
+    "note": "pricing comparison: 'Single Sign-On (SSO)' marked Enterprise",
+    "reading": "marked Enterprise: only the plans sold by quote"
+   },
+   "Peony": {
+    "plans_counted": [
+     "Enterprise"
+    ],
+    "covered": 0,
+    "median_total_usd": null,
+    "note": "Enterprise",
+    "reading": "Enterprise only"
+   },
+   "SecureDocs": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ShareFile": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4620.0,
+    "note": "all plans including Virtual Data Room",
+    "reading": "the one plan read is named"
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Virtual Vaults": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 3429.51,
+    "note": "available on request",
+    "reading": "the note names no plan"
+   }
+  },
+  "P04_two_factor": {
+   "Ansarada": {
+    "plans_counted": "all",
+    "covered": 17,
+    "median_total_usd": 11748.0
+   },
+   "Brainloop": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "CapLinked": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 798.0
+   },
+   "Carta": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Clinked": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4314.0
+   },
+   "Datasite": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DealRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DFIN": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Digify": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1650.0
+   },
+   "Dillien": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Drooms": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "EthosData": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Firmex": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FirmRoom": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 8085.0
+   },
+   "FORDATA": {
+    "plans_counted": [
+     "BUSINESS",
+     "ENTERPRISE (PRO)"
+    ],
+    "covered": 0,
+    "median_total_usd": null,
+    "note": "pricing page lists '2FA via app, email, or SMS (add-on)' under BUSINESS",
+    "reading": "listed under BUSINESS; read as included there"
+   },
+   "iDeals": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Imprima": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Intralinks": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Onehub": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 2250.0,
+    "note": "Enforce Two-Factor Authentication is listed under Advanced, Data Room Edition and Enterprise Edition on the pricing page",
+    "reading": "both plans read are named"
+   },
+   "ONLYOFFICE": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "PandaDoc": {
+    "plans_counted": "all",
+    "covered": 12,
+    "median_total_usd": 390.0,
+    "note": "App authentication: all plans. SMS authentication: Starter, Business, and Enterprise plans",
+    "reading": "app authentication is on all plans"
+   },
+   "Papermark": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1074.0
+   },
+   "Peony": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 900.0
+   },
+   "SecureDocs": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ShareFile": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4620.0,
+    "note": "all plans including Virtual Data Room",
+    "reading": "the one plan read is named"
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Virtual Vaults": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 3429.51
+   }
+  },
+  "P05_esignature": {
+   "CapLinked": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 798.0
+   },
+   "Clinked": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4314.0
+   },
+   "DocSend": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "EthosData": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "iDeals": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Onehub": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 2250.0,
+    "note": "DocuSign Integration is listed under Advanced, Data Room Edition and Enterprise Edition on the pricing page",
+    "reading": "both plans read are named"
+   },
+   "Orangedox": {
+    "plans_counted": [
+     "Teams"
+    ],
+    "covered": 5,
+    "median_total_usd": 390.0,
+    "note": "'Document Signing' is listed on the Teams plan card",
+    "reading": "Teams only"
+   },
+   "PandaDoc": {
+    "plans_counted": "all",
+    "covered": 12,
+    "median_total_usd": 390.0
+   },
+   "Peony": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 900.0,
+    "note": "pricing comparison: eSignature 3/month on Free, Unlimited on Business, Data Room, Deal Team, Enterprise",
+    "reading": "on every plan, three a month on Free"
+   },
+   "SecureDocs": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ShareFile": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4620.0,
+    "note": "Premium, Enterprise and Virtual Data Room",
+    "reading": "the one plan read is named"
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "SmartRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   }
+  },
+  "P06_ai_features": {
+   "Ansarada": {
+    "plans_counted": "all",
+    "covered": 17,
+    "median_total_usd": 11748.0
+   },
+   "Datasite": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DealRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DFIN": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Dillien": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DocSend": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Drooms": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "EthosData": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FirmRoom": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 8085.0
+   },
+   "FORDATA": {
+    "plans_counted": [],
+    "covered": 0,
+    "median_total_usd": null,
+    "note": "pricing page lists 'AI-powered redaction (add-on)' and 'AI document translation: side-by-side view, 59 languages (add-on)' under BUSINESS",
+    "reading": "every form is listed as an add-on"
+   },
+   "iDeals": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Imprima": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Intralinks": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ONLYOFFICE": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "PandaDoc": {
+    "plans_counted": [
+     "Starter",
+     "Business",
+     "Enterprise"
+    ],
+    "covered": 12,
+    "median_total_usd": 390.0,
+    "note": "Starter, Business, and Enterprise",
+    "reading": "not on Free eSign"
+   },
+   "Papermark": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1074.0
+   },
+   "Peony": {
+    "plans_counted": [
+     "Business",
+     "Data Room",
+     "Deal Team",
+     "Enterprise"
+    ],
+    "covered": 37,
+    "median_total_usd": 900.0,
+    "note": "AI document Q&A: Business, Data Room, Deal Team, Enterprise. AI room generation: Data Room, Deal Team, Enterprise",
+    "reading": "AI document Q&A from Business"
+   },
+   "Pitchroom": {
+    "plans_counted": [
+     "Startup",
+     "Scaleup"
+    ],
+    "covered": 4,
+    "median_total_usd": 54.23,
+    "note": "'AI investor search' on the Startup card; 'AI assisted outreach' on the Scaleup card",
+    "reading": "from Startup"
+   },
+   "Plox": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1194.0
+   },
+   "Rounds": {
+    "plans_counted": "all",
+    "covered": 6,
+    "median_total_usd": 598.0
+   },
+   "ShareFile": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4620.0,
+    "note": "Premium, Enterprise and Virtual Data Room",
+    "reading": "the one plan read is named"
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "SmartRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Virtual Vaults": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 3429.51
+   },
+   "Visible": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1494.0,
+    "note": "pricing table 'AI Features': AI Inbox on all plans; MCP Server on Base, Core and Growth",
+    "reading": "AI Inbox is on all plans"
+   }
+  },
+  "P07_redaction": {
+   "Ansarada": {
+    "plans_counted": "all",
+    "covered": 17,
+    "median_total_usd": 11748.0
+   },
+   "CapLinked": {
+    "plans_counted": [
+     "Enterprise"
+    ],
+    "covered": 0,
+    "median_total_usd": null,
+    "note": "Enterprise Plan",
+    "reading": "Enterprise only"
+   },
+   "Clinked": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4314.0
+   },
+   "Datasite": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DFIN": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Drooms": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "EthosData": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Firmex": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FirmRoom": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 8085.0
+   },
+   "FORDATA": {
+    "plans_counted": [
+     "BUSINESS",
+     "ENTERPRISE (PRO)"
+    ],
+    "covered": 0,
+    "median_total_usd": null,
+    "note": "pricing page lists 'Basic redaction tool' and 'AI-powered redaction (add-on)' under BUSINESS",
+    "reading": "the basic redaction tool is listed under BUSINESS"
+   },
+   "iDeals": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Imprima": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Intralinks": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Papermark": {
+    "plans_counted": [
+     "Data Rooms Premium",
+     "Data Rooms Unlimited",
+     "Data Rooms Custom"
+    ],
+    "covered": 37,
+    "median_total_usd": 4794.0,
+    "note": "AI redaction is included on Data Rooms Premium",
+    "reading": "from Data Rooms Premium"
+   },
+   "Peony": {
+    "plans_counted": [
+     "Deal Team",
+     "Enterprise"
+    ],
+    "covered": 37,
+    "median_total_usd": 2136.0,
+    "note": "Advanced Redaction: Deal Team, Enterprise",
+    "reading": "from Deal Team"
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "SmartRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Virtual Vaults": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 3429.51,
+    "note": "described under Workspaces",
+    "reading": "the note names no plan"
+   }
+  },
+  "P08_bulk_upload_index": {
+   "Ansarada": {
+    "plans_counted": "all",
+    "covered": 17,
+    "median_total_usd": 11748.0
+   },
+   "Brainloop": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "CapLinked": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 798.0
+   },
+   "Carta": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Clinked": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4314.0
+   },
+   "Datasite": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DealRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Digify": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1650.0
+   },
+   "Dillien": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DocSend": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Drooms": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "EthosData": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Firmex": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FirmRoom": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 8085.0
+   },
+   "FORDATA": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 12641.01,
+    "note": "listed under 'Key LITE features'",
+    "reading": "a LITE feature"
+   },
+   "iDeals": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Imprima": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Mage": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 0.0
+   },
+   "Onehub": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 2250.0,
+    "note": "Automatic Indexing is listed under Data Room Edition and Enterprise Edition on the pricing page",
+    "reading": "both plans read are named"
+   },
+   "ONLYOFFICE": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ONYX": {
+    "plans_counted": "all",
+    "covered": 3,
+    "median_total_usd": 50.0
+   },
+   "Papermark": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1074.0
+   },
+   "Peony": {
+    "plans_counted": [
+     "Business",
+     "Data Room",
+     "Deal Team",
+     "Enterprise"
+    ],
+    "covered": 37,
+    "median_total_usd": 900.0,
+    "note": "Bulk upload: Business, Data Room, Deal Team, Enterprise. Auto-indexing: Data Room, Deal Team, Enterprise",
+    "reading": "bulk upload from Business"
+   },
+   "Pitchwise": {
+    "plans_counted": [
+     "Pro",
+     "Teams"
+    ],
+    "covered": 13,
+    "median_total_usd": 207.0,
+    "note": "pricing comparison: 'Bulk uploads' on Pro and Teams",
+    "reading": "Pro and Teams"
+   },
+   "Plox": {
+    "plans_counted": [
+     "Team",
+     "Data Rooms"
+    ],
+    "covered": 37,
+    "median_total_usd": 1194.0,
+    "note": "Folders & bulk upload: Team and Data Rooms; 'Q&A module + file indexing': Data Rooms",
+    "reading": "bulk upload from Team"
+   },
+   "SecureDocs": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "SmartRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Virtual Vaults": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 3429.51
+   },
+   "Visible": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1494.0
+   }
+  },
+  "P09_screenshot_protection": {
+   "Digify": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1650.0
+   },
+   "DocSend": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "EthosData": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FORDATA": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 12641.01,
+    "note": "listed under 'Key LITE features'",
+    "reading": "a LITE feature"
+   },
+   "iDeals": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Locklizard": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Papermark": {
+    "plans_counted": [
+     "Business",
+     "Data Rooms",
+     "Data Rooms Plus",
+     "Data Rooms Premium",
+     "Data Rooms Unlimited",
+     "Data Rooms Custom"
+    ],
+    "covered": 37,
+    "median_total_usd": 1074.0,
+    "note": "listed on the Business plan card",
+    "reading": "from Business"
+   },
+   "Peony": {
+    "plans_counted": [
+     "Business",
+     "Data Room",
+     "Deal Team",
+     "Enterprise"
+    ],
+    "covered": 37,
+    "median_total_usd": 900.0,
+    "note": "Screenshot protection: Business, Data Room, Deal Team, Enterprise. Screenshield: Data Room, Deal Team, Enterprise",
+    "reading": "screenshot protection from Business"
+   },
+   "Plox": {
+    "plans_counted": [
+     "Team",
+     "Data Rooms"
+    ],
+    "covered": 37,
+    "median_total_usd": 1194.0,
+    "note": "Team and above (listed under Team: 'Everything in Pro, plus')",
+    "reading": "from Team"
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   }
+  },
+  "P10_view_only": {
+   "Ansarada": {
+    "plans_counted": "all",
+    "covered": 17,
+    "median_total_usd": 11748.0
+   },
+   "CapLinked": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 798.0
+   },
+   "Clinked": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4314.0
+   },
+   "DealRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DFIN": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Digify": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1650.0
+   },
+   "Dillien": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DocSend": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Drooms": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "EthosData": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Firmex": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FirmRoom": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 8085.0
+   },
+   "FORDATA": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 12641.01,
+    "note": "listed under 'Key LITE features'",
+    "reading": "a LITE feature"
+   },
+   "Locklizard": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Mage": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 0.0
+   },
+   "Onehub": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 2250.0
+   },
+   "ONLYOFFICE": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ONYX": {
+    "plans_counted": "all",
+    "covered": 3,
+    "median_total_usd": 50.0
+   },
+   "Orangedox": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 190.0
+   },
+   "Papermark": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1074.0
+   },
+   "Peony": {
+    "plans_counted": [
+     "Business",
+     "Data Room",
+     "Deal Team",
+     "Enterprise"
+    ],
+    "covered": 37,
+    "median_total_usd": 900.0,
+    "note": "Download prevention: Business, Data Room, Deal Team, Enterprise",
+    "reading": "from Business"
+   },
+   "Pitchroom": {
+    "plans_counted": "all",
+    "covered": 4,
+    "median_total_usd": 27.11
+   },
+   "Pitchwise": {
+    "plans_counted": [
+     "Starter",
+     "Pro",
+     "Teams"
+    ],
+    "covered": 13,
+    "median_total_usd": 207.0,
+    "note": "'Disable downloads' is on the Starter card",
+    "reading": "from Starter"
+   },
+   "Plox": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1194.0,
+    "note": "Pro and above",
+    "reading": "from Pro, the lowest plan read"
+   },
+   "SecureDocs": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ShareFile": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4620.0,
+    "note": "all plans including Virtual Data Room",
+    "reading": "the one plan read is named"
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "SmartRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Virtual Vaults": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 3429.51
+   },
+   "Visible": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1494.0
+   }
+  },
+  "P11_certifications": {
+   "Ansarada": {
+    "plans_counted": "all",
+    "covered": 17,
+    "median_total_usd": 11748.0
+   },
+   "Brainloop": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Carta": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Clinked": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4314.0
+   },
+   "Datasite": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DealRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DFIN": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Digify": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1650.0
+   },
+   "Diligent": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Dillien": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Drooms": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Firmex": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FirmRoom": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 8085.0
+   },
+   "FORDATA": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 12641.01
+   },
+   "Imprima": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Intralinks": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Mage": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 0.0
+   },
+   "Orangedox": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 190.0
+   },
+   "PandaDoc": {
+    "plans_counted": "all",
+    "covered": 12,
+    "median_total_usd": 390.0
+   },
+   "Papermark": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1074.0
+   },
+   "SecureDocs": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ShareFile": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4620.0
+   },
+   "Virtual Vaults": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 3429.51
+   },
+   "Visible": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1494.0
+   }
+  },
+  "P12_data_residency": {
+   "Ansarada": {
+    "plans_counted": "all",
+    "covered": 17,
+    "median_total_usd": 11748.0
+   },
+   "Brainloop": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Carta": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Clinked": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4314.0
+   },
+   "Datasite": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DealRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Digify": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1650.0
+   },
+   "Dillien": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Drooms": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Firmex": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FORDATA": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 12641.01
+   },
+   "iDeals": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Imprima": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Intralinks": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "PandaDoc": {
+    "plans_counted": "all",
+    "covered": 12,
+    "median_total_usd": 390.0
+   },
+   "Papermark": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1074.0,
+    "note": "'Choose your preferred hosting region via Enterprise plan'",
+    "reading": "a hosting region is stated for every plan; choosing one is Enterprise"
+   },
+   "Peony": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 900.0,
+    "note": "Custom data residency (e.g. EU server): Enterprise",
+    "reading": "a hosting region is stated for every plan; choosing one is Enterprise"
+   },
+   "Pitchroom": {
+    "plans_counted": "all",
+    "covered": 4,
+    "median_total_usd": 27.11
+   },
+   "SecureDocs": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ShareFile": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4620.0
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Virtual Vaults": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 3429.51
+   }
+  },
+  "P13_free_trial": {
+   "Ansarada": {
+    "plans_counted": "all",
+    "covered": 17,
+    "median_total_usd": 11748.0
+   },
+   "Brainloop": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "CapLinked": {
+    "plans_counted": [
+     "Team"
+    ],
+    "covered": 5,
+    "median_total_usd": 798.0,
+    "note": "Team Plan",
+    "reading": "the trial is of the Team plan"
+   },
+   "Clinked": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4314.0
+   },
+   "Datasite": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Digify": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1650.0
+   },
+   "Dillien": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DocSend": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "EthosData": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Firmex": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FirmRoom": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 8085.0
+   },
+   "FORDATA": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 12641.01
+   },
+   "iDeals": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Imprima": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Locklizard": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Onehub": {
+    "plans_counted": [
+     "Data Room Edition"
+    ],
+    "covered": 23,
+    "median_total_usd": 2250.0,
+    "note": "shown under Standard, Advanced and Data Room Edition",
+    "reading": "the trial is shown for Data Room Edition, not Enterprise Edition"
+   },
+   "Orangedox": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 190.0
+   },
+   "PandaDoc": {
+    "plans_counted": "all",
+    "covered": 12,
+    "median_total_usd": 390.0
+   },
+   "Papermark": {
+    "plans_counted": [
+     "Data Rooms"
+    ],
+    "covered": 37,
+    "median_total_usd": 1074.0,
+    "note": "button on the Data Rooms plan card",
+    "reading": "the trial is of the Data Rooms plan"
+   },
+   "Peony": {
+    "plans_counted": [
+     "Data Room"
+    ],
+    "covered": 37,
+    "median_total_usd": 900.0,
+    "note": "Data Room",
+    "reading": "the trial is of the Data Room plan"
+   },
+   "Pitchwise": {
+    "plans_counted": [
+     "Starter",
+     "Pro",
+     "Teams"
+    ],
+    "covered": 13,
+    "median_total_usd": 207.0,
+    "note": "button on the Starter, Pro and Teams cards",
+    "reading": "a trial of each paid plan"
+   },
+   "Plox": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1194.0
+   },
+   "Rounds": {
+    "plans_counted": "all",
+    "covered": 6,
+    "median_total_usd": 598.0
+   },
+   "SecureDocs": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ShareFile": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4620.0
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Virtual Vaults": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 3429.51
+   }
+  },
+  "P14_support": {
+   "Ansarada": {
+    "plans_counted": "all",
+    "covered": 17,
+    "median_total_usd": 11748.0
+   },
+   "Brainloop": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "CapLinked": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 798.0,
+    "note": "Team Plan: unlimited support and training. Enterprise Plan: 24/7 priority support",
+    "reading": "support is stated for both plans"
+   },
+   "Carta": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Datasite": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DFIN": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Digify": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1650.0
+   },
+   "Dillien": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Drooms": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "EthosData": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Firmex": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FirmRoom": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 8085.0
+   },
+   "FORDATA": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 12641.01,
+    "note": "pricing page: LITE 'Technical support for users'; BUSINESS and ENTERPRISE (PRO) 'Dedicated 24/7 support'",
+    "reading": "support is stated for every plan"
+   },
+   "iDeals": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Imprima": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Intralinks": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Locklizard": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Onehub": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 2250.0
+   },
+   "ONLYOFFICE": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ONYX": {
+    "plans_counted": "all",
+    "covered": 3,
+    "median_total_usd": 50.0,
+    "note": "Priority support is listed for Scale",
+    "reading": "support is stated for every plan; priority support is Scale"
+   },
+   "Orangedox": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 190.0,
+    "note": "Email support on any plan; 'Onboarding Support' on the Business and Teams cards; dedicated support rep for Teams plan customers",
+    "reading": "email support on any plan"
+   },
+   "PandaDoc": {
+    "plans_counted": "all",
+    "covered": 12,
+    "median_total_usd": 390.0
+   },
+   "Papermark": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1074.0,
+    "note": "'24/7 Email support' is on the Data Rooms plan card",
+    "reading": "email support is stated for every plan"
+   },
+   "Peony": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 900.0,
+    "note": "Priority support: Deal Team, Enterprise",
+    "reading": "support is stated for every plan; priority support is from Deal Team"
+   },
+   "Pitchroom": {
+    "plans_counted": "all",
+    "covered": 4,
+    "median_total_usd": 27.11
+   },
+   "Pitchwise": {
+    "plans_counted": [
+     "Teams"
+    ],
+    "covered": 13,
+    "median_total_usd": 207.0,
+    "note": "Teams",
+    "reading": "the only form stated is priority support, on Teams"
+   },
+   "Plox": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1194.0,
+    "note": "Pro: Email; Team: Priority; Data Rooms: Priority + onboarding",
+    "reading": "support is stated for every plan"
+   },
+   "Rounds": {
+    "plans_counted": "all",
+    "covered": 6,
+    "median_total_usd": 598.0
+   },
+   "SecureDocs": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ShareFile": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4620.0,
+    "note": "all plans including Virtual Data Room",
+    "reading": "the one plan read is named"
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "SmartRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Virtual Vaults": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 3429.51
+   },
+   "Visible": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1494.0,
+    "note": "pricing table: Support Chat and Knowledge Base on all plans; Onboarding/Support Calls on Core and Growth; Dedicated CS on Growth",
+    "reading": "support chat is on all plans"
+   }
+  },
+  "P15_api_integrations": {
+   "Ansarada": {
+    "plans_counted": "all",
+    "covered": 17,
+    "median_total_usd": 11748.0
+   },
+   "Brainloop": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "CapLinked": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 798.0,
+    "note": "Custom API integrations: Enterprise users",
+    "reading": "the listed integrations are not tied to a plan; only custom API integrations are Enterprise"
+   },
+   "Clinked": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4314.0
+   },
+   "Datasite": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DealRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DFIN": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Digify": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1650.0
+   },
+   "Diligent": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Dillien": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "DocSend": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "EthosData": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FirmRoom": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 8085.0
+   },
+   "iDeals": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Imprima": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Intralinks": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Locklizard": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Mage": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 0.0
+   },
+   "Onehub": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 2250.0
+   },
+   "ONLYOFFICE": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Orangedox": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 190.0
+   },
+   "PandaDoc": {
+    "plans_counted": "all",
+    "covered": 12,
+    "median_total_usd": 390.0,
+    "note": "plan comparison lists API, Webhooks, Zapier and CRM integrations by plan",
+    "reading": "the note names no plan"
+   },
+   "Papermark": {
+    "plans_counted": [
+     "Business",
+     "Data Rooms",
+     "Data Rooms Plus",
+     "Data Rooms Premium",
+     "Data Rooms Unlimited",
+     "Data Rooms Custom"
+    ],
+    "covered": 37,
+    "median_total_usd": 1074.0,
+    "note": "'Webhooks' and 'MCP, API, CLI' are on the Business plan card",
+    "reading": "from Business"
+   },
+   "Peony": {
+    "plans_counted": [
+     "Deal Team",
+     "Enterprise"
+    ],
+    "covered": 37,
+    "median_total_usd": 2136.0,
+    "note": "'Each admin unlocks Redaction, Advanced Q&A, API, archive downloads, and integrations' is said of Deal Team; Enterprise adds a native MCP connection",
+    "reading": "API and integrations from Deal Team"
+   },
+   "Pitchroom": {
+    "plans_counted": [],
+    "covered": 0,
+    "median_total_usd": null,
+    "note": "Agent-mode add-on to any paid plan",
+    "reading": "a paid add-on"
+   },
+   "Pitchwise": {
+    "plans_counted": [
+     "Starter",
+     "Pro",
+     "Teams"
+    ],
+    "covered": 13,
+    "median_total_usd": 207.0,
+    "note": "pricing comparison: 'Upload from Cloud' from Starter",
+    "reading": "from Starter"
+   },
+   "Plox": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1194.0
+   },
+   "Rounds": {
+    "plans_counted": "all",
+    "covered": 6,
+    "median_total_usd": 598.0
+   },
+   "ShareFile": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4620.0,
+    "note": "all plans including Virtual Data Room",
+    "reading": "the one plan read is named"
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "SmartRoom": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Virtual Vaults": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 3429.51
+   },
+   "Visible": {
+    "plans_counted": [
+     "Base",
+     "Core",
+     "Growth"
+    ],
+    "covered": 37,
+    "median_total_usd": 1494.0,
+    "note": "pricing table 'Integrations (including Zapier + API)': none on Starter, one on Base, three on Core, five on Growth",
+    "reading": "none on Starter"
+   }
+  },
+  "P16_custom_branding": {
+   "CapLinked": {
+    "plans_counted": "all",
+    "covered": 5,
+    "median_total_usd": 798.0
+   },
+   "Clinked": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4314.0
+   },
+   "Digify": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1650.0
+   },
+   "DocSend": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Drooms": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Firmex": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "FORDATA": {
+    "plans_counted": [
+     "BUSINESS",
+     "ENTERPRISE (PRO)"
+    ],
+    "covered": 0,
+    "median_total_usd": null,
+    "note": "LITE cart: extra feature at € 30,00 a month; pricing page lists 'Full system customization' and 'Dedicated VDR name & link' under BUSINESS",
+    "reading": "included from BUSINESS; on LITE it is a paid extra"
+   },
+   "iDeals": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Imprima": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Locklizard": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Onehub": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 2250.0,
+    "note": "Custom Branding on every plan; Custom Domain & White Label: Not available on Standard, $100 per month add-on on Advanced, No additional cost on Data Room Edition and Enterprise Edition",
+    "reading": "custom branding is on every plan"
+   },
+   "ONLYOFFICE": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "ONYX": {
+    "plans_counted": "all",
+    "covered": 3,
+    "median_total_usd": 50.0
+   },
+   "Orangedox": {
+    "plans_counted": [
+     "Business",
+     "Teams"
+    ],
+    "covered": 5,
+    "median_total_usd": 190.0,
+    "note": "'Custom Branding' on the Business and Teams cards (Starter card: 'No Custom Branding'); 'Multiple Branded Viewers' on Teams",
+    "reading": "not on Starter"
+   },
+   "PandaDoc": {
+    "plans_counted": [
+     "Business",
+     "Enterprise"
+    ],
+    "covered": 12,
+    "median_total_usd": 390.0,
+    "note": "Rooms: Business and Enterprise; Branding settings: Business and Enterprise plans",
+    "reading": "Business and Enterprise"
+   },
+   "Papermark": {
+    "plans_counted": [
+     "Pro",
+     "Business",
+     "Data Rooms",
+     "Data Rooms Plus",
+     "Data Rooms Premium",
+     "Data Rooms Unlimited",
+     "Data Rooms Custom"
+    ],
+    "covered": 37,
+    "median_total_usd": 1074.0,
+    "note": "'Custom branding' on Pro; 'Custom domain for documents' on Business; 'Custom domain for data rooms' and 'Data Room branding' on Data Rooms; 'Full white-labeling' marked Enterprise",
+    "reading": "custom branding from Pro"
+   },
+   "Peony": {
+    "plans_counted": [
+     "Business",
+     "Data Room",
+     "Deal Team",
+     "Enterprise"
+    ],
+    "covered": 37,
+    "median_total_usd": 900.0,
+    "note": "Custom logo and background: Business, Data Room, Deal Team, Enterprise. Custom domain & branding: Data Room, Deal Team, Enterprise. Per data room domain & branding: Deal Team, Enterprise",
+    "reading": "custom logo from Business"
+   },
+   "Pitchroom": {
+    "plans_counted": [
+     "Scaleup"
+    ],
+    "covered": 4,
+    "median_total_usd": 216.92,
+    "note": "'Custom Domain' is on the Scaleup card; data rooms from Startup",
+    "reading": "the custom domain is on Scaleup; no other form is stated"
+   },
+   "Pitchwise": {
+    "plans_counted": [
+     "Pro",
+     "Teams"
+    ],
+    "covered": 13,
+    "median_total_usd": 207.0,
+    "note": "'Custom branding' on the Pro card; 'Full custom branding' on the Teams card",
+    "reading": "from Pro"
+   },
+   "Plox": {
+    "plans_counted": "all",
+    "covered": 37,
+    "median_total_usd": 1194.0,
+    "note": "Pro and above; 'Custom domain for data rooms' listed under the Data Rooms plan",
+    "reading": "from Pro, the lowest plan read"
+   },
+   "ShareFile": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 4620.0,
+    "note": "all plans including Virtual Data Room",
+    "reading": "the one plan read is named"
+   },
+   "ShareVault": {
+    "plans_counted": "all",
+    "covered": 0,
+    "median_total_usd": null
+   },
+   "Virtual Vaults": {
+    "plans_counted": "all",
+    "covered": 23,
+    "median_total_usd": 3429.51
+   },
+   "Visible": {
+    "plans_counted": [
+     "Base",
+     "Core",
+     "Growth"
+    ],
+    "covered": 37,
+    "median_total_usd": 1494.0,
+    "note": "Base, Core and Growth; not on Starter",
+    "reading": "not on Starter"
+   }
+  }
+ }
+}

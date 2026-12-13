@@ -1,10 +1,10 @@
 {
  "name": "data-room-benchmark",
- "title": "Data Room Benchmark: prices of 40 virtual data room products across 37 deal scenarios",
- "description": "A reproducible price benchmark of virtual data room software. 40 products are priced for 37 defined deal scenarios in 7 sections (startup fundraising, mergers and acquisitions, private funds, real estate and others) using only prices and limits published on each vendor's own website. Every number carries the vendor's quote, the URL and the read date. The rules are fixed in a versioned spec before scoring, and the scorer is included.",
- "version": "3.2.0",
+ "title": "Data Room Benchmark: prices of 39 virtual data room products across 37 deal scenarios",
+ "description": "A reproducible price benchmark of virtual data room software. 39 products are priced for 37 defined deal scenarios in 7 sections (startup fundraising, mergers and acquisitions, private funds, real estate and others) using only prices and limits published on each vendor's own website. Every number carries the vendor's quote, the URL and the read date. The rules are fixed in a versioned spec before scoring, and the scorer is included.",
+ "version": "3.3.0",
  "created": "2026-12-09",
- "homepage": "https://dataroombenchmark.com/",
+ "homepage": "https://dealcostindex.com/data-room-benchmark/",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -26,7 +26,7 @@
   {
    "title": "Data Room Benchmark",
    "role": "author",
-   "path": "https://dataroombenchmark.com/"
+   "path": "https://dealcostindex.com/data-room-benchmark/"
   }
  ],
  "resources": [
@@ -345,10 +345,6 @@
      },
      {
       "name": "kendall_tau",
-      "type": "string"
-     },
-     {
-      "name": "position_HelpRange",
       "type": "string"
      },
      {
@@ -699,10 +695,6 @@
       "type": "string"
      },
      {
-      "name": "position_HelpRange",
-      "type": "string"
-     },
-     {
       "name": "position_Mage",
       "type": "string"
      },
@@ -762,199 +754,43 @@
    }
   },
   {
-   "name": "registered",
-   "path": "results/registered.csv",
+   "name": "capability-cost",
+   "path": "results/capability_cost.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "description": "One row per product with its numbers under each registered method.",
+   "description": "For each product and each capability it states: the scenarios covered and the median total counting only the plans that include the capability, with the plan note and its reading. Not part of the main order.",
    "schema": {
     "fields": [
      {
-      "name": "vendor",
+      "name": "product",
       "type": "string"
      },
      {
-      "name": "indexed",
+      "name": "item",
       "type": "string"
      },
      {
-      "name": "published_order_position",
+      "name": "plans_counted",
       "type": "string"
      },
      {
-      "name": "worst_case_position",
+      "name": "scenarios_covered",
       "type": "string"
      },
      {
-      "name": "worst_case_score",
+      "name": "scenarios",
       "type": "string"
      },
      {
-      "name": "worst_case_scenario",
+      "name": "median_total_usd",
       "type": "string"
      },
      {
-      "name": "worst_case_largest_gap_usd",
+      "name": "plan_note",
       "type": "string"
      },
      {
-      "name": "worst_case_gap_scenario",
-      "type": "string"
-     },
-     {
-      "name": "worst_case_scenarios_covered",
-      "type": "string"
-     },
-     {
-      "name": "worst_case_fundraising",
-      "type": "string"
-     },
-     {
-      "name": "worst_case_mergers_acquisitions",
-      "type": "string"
-     },
-     {
-      "name": "worst_case_private_funds",
-      "type": "string"
-     },
-     {
-      "name": "worst_case_real_estate",
-      "type": "string"
-     },
-     {
-      "name": "worst_case_lending_restructuring",
-      "type": "string"
-     },
-     {
-      "name": "worst_case_licensing",
-      "type": "string"
-     },
-     {
-      "name": "worst_case_legal_audit_board",
-      "type": "string"
-     },
-     {
-      "name": "rank_main_first_share",
-      "type": "string"
-     },
-     {
-      "name": "rank_main_first_three_share",
-      "type": "string"
-     },
-     {
-      "name": "rank_main_low",
-      "type": "string"
-     },
-     {
-      "name": "rank_main_median",
-      "type": "string"
-     },
-     {
-      "name": "rank_main_high",
-      "type": "string"
-     },
-     {
-      "name": "rank_index_first_share",
-      "type": "string"
-     },
-     {
-      "name": "rank_index_first_three_share",
-      "type": "string"
-     },
-     {
-      "name": "rank_index_low",
-      "type": "string"
-     },
-     {
-      "name": "rank_index_median",
-      "type": "string"
-     },
-     {
-      "name": "rank_index_high",
-      "type": "string"
-     },
-     {
-      "name": "disclosure_rated",
-      "type": "string"
-     },
-     {
-      "name": "disclosure_position",
-      "type": "string"
-     },
-     {
-      "name": "disclosure_rate",
-      "type": "string"
-     },
-     {
-      "name": "plans",
-      "type": "string"
-     },
-     {
-      "name": "questions_answered",
-      "type": "string"
-     },
-     {
-      "name": "questions_asked",
-      "type": "string"
-     },
-     {
-      "name": "price_answered",
-      "type": "string"
-     },
-     {
-      "name": "features_answered",
-      "type": "string"
-     },
-     {
-      "name": "limits_answered",
-      "type": "string"
-     },
-     {
-      "name": "profile_items_stated",
-      "type": "string"
-     },
-     {
-      "name": "price_published",
-      "type": "string"
-     },
-     {
-      "name": "team_x2_position",
-      "type": "string"
-     },
-     {
-      "name": "team_x2_scenarios_covered",
-      "type": "string"
-     },
-     {
-      "name": "team_x2_scenarios_lost",
-      "type": "string"
-     },
-     {
-      "name": "team_x2_median_total_usd",
-      "type": "string"
-     },
-     {
-      "name": "team_x2_growth_factor",
-      "type": "string"
-     },
-     {
-      "name": "team_x4_position",
-      "type": "string"
-     },
-     {
-      "name": "team_x4_scenarios_covered",
-      "type": "string"
-     },
-     {
-      "name": "team_x4_scenarios_lost",
-      "type": "string"
-     },
-     {
-      "name": "team_x4_median_total_usd",
-      "type": "string"
-     },
-     {
-      "name": "team_x4_growth_factor",
+      "name": "reading",
       "type": "string"
      }
     ]

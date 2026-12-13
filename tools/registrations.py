@@ -356,6 +356,11 @@ def cmd_verify(a):
             if not n.get("at") or len(n.get("text") or "") < 40:
                 bad.append("a note has no date or no text")
         res = os.path.join(HERE, "results", "registered.json")
+        resdir = os.path.join(HERE, "results")
+        kept = os.path.join(HERE, "benchmark", "registered_runs", r["id"], "results")
+        if not os.path.exists(res) and os.path.exists(os.path.join(kept, "registered.json")):
+            # a later spec version changed the product set: the run is kept as a record, with its files unchanged in its own folder
+            res, resdir = os.path.join(kept, "registered.json"), kept
         if os.path.exists(res):
             if not run:
                 bad.append("results/registered.json exists and the run is not on record")
@@ -367,7 +372,7 @@ def cmd_verify(a):
                     bad.append("the run is recorded before the spec was archived")
                 same_read = json.load(open(res, encoding="utf-8")).get("read_date") == run.get("read_date")
                 for f, h in run["results_sha256"].items():
-                    if same_read and R.file_sha256(os.path.join(HERE, "results", f)) != h:
+                    if same_read and R.file_sha256(os.path.join(resdir, f)) != h:
                         bad.append("results/%s is not the file of the recorded run" % f)
         elif run:
             bad.append("a run is on record and results/registered.json is missing")

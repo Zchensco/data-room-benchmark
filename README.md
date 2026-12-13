@@ -1,10 +1,10 @@
 # Data Room Benchmark
 
-A reproducible price benchmark of virtual data room software. 40 products are priced for 37 defined deal scenarios in 7 sections (startup fundraising, mergers and acquisitions, private funds, real estate and others) using only prices and limits published on each vendor's own website. Every number carries the vendor's quote, the URL and the read date. The rules are fixed in a versioned spec before scoring, and the scorer is included.
+A reproducible price benchmark of virtual data room software. 39 products are priced for 37 defined deal scenarios in 7 sections (startup fundraising, mergers and acquisitions, private funds, real estate and others) using only prices and limits published on each vendor's own website. Every number carries the vendor's quote, the URL and the read date. The rules are fixed in a versioned spec before scoring, and the scorer is included.
 
-Run read 2026-12-09, spec 3.2.0. Site: https://dataroombenchmark.com/
+Run read 2026-12-09, spec 3.3.0. Site: https://dealcostindex.com/data-room-benchmark/
 
-Code: https://github.com/Zchensco/data-room-benchmark. Data DOI: [10.5281/zenodo.25126213](https://doi.org/10.5281/zenodo.25126213) (Zenodo)
+Code: https://github.com/Zchensco/data-room-benchmark. Data DOI: [10.5281/zenodo.25126212](https://doi.org/10.5281/zenodo.25126212) (Zenodo)
 
 ## What is here
 
@@ -15,6 +15,9 @@ Code: https://github.com/Zchensco/data-room-benchmark. Data DOI: [10.5281/zenodo
 | `data/fx.json` | Exchange rates used for prices published in other currencies |
 | `data/reported_prices.json` | Third-party reported contract prices for products that publish no price. Not scored |
 | `data/public_contracts.json` | Public-sector contract award records for data rooms. Not scored |
+| `data/providers.json` | The party that provides each product, in the vendor's own words, read for the inclusion rule of spec 3.3.0 |
+| `data/capability_plans.json` | The reading of each plan note: which plans include a capability. Used only for `results/capability_cost.*` |
+| `registered_runs/R1/` | The run of the registered methods M7 to M10, kept unchanged as a record: the spec it was run under, its public data and its results |
 | `results/vendor_summary.csv` | One row per product: scenarios covered, median, lowest and highest total, coverage by section and by fundraising stage, pricing model. |
 | `results/scenario_results.csv` | One row per product per scenario: covered or not, plan, billing, total, or the first rule missed. |
 | `results/evidence.csv` | Every price, limit and feature item with the vendor's quote, URL, read date and whether the quote was found in the saved page. |
@@ -25,10 +28,10 @@ Code: https://github.com/Zchensco/data-room-benchmark. Data DOI: [10.5281/zenodo
 | `results/method_orders.csv` | One row per product with its position and score under each scoring method. |
 | `results/dimension_scores.csv` | Coverage, cost and capability scores of each indexed product, in every form. |
 | `results/weight_space.csv` | Every variant of the benchmark index: the form, the three weights and each product's position. |
+| `results/capability_cost.csv` | For each product and each capability it states: the scenarios covered and the median total counting only the plans that include the capability, with the plan note and its reading. Not part of the main order. |
+| `results/capability_cost.json` | The same, with the rule. Not part of the main order. |
 | `results/run.json` | Spec version, exchange rates and SHA-256 hashes of the inputs. |
 | `results/robustness.json` | The stability report in full. |
-| `results/registered.json` | The registered methods M7 to M10 (worst case, rank intervals, disclosure rate, team growth): every score, position, count, factor and interval. |
-| `results/registered.csv` | One row per product with its numbers under each registered method. |
 | `tools/score.py` | The scorer. Python 3 standard library only |
 | `tools/robustness.py` | Recomputes the order under every stability variant in the spec |
 | `tools/calc.js` | The scoring rules written a second time in JavaScript |
@@ -53,15 +56,14 @@ node tools/test_calc.js
 
 ## Registered methods
 
-Four methods (M7 to M10) were registered before they were run: their rules are in `benchmark/spec.json` under `methods.registered`, and copies of that file were saved in the Internet Archive's Wayback Machine before the run. `benchmark/registrations.json` lists the copies. Record on the site: https://dataroombenchmark.com/methods/registered.html
+Four methods (M7 to M10) were registered before they were run and were run once, on 12 December 2026, under spec 3.2.0 on its 40 products. Spec 3.3.0 moved one product out of scope, and a registered method is not computed again, so that run is kept unchanged in `registered_runs/R1/` (the spec it ran under, its public data, its results). Record on the site: https://dealcostindex.com/data-room-benchmark/methods/registered.html
 
 ```
-python3 tools/registered.py
-python3 tools/test_registered.py
-node tools/test_registered.js .
+python3 tools/test_registered.py --root registered_runs/R1
+node tools/test_registered.js registered_runs/R1
 ```
 
-`registered.py` rewrites `results/registered.json` and `results/registered.csv`. The draws of the rank intervals come from a fixed generator and seed, so the output is byte for byte the published one.
+The tests check the kept results against the registered code and that run's data. The rules of the four methods are unchanged in `benchmark/spec.json` under `methods.registered`.
 
 ## Rules in short
 
@@ -69,6 +71,7 @@ node tools/test_registered.js .
 - The total is what that plan costs for the scenario's seats, storage, viewers and months, including minimum terms and required add-ons.
 - Products are ordered by scenarios covered, then by median total, then by name.
 - A product with no published price covers no scenario and is listed alphabetically with the reason.
+- From spec 3.3.0 a product whose own legal pages name a private individual as the provider is out of scope; `data/providers.json` holds the reading for every product.
 - A feature counts only with the vendor's own words for it. When two readings are possible, the one that favours the vendor is taken.
 - Rules and analysis definitions are committed to the spec before they are computed. The change log is in `benchmark/spec.json`.
 
@@ -86,4 +89,4 @@ Data and results: CC BY 4.0, see `LICENSE-DATA`. Code: MIT, see `LICENSE`. Quote
 
 ## How to cite
 
-Data Room Benchmark, run read 2026-12-09, spec 3.2.0. https://dataroombenchmark.com/
+Data Room Benchmark, run read 2026-12-09, spec 3.3.0. https://dealcostindex.com/data-room-benchmark/

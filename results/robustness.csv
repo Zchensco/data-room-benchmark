@@ -1,74 +1,74 @@
-variant,group,description,scenarios,products_with_coverage,covered_cells,first_five,first_unchanged,first_three_unchanged,kendall_tau,position_HelpRange,position_Peony,position_Papermark,position_Plox,position_Visible,position_Digify
-A1_mean,aggregation,mean whole-scenario total instead of the median,37,21,430,HelpRange > Papermark > Peony > Plox > Visible,yes,no,0.99,1,3,2,4,5,6
-A2_cost_index,aggregation,"geometric mean, over covered scenarios, of the product's total divided by the lowest total in that scenario",37,21,430,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-A3_mean_position,aggregation,mean position within each covered scenario,37,21,430,HelpRange > Papermark > Peony > Plox > Visible,yes,no,0.99,1,3,2,4,5,6
-A4_lowest_three_count,aggregation,"number of scenarios in which the product is among the three lowest totals, highest first",37,21,430,HelpRange > Papermark > Peony > Plox > Visible,yes,no,0.99,1,3,2,4,5,6
-A5_median_only,aggregation,"median total only, coverage ignored, among products covering at least half of the scenarios",37,12,430,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-B1_strict_storage,rules,a storage limit the vendor does not state fails instead of passing with a flag,37,15,327,Peony > Papermark > Plox > Digify > Onehub,no,no,0.981,,1,2,3,,4
-B2_strict_viewers,rules,a viewer limit the vendor does not state fails,37,14,316,HelpRange > Peony > Papermark > Digify > Onehub,yes,yes,1.0,1,2,3,,,4
-B3_strict_documents,rules,a document limit the vendor does not state fails,37,3,111,HelpRange > Peony > Papermark,yes,yes,1.0,1,2,3,,,
-B4_monthly_only,rules,only monthly and one-time prices are used,37,21,430,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-B5_annual_only,rules,only annual and one-time prices are used,37,16,388,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-B6_no_addons,rules,"a plan that needs a paid add-on, extra seats, extra storage or extra viewers is not covered",37,21,371,HelpRange > Peony > Papermark > Visible > Digify,yes,yes,0.8,1,2,3,6,4,5
-C_drop_F1_gated_link,feature_ablation,email or password gate not required in any scenario,37,21,430,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-C_drop_F2_viewer_analytics,feature_ablation,per-viewer analytics not required in any scenario,37,22,432,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-C_drop_F3_page_analytics,feature_ablation,page-level analytics not required in any scenario,37,21,535,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,0.971,1,2,3,4,5,6
-C_drop_F4_nda_gate,feature_ablation,NDA before viewing not required in any scenario,37,21,459,HelpRange > Pitchwise > Peony > Papermark > Plox,yes,no,0.867,1,3,4,5,6,7
-C_drop_F5_dynamic_watermark,feature_ablation,dynamic watermark not required in any scenario,37,21,431,HelpRange > Peony > Papermark > Plox > Digify,yes,yes,0.99,1,2,3,4,6,5
-C_drop_F6_revoke_expire,feature_ablation,revoke or expire access not required in any scenario,37,24,449,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-C_drop_F7_folder_permissions,feature_ablation,folder-level permissions not required in any scenario,37,21,469,HelpRange > Peony > Plox > Papermark > Visible,yes,no,0.838,1,2,4,3,5,6
-C_require_all,feature_ablation,all seven features required in every scenario,37,7,225,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S01,jackknife,without scenario S01: Pre-seed: share a deck and a few documents,36,21,409,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S02,jackknife,"without scenario S02: Pre-seed: small room with a deck, model and cap table",36,21,419,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,0.981,1,2,3,4,5,6
-D_without_S03,jackknife,"without scenario S03: Seed round, solo founder",36,21,424,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S04,jackknife,"without scenario S04: Seed round, two founders",36,21,424,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S05,jackknife,without scenario S05: Bridge or extension round,36,21,412,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,0.971,1,2,3,4,5,6
-D_without_S06,jackknife,without scenario S06: Series A due diligence,36,21,424,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S07,jackknife,without scenario S07: Series A with outside counsel managing the room,36,21,424,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S08,jackknife,without scenario S08: Series B due diligence,36,21,424,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S09,jackknife,without scenario S09: Ongoing investor updates and board materials,36,21,412,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,0.971,1,2,3,4,5,6
-D_without_S10,jackknife,without scenario S10: Emerging VC fund raising from LPs,36,21,424,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S11,jackknife,without scenario S11: Secondary share sale or tender offer,36,21,417,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S12,jackknife,without scenario S12: Small startup sale or acqui-hire,36,21,424,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S13,jackknife,without scenario S13: Angel or SAFE round with a handful of investors,36,21,409,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S14,jackknife,without scenario S14: Accelerator demo day: deck and one-pager sent to a large investor list,36,21,418,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,0.981,1,2,3,4,5,6
-D_without_S15,jackknife,without scenario S15: Venture debt facility: lender diligence,36,21,417,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S16,jackknife,without scenario S16: Series A room kept open through closing and the first board year,36,21,424,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S17,jackknife,without scenario S17: Sale of a small business with a broker,36,21,417,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S18,jackknife,without scenario S18: Sell-side M&A: lower mid-market auction run by a banker,36,21,418,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S19,jackknife,without scenario S19: Buy-side diligence: buyer's room for its advisers,36,21,415,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S20,jackknife,without scenario S20: Mid-market sale with several bidder groups and a long close,36,21,418,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S21,jackknife,without scenario S21: Private equity fund raise: LP data room,36,21,424,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S22,jackknife,without scenario S22: Quarterly LP reporting portal kept open all year,36,21,415,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S23,jackknife,without scenario S23: Sale of a single commercial property,36,21,417,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S24,jackknife,without scenario S24: Commercial property portfolio sale,36,21,418,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S25,jackknife,without scenario S25: Property refinancing: lender diligence on one asset,36,21,415,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S26,jackknife,without scenario S26: Syndicated or club loan: borrower room for lenders,36,21,417,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S27,jackknife,without scenario S27: Restructuring or distressed sale,36,21,418,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S28,jackknife,without scenario S28: Biotech out-licensing: partnering room for several evaluators,36,21,424,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S29,jackknife,without scenario S29: Technology or IP licence to a single counterparty,36,21,414,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,0.981,1,2,3,4,5,6
-D_without_S30,jackknife,without scenario S30: Audit or regulatory request: documents for an outside auditor,36,21,415,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S31,jackknife,without scenario S31: Law firm matter room shared with client and co-counsel,36,21,416,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S32,jackknife,without scenario S32: Board portal: board packs for directors for a year,36,21,415,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S33,jackknife,without scenario S33: SPV raise: one deal offered to a syndicate of investors,36,21,424,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S34,jackknife,without scenario S34: Continuation fund: GP-led secondary with existing LPs and new buyers,36,21,418,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S35,jackknife,without scenario S35: Carve-out: sale of a business unit by its parent company,36,21,418,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S36,jackknife,without scenario S36: Construction loan: lender diligence and draw documents through the build,36,21,415,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_S37,jackknife,without scenario S37: Real estate syndication: sponsor raising equity from 200 passive investors,36,21,424,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_fundraising,jackknife,without the section Startup fundraising,26,19,311,HelpRange > Peony > Plox > Papermark > Visible,yes,no,0.942,1,2,4,3,5,6
-D_without_mergers_acquisitions,jackknife,without the section M&A and due diligence,31,21,360,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_private_funds,jackknife,without the section Private funds and investor reporting,32,21,379,HelpRange > Papermark > Peony > Plox > Visible,yes,no,0.962,1,3,2,4,5,6
-D_without_real_estate,jackknife,without the section Commercial real estate,32,21,369,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_lending_restructuring,jackknife,"without the section Lending, secondaries and restructuring",32,21,367,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-D_without_licensing,jackknife,without the section Licensing and partnering,35,21,408,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,0.981,1,2,3,4,5,6
-D_without_legal_audit_board,jackknife,"without the section Legal, audit and board",34,21,386,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-E_admins_plus_1,scenario_size,one more admin seat,37,18,414,HelpRange > Papermark > Plox > Peony > Visible,yes,no,0.974,1,4,2,3,5,6
-E_admins_x2,scenario_size,twice the admin seats,37,18,413,HelpRange > Plox > Papermark > Visible > Peony,yes,no,0.895,1,5,3,2,4,6
-E_storage_x2,scenario_size,twice the storage,37,20,420,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,0.968,1,2,3,4,5,6
-E_storage_half,scenario_size,half the storage,37,21,433,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,0.933,1,2,3,4,5,6
-E_months_x2,scenario_size,twice the duration,37,21,430,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-E_months_half,scenario_size,half the duration,37,21,430,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-E_viewers_x2,scenario_size,twice the outside viewers,37,21,427,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,0.971,1,2,3,4,5,6
-E_documents_x2,scenario_size,twice the documents,37,21,430,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-F_fx_plus_10,exchange_rate,every non-USD rate 10 percent higher,37,21,430,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
-F_fx_minus_10,exchange_rate,every non-USD rate 10 percent lower,37,21,430,HelpRange > Peony > Papermark > Plox > Visible,yes,yes,1.0,1,2,3,4,5,6
+variant,group,description,scenarios,products_with_coverage,covered_cells,first_five,first_unchanged,first_three_unchanged,kendall_tau,position_Peony,position_Papermark,position_Plox,position_Visible,position_Digify
+A1_mean,aggregation,mean whole-scenario total instead of the median,37,20,393,Papermark > Peony > Plox > Visible > Digify,no,no,0.989,2,1,3,4,5
+A2_cost_index,aggregation,"geometric mean, over covered scenarios, of the product's total divided by the lowest total in that scenario",37,20,393,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+A3_mean_position,aggregation,mean position within each covered scenario,37,20,393,Papermark > Peony > Plox > Visible > Digify,no,no,0.989,2,1,3,4,5
+A4_lowest_three_count,aggregation,"number of scenarios in which the product is among the three lowest totals, highest first",37,20,393,Papermark > Plox > Peony > Visible > Digify,no,no,0.979,3,1,2,4,5
+A5_median_only,aggregation,"median total only, coverage ignored, among products covering at least half of the scenarios",37,11,393,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+B1_strict_storage,rules,a storage limit the vendor does not state fails instead of passing with a flag,37,15,327,Peony > Papermark > Plox > Digify > Onehub,yes,yes,0.981,1,2,3,,4
+B2_strict_viewers,rules,a viewer limit the vendor does not state fails,37,13,279,Peony > Papermark > Digify > Onehub > Virtual Vaults,yes,no,1.0,1,2,,,3
+B3_strict_documents,rules,a document limit the vendor does not state fails,37,2,74,Peony > Papermark,yes,no,1.0,1,2,,,
+B4_monthly_only,rules,only monthly and one-time prices are used,37,20,393,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+B5_annual_only,rules,only annual and one-time prices are used,37,15,351,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+B6_no_addons,rules,"a plan that needs a paid add-on, extra seats, extra storage or extra viewers is not covered",37,20,334,Peony > Papermark > Visible > Digify > Plox,yes,no,0.779,1,2,5,3,4
+C_drop_F1_gated_link,feature_ablation,email or password gate not required in any scenario,37,20,393,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+C_drop_F2_viewer_analytics,feature_ablation,per-viewer analytics not required in any scenario,37,21,395,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+C_drop_F3_page_analytics,feature_ablation,page-level analytics not required in any scenario,37,20,498,Peony > Papermark > Plox > Visible > Digify,yes,yes,0.968,1,2,3,4,5
+C_drop_F4_nda_gate,feature_ablation,NDA before viewing not required in any scenario,37,20,422,Pitchwise > Peony > Papermark > Plox > Visible,no,no,0.853,2,3,4,5,6
+C_drop_F5_dynamic_watermark,feature_ablation,dynamic watermark not required in any scenario,37,20,394,Peony > Papermark > Plox > Digify > Visible,yes,yes,0.989,1,2,3,5,4
+C_drop_F6_revoke_expire,feature_ablation,revoke or expire access not required in any scenario,37,23,412,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+C_drop_F7_folder_permissions,feature_ablation,folder-level permissions not required in any scenario,37,20,432,Peony > Plox > Papermark > Visible > Digify,yes,no,0.821,1,3,2,4,5
+C_require_all,feature_ablation,all seven features required in every scenario,37,6,188,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S01,jackknife,without scenario S01: Pre-seed: share a deck and a few documents,36,20,373,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S02,jackknife,"without scenario S02: Pre-seed: small room with a deck, model and cap table",36,20,383,Peony > Papermark > Plox > Visible > Digify,yes,yes,0.979,1,2,3,4,5
+D_without_S03,jackknife,"without scenario S03: Seed round, solo founder",36,20,388,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S04,jackknife,"without scenario S04: Seed round, two founders",36,20,388,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S05,jackknife,without scenario S05: Bridge or extension round,36,20,376,Peony > Papermark > Plox > Visible > Digify,yes,yes,0.968,1,2,3,4,5
+D_without_S06,jackknife,without scenario S06: Series A due diligence,36,20,388,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S07,jackknife,without scenario S07: Series A with outside counsel managing the room,36,20,388,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S08,jackknife,without scenario S08: Series B due diligence,36,20,388,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S09,jackknife,without scenario S09: Ongoing investor updates and board materials,36,20,376,Peony > Papermark > Plox > Visible > Digify,yes,yes,0.968,1,2,3,4,5
+D_without_S10,jackknife,without scenario S10: Emerging VC fund raising from LPs,36,20,388,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S11,jackknife,without scenario S11: Secondary share sale or tender offer,36,20,381,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S12,jackknife,without scenario S12: Small startup sale or acqui-hire,36,20,388,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S13,jackknife,without scenario S13: Angel or SAFE round with a handful of investors,36,20,373,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S14,jackknife,without scenario S14: Accelerator demo day: deck and one-pager sent to a large investor list,36,20,382,Peony > Papermark > Plox > Visible > Digify,yes,yes,0.979,1,2,3,4,5
+D_without_S15,jackknife,without scenario S15: Venture debt facility: lender diligence,36,20,381,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S16,jackknife,without scenario S16: Series A room kept open through closing and the first board year,36,20,388,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S17,jackknife,without scenario S17: Sale of a small business with a broker,36,20,381,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S18,jackknife,without scenario S18: Sell-side M&A: lower mid-market auction run by a banker,36,20,382,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S19,jackknife,without scenario S19: Buy-side diligence: buyer's room for its advisers,36,20,379,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S20,jackknife,without scenario S20: Mid-market sale with several bidder groups and a long close,36,20,382,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S21,jackknife,without scenario S21: Private equity fund raise: LP data room,36,20,388,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S22,jackknife,without scenario S22: Quarterly LP reporting portal kept open all year,36,20,379,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S23,jackknife,without scenario S23: Sale of a single commercial property,36,20,381,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S24,jackknife,without scenario S24: Commercial property portfolio sale,36,20,382,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S25,jackknife,without scenario S25: Property refinancing: lender diligence on one asset,36,20,379,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S26,jackknife,without scenario S26: Syndicated or club loan: borrower room for lenders,36,20,381,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S27,jackknife,without scenario S27: Restructuring or distressed sale,36,20,382,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S28,jackknife,without scenario S28: Biotech out-licensing: partnering room for several evaluators,36,20,388,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S29,jackknife,without scenario S29: Technology or IP licence to a single counterparty,36,20,378,Peony > Papermark > Plox > Visible > Digify,yes,yes,0.979,1,2,3,4,5
+D_without_S30,jackknife,without scenario S30: Audit or regulatory request: documents for an outside auditor,36,20,379,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S31,jackknife,without scenario S31: Law firm matter room shared with client and co-counsel,36,20,380,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S32,jackknife,without scenario S32: Board portal: board packs for directors for a year,36,20,379,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S33,jackknife,without scenario S33: SPV raise: one deal offered to a syndicate of investors,36,20,388,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S34,jackknife,without scenario S34: Continuation fund: GP-led secondary with existing LPs and new buyers,36,20,382,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S35,jackknife,without scenario S35: Carve-out: sale of a business unit by its parent company,36,20,382,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S36,jackknife,without scenario S36: Construction loan: lender diligence and draw documents through the build,36,20,379,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_S37,jackknife,without scenario S37: Real estate syndication: sponsor raising equity from 200 passive investors,36,20,388,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_fundraising,jackknife,without the section Startup fundraising,26,18,285,Peony > Plox > Papermark > Visible > Digify,yes,no,0.935,1,3,2,4,5
+D_without_mergers_acquisitions,jackknife,without the section M&A and due diligence,31,20,329,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_private_funds,jackknife,without the section Private funds and investor reporting,32,20,347,Papermark > Peony > Plox > Visible > Digify,no,no,0.958,2,1,3,4,5
+D_without_real_estate,jackknife,without the section Commercial real estate,32,20,337,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_lending_restructuring,jackknife,"without the section Lending, secondaries and restructuring",32,20,335,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+D_without_licensing,jackknife,without the section Licensing and partnering,35,20,373,Peony > Papermark > Plox > Visible > Digify,yes,yes,0.979,1,2,3,4,5
+D_without_legal_audit_board,jackknife,"without the section Legal, audit and board",34,20,352,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+E_admins_plus_1,scenario_size,one more admin seat,37,17,377,Papermark > Plox > Peony > Visible > Digify,no,no,0.971,3,1,2,4,5
+E_admins_x2,scenario_size,twice the admin seats,37,17,376,Plox > Papermark > Visible > Peony > Digify,no,no,0.882,4,2,1,3,5
+E_storage_x2,scenario_size,twice the storage,37,19,383,Peony > Papermark > Plox > Visible > Digify,yes,yes,0.965,1,2,3,4,5
+E_storage_half,scenario_size,half the storage,37,20,396,Peony > Papermark > Plox > Visible > Digify,yes,yes,0.926,1,2,3,4,5
+E_months_x2,scenario_size,twice the duration,37,20,393,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+E_months_half,scenario_size,half the duration,37,20,393,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+E_viewers_x2,scenario_size,twice the outside viewers,37,20,390,Peony > Papermark > Plox > Visible > Digify,yes,yes,0.968,1,2,3,4,5
+E_documents_x2,scenario_size,twice the documents,37,20,393,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+F_fx_plus_10,exchange_rate,every non-USD rate 10 percent higher,37,20,393,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5
+F_fx_minus_10,exchange_rate,every non-USD rate 10 percent lower,37,20,393,Peony > Papermark > Plox > Visible > Digify,yes,yes,1.0,1,2,3,4,5

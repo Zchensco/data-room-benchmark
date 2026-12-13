@@ -56,7 +56,7 @@ def found(quote, rel):
 def collect():
     ks, spec = keys()
     data = json.load(open(os.path.join(HERE, "data", "vendors.json"), encoding="utf-8"))
-    names = {v["id"]: v["vendor"] for v in data["vendors"]}
+    names = {v["id"]: v["vendor"] for v in data["vendors"] if v.get("in_scope", True)}   # a product out of scope has no profile
     got, dropped, recast = {}, [], []
     for f in sorted(glob.glob(os.path.join(HERE, "data", "raw", "profile-*.json"))):
         for v in json.load(open(f, encoding="utf-8")):

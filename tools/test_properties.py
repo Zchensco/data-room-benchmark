@@ -20,6 +20,8 @@ from score import FEATURES, price_plan, score  # noqa: E402
 spec = json.load(open(os.path.join(HERE, "benchmark", "spec.json"), encoding="utf-8"))
 data = json.load(open(os.path.join(HERE, "data", "vendors.json"), encoding="utf-8"))
 fx = data["fx"]
+OUT_OF_SCOPE = [v["vendor"] for v in data["vendors"] if not v.get("in_scope", True)]
+data["vendors"] = [v for v in data["vendors"] if v.get("in_scope", True)]   # the run is computed on the products in scope
 n = 0
 
 
@@ -153,14 +155,16 @@ if data.get("read_date") == "2026-12-09":
     eur = fx["rates"]["EUR"]
     hand = {("HelpRange", "S18"): 49 * 6, ("Peony", "S18"): 75 * 5 * 6, ("ShareFile", "S18"): 77 * 50 * 6,
             ("FirmRoom", "S18"): (1195 + 150 * 40) * 6, ("FORDATA", "S18"): round((275 + 180 * 49 + 19 * 85) * 6 * eur, 2)}
+    hand = {k: w for k, w in hand.items() if k[0] not in OUT_OF_SCOPE}   # a product moved out of scope has no cell; the other figures stay as written
     bad = [(k, cell[k]["total_usd"], w) for k, w in hand.items() if abs(float(cell[k]["total_usd"]) - w) > 0.01]
-    t("five cells match hand arithmetic from the quoted prices", not bad, bad)
+    t("%d cells match hand arithmetic from the quoted prices" % len(hand), len(hand) >= 4 and not bad, bad)
     # The scenarios added in spec 3.0.0, same read date. An 18 month room on a plan billed by the year pays for two years.
     hand = {("HelpRange", "S36"): 49 * 18, ("Peony", "S36"): 52 * 2 * 24, ("Pitchwise", "S36"): 48 * 24,
             ("Peony", "S35"): 52 * 6 * 12, ("HelpRange", "S35"): 470, ("Peony", "S33"): 75 * 1 * 2}
+    hand = {k: w for k, w in hand.items() if k[0] not in OUT_OF_SCOPE}
     if all(k in cell for k in hand):
         bad = [(k, cell[k]["total_usd"], w) for k, w in hand.items() if abs(float(cell[k]["total_usd"]) - w) > 0.01]
-        t("six cells of the scenarios added in 3.0.0 match hand arithmetic from the quoted prices", not bad, bad)
+        t("%d cells of the scenarios added in 3.0.0 match hand arithmetic from the quoted prices" % len(hand), len(hand) >= 4 and not bad, bad)
 
 # 12. Reported prices: every figure verified against the saved source page, shown only for products with no published price, never scored.
 import reported as RP  # noqa: E402
@@ -230,5 +234,20 @@ if "methods" in spec:
     said = re.findall(r"\d{4}-\d{2}-\d{2}", spec["methods"]["fixed_before_run"])
     t("the date the further methods say they were committed on is the date of a change log entry, and the main order's rule is not among them",
       len(said) == 1 and said[0] in [e["date"] for e in cl] and said[0] <= spec["frozen_at"] and "vendor_order" in spec["scoring"], said)
+
+# Spec 3.3.0. Scope by provider: only the vendor's own verified words move a product out, and a product out of scope appears in no result.
+import providers as PV  # noqa: E402
+pv = PV.load()
+moved = PV.out_of_scope(pv)
+t("every product read has a provider reading, and every recorded quote verifies", set(pv["products"]) == set(by_vendor) | set(OUT_OF_SCOPE))
+t("the products out of scope by provider are those whose own pages name a private individual, with the vendor's words", set(moved) <= set(OUT_OF_SCOPE) and all(pv["products"][v]["quote"] for v in moved), (sorted(moved), OUT_OF_SCOPE))
+t("a product out of scope has no cell in the results", not [k for k in cell if k[0] in OUT_OF_SCOPE])
+if os.path.isdir(os.path.join(HERE, "site", "vendors")):
+    gone = [v for v in OUT_OF_SCOPE if os.path.exists(os.path.join(HERE, "site", "vendors", re.sub(r"[^a-z0-9]+", "-", v.lower()).strip("-") + ".html"))]
+    t("a product out of scope has no page on the built site", not gone, gone)
+# Spec 3.3.0. Cost with a capability: the scorer's own pricing on a subset of plans, so it never covers more than all plans do.
+import subprocess  # noqa: E402
+r = subprocess.run([sys.executable, os.path.join(HERE, "tools", "capability_cost.py"), "verify"], capture_output=True, text=True)
+t("cost with a capability: with every plan counted the tool gives the published cells", r.returncode == 0, (r.stdout + r.stderr)[-300:])
 
 print(n, "tests passed")

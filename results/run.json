@@ -1,7 +1,7 @@
 {
   "benchmark": "Data Room Benchmark",
   "data_read_date": "2026-12-09",
-  "data_sha256": "b79a45818dc82a90d84408e65d41546dfbd9e0a6a6cbd6e455d76913268645a6",
+  "data_sha256": "e8adeb3ed134a79e56d2bc2ee80cbd47b55989e20cb41a0c5ffb2da2e133a58f",
   "fx": {
     "base": "USD",
     "date": "2026-12-08",
@@ -21,7 +21,7 @@
     "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
   },
   "scenarios": 37,
-  "spec_sha256": "01ebd52308d88b88ed32966f3cafff97c96540b4239e70966aed4496c02eaeca",
-  "spec_version": "3.2.0",
-  "vendors_scored": 40
+  "spec_sha256": "90a35acf8a387b051512512161d7b2aa97e09804004607f89c32603d1202ed7b",
+  "spec_version": "3.3.0",
+  "vendors_scored": 39
 }

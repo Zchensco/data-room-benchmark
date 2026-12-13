@@ -1,0 +1,112 @@
+{
+ "_how": "One entry for each plan note in data/profile.json that names plans. 'plans' is the list of this product's plans that the note names as including the item at no extra charge, or 'all'. Read by hand under spec profile.cost_with_item: any form of the item counts, a paid add-on does not, and where a note can be read two ways the reading that lets more plans count is taken. tools/capability_cost.py copies the note next to each reading and refuses a plan name the product does not have.",
+ "CapLinked": {
+  "P03": {"plans": ["Enterprise"], "reading": "Enterprise only"},
+  "P07": {"plans": ["Enterprise"], "reading": "Enterprise only"},
+  "P13": {"plans": ["Team"], "reading": "the trial is of the Team plan"},
+  "P14": {"plans": "all", "reading": "support is stated for both plans"},
+  "P15": {"plans": "all", "reading": "the listed integrations are not tied to a plan; only custom API integrations are Enterprise"}
+ },
+ "Clinked": {"P03": {"plans": "all", "reading": "the one plan read lists it"}},
+ "Digify": {"P02": {"plans": "all", "reading": "every plan read is a paid plan"}},
+ "FORDATA": {
+  "P01": {"plans": ["BUSINESS", "ENTERPRISE (PRO)"], "reading": "included from BUSINESS; on LITE it is a paid extra"},
+  "P03": {"plans": "all", "reading": "the note names no plan"},
+  "P04": {"plans": ["BUSINESS", "ENTERPRISE (PRO)"], "reading": "listed under BUSINESS; read as included there"},
+  "P06": {"plans": [], "reading": "every form is listed as an add-on"},
+  "P07": {"plans": ["BUSINESS", "ENTERPRISE (PRO)"], "reading": "the basic redaction tool is listed under BUSINESS"},
+  "P08": {"plans": "all", "reading": "a LITE feature"},
+  "P09": {"plans": "all", "reading": "a LITE feature"},
+  "P10": {"plans": "all", "reading": "a LITE feature"},
+  "P14": {"plans": "all", "reading": "support is stated for every plan"},
+  "P16": {"plans": ["BUSINESS", "ENTERPRISE (PRO)"], "reading": "included from BUSINESS; on LITE it is a paid extra"}
+ },
+ "Onehub": {
+  "P02": {"plans": "all", "reading": "both plans read are named"},
+  "P04": {"plans": "all", "reading": "both plans read are named"},
+  "P05": {"plans": "all", "reading": "both plans read are named"},
+  "P08": {"plans": "all", "reading": "both plans read are named"},
+  "P13": {"plans": ["Data Room Edition"], "reading": "the trial is shown for Data Room Edition, not Enterprise Edition"},
+  "P16": {"plans": "all", "reading": "custom branding is on every plan"}
+ },
+ "ONYX": {"P14": {"plans": "all", "reading": "support is stated for every plan; priority support is Scale"}},
+ "Orangedox": {
+  "P05": {"plans": ["Teams"], "reading": "Teams only"},
+  "P14": {"plans": "all", "reading": "email support on any plan"},
+  "P16": {"plans": ["Business", "Teams"], "reading": "not on Starter"}
+ },
+ "PandaDoc": {
+  "P02": {"plans": ["Business", "Enterprise"], "reading": "Business and Enterprise"},
+  "P03": {"plans": ["Enterprise"], "reading": "Enterprise; on Business it is a paid add-on"},
+  "P04": {"plans": "all", "reading": "app authentication is on all plans"},
+  "P06": {"plans": ["Starter", "Business", "Enterprise"], "reading": "not on Free eSign"},
+  "P15": {"plans": "all", "reading": "the note names no plan"},
+  "P16": {"plans": ["Business", "Enterprise"], "reading": "Business and Enterprise"}
+ },
+ "Papermark": {
+  "P03": {"plans": ["Data Rooms Unlimited", "Data Rooms Custom"], "reading": "marked Enterprise: only the plans sold by quote"},
+  "P07": {"plans": ["Data Rooms Premium", "Data Rooms Unlimited", "Data Rooms Custom"], "reading": "from Data Rooms Premium"},
+  "P09": {"plans": ["Business", "Data Rooms", "Data Rooms Plus", "Data Rooms Premium", "Data Rooms Unlimited", "Data Rooms Custom"], "reading": "from Business"},
+  "P12": {"plans": "all", "reading": "a hosting region is stated for every plan; choosing one is Enterprise"},
+  "P13": {"plans": ["Data Rooms"], "reading": "the trial is of the Data Rooms plan"},
+  "P14": {"plans": "all", "reading": "email support is stated for every plan"},
+  "P15": {"plans": ["Business", "Data Rooms", "Data Rooms Plus", "Data Rooms Premium", "Data Rooms Unlimited", "Data Rooms Custom"], "reading": "from Business"},
+  "P16": {"plans": ["Pro", "Business", "Data Rooms", "Data Rooms Plus", "Data Rooms Premium", "Data Rooms Unlimited", "Data Rooms Custom"], "reading": "custom branding from Pro"}
+ },
+ "Peony": {
+  "P01": {"plans": ["Data Room", "Deal Team", "Enterprise"], "reading": "basic Q&A from Data Room"},
+  "P02": {"plans": ["Data Room", "Deal Team", "Enterprise"], "reading": "from Data Room"},
+  "P03": {"plans": ["Enterprise"], "reading": "Enterprise only"},
+  "P05": {"plans": "all", "reading": "on every plan, three a month on Free"},
+  "P06": {"plans": ["Business", "Data Room", "Deal Team", "Enterprise"], "reading": "AI document Q&A from Business"},
+  "P07": {"plans": ["Deal Team", "Enterprise"], "reading": "from Deal Team"},
+  "P08": {"plans": ["Business", "Data Room", "Deal Team", "Enterprise"], "reading": "bulk upload from Business"},
+  "P09": {"plans": ["Business", "Data Room", "Deal Team", "Enterprise"], "reading": "screenshot protection from Business"},
+  "P10": {"plans": ["Business", "Data Room", "Deal Team", "Enterprise"], "reading": "from Business"},
+  "P12": {"plans": "all", "reading": "a hosting region is stated for every plan; choosing one is Enterprise"},
+  "P13": {"plans": ["Data Room"], "reading": "the trial is of the Data Room plan"},
+  "P14": {"plans": "all", "reading": "support is stated for every plan; priority support is from Deal Team"},
+  "P15": {"plans": ["Deal Team", "Enterprise"], "reading": "API and integrations from Deal Team"},
+  "P16": {"plans": ["Business", "Data Room", "Deal Team", "Enterprise"], "reading": "custom logo from Business"}
+ },
+ "Pitchroom": {
+  "P02": {"plans": ["Startup", "Scaleup"], "reading": "from Startup"},
+  "P06": {"plans": ["Startup", "Scaleup"], "reading": "from Startup"},
+  "P15": {"plans": [], "reading": "a paid add-on"},
+  "P16": {"plans": ["Scaleup"], "reading": "the custom domain is on Scaleup; no other form is stated"}
+ },
+ "Pitchwise": {
+  "P02": {"plans": ["Teams"], "reading": "Teams only"},
+  "P08": {"plans": ["Pro", "Teams"], "reading": "Pro and Teams"},
+  "P10": {"plans": ["Starter", "Pro", "Teams"], "reading": "from Starter"},
+  "P13": {"plans": ["Starter", "Pro", "Teams"], "reading": "a trial of each paid plan"},
+  "P14": {"plans": ["Teams"], "reading": "the only form stated is priority support, on Teams"},
+  "P15": {"plans": ["Starter", "Pro", "Teams"], "reading": "from Starter"},
+  "P16": {"plans": ["Pro", "Teams"], "reading": "from Pro"}
+ },
+ "Plox": {
+  "P01": {"plans": ["Data Rooms"], "reading": "Data Rooms only"},
+  "P08": {"plans": ["Team", "Data Rooms"], "reading": "bulk upload from Team"},
+  "P09": {"plans": ["Team", "Data Rooms"], "reading": "from Team"},
+  "P10": {"plans": "all", "reading": "from Pro, the lowest plan read"},
+  "P14": {"plans": "all", "reading": "support is stated for every plan"},
+  "P16": {"plans": "all", "reading": "from Pro, the lowest plan read"}
+ },
+ "ShareFile": {
+  "P01": {"plans": "all", "reading": "the one plan read is named"}, "P03": {"plans": "all", "reading": "the one plan read is named"},
+  "P04": {"plans": "all", "reading": "the one plan read is named"}, "P05": {"plans": "all", "reading": "the one plan read is named"},
+  "P06": {"plans": "all", "reading": "the one plan read is named"}, "P10": {"plans": "all", "reading": "the one plan read is named"},
+  "P14": {"plans": "all", "reading": "the one plan read is named"}, "P15": {"plans": "all", "reading": "the one plan read is named"},
+  "P16": {"plans": "all", "reading": "the one plan read is named"}
+ },
+ "Virtual Vaults": {
+  "P03": {"plans": "all", "reading": "the note names no plan"},
+  "P07": {"plans": "all", "reading": "the note names no plan"}
+ },
+ "Visible": {
+  "P06": {"plans": "all", "reading": "AI Inbox is on all plans"},
+  "P14": {"plans": "all", "reading": "support chat is on all plans"},
+  "P15": {"plans": ["Base", "Core", "Growth"], "reading": "none on Starter"},
+  "P16": {"plans": ["Base", "Core", "Growth"], "reading": "not on Starter"}
+ }
+}

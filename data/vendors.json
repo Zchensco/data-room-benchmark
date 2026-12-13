@@ -14589,8 +14589,9 @@
   },
   {
    "id": "helprange",
-   "in_scope": true,
+   "in_scope": false,
    "open_source": false,
+   "out_of_scope_reason": "The vendor's own site names a private individual as the provider: \"HelpRange is not a separate limited company: the sole proprietorship below is the contracting party.\" (https://www.helprange.com/company). Out of scope from spec 3.3.0 under vendor_inclusion.provider_rule.",
    "plans": [
     {
      "billing": "monthly",

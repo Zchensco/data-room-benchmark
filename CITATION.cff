@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
 type: dataset
-title: "Data Room Benchmark: prices of 40 virtual data room products across 37 deal scenarios"
+title: "Data Room Benchmark: prices of 39 virtual data room products across 37 deal scenarios"
 authors:
   - name: "Data Room Benchmark"
-    website: "https://dataroombenchmark.com/"
-version: "3.2.0"
+    website: "https://dealcostindex.com/data-room-benchmark/"
+version: "3.3.0"
 date-released: 2026-12-09
-url: "https://dataroombenchmark.com/"
+url: "https://dealcostindex.com/data-room-benchmark/"
 repository-code: "https://github.com/Zchensco/data-room-benchmark"
-doi: "10.5281/zenodo.25126213"
+doi: "10.5281/zenodo.25126212"
 license: CC-BY-4.0
 keywords:
   - virtual data room

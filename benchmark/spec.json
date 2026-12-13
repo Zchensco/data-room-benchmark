@@ -1,7 +1,7 @@
 {
  "name": "Data Room Benchmark",
- "spec_version": "3.2.0",
- "frozen_at": "2026-12-11",
+ "spec_version": "3.3.0",
+ "frozen_at": "2026-12-14",
  "question": "For a team that needs a data room for a deal, a raise or a document review, which products can be bought at a published price, without a sales call, with everything that use needs, and what does each cost for the whole of it?",
  "change_policy": [
   "This file is committed before any result is computed with it.",
@@ -23,7 +23,10 @@
    "data room with unlimited free viewers",
    "virtual data room pricing comparison"
   ],
-  "exclusions": "Products that are only e-signature, only cloud storage, or only investor CRM, with no access-controlled document room, are excluded and listed with the reason."
+  "exclusions": "Products that are only e-signature, only cloud storage, or only investor CRM, with no access-controlled document room, are excluded and listed with the reason.",
+  "provider_rule": "From spec 3.3.0 a product is in scope only when the party that provides it, as named on the vendor's own terms of service, legal notice, privacy policy or company page, is not a private individual. A product whose own pages name a person trading under a business name (a sole proprietorship) as the contracting party is out of scope and is listed with the vendor's words. A product whose legal pages name no party, or whose legal pages could not be read, stays in scope. The rule is applied to every product from the same kind of page, and it reads nothing but the vendor's own website.",
+  "provider_reason": "Every scenario in this benchmark is a transaction in which the other side's counsel, lenders, auditors or investors rely on the room and on the contract behind it. The benchmark compares products that are offered by a company.",
+  "provider_evidence": "data/providers.json holds, for every product read, the provider named, the vendor's words, the page and the read date. A quote is recorded only when it is found word for word in the saved copy of that page; otherwise the provider is recorded as not read."
  },
  "features": {
   "F1_gated_link": "Access to shared documents can be restricted to invited email addresses or a password.",
@@ -823,6 +826,11 @@
    "version": "3.2.0",
    "date": "2026-12-11",
    "note": "Four methods registered before they are run (methods.registered): worst case, rank intervals, disclosure rate and team growth. Reason: for the methods of 3.1.0 a reader has only this site's word that the rules were written before the results. From this version the rule of a new method is published and saved in a public web archive first, and the method is run on the published data no earlier than the time written with it, 2026-12-12 00:00 UTC. No result of M7 to M10 exists in this version. The main order, coverage, totals, the stability report and the methods M1 to M6 are unchanged: they were computed again under this version and give the same numbers. One sentence was added to profile.used_by_methods to say what M8 and M9 read."
+  },
+  {
+   "version": "3.3.0",
+   "date": "2026-12-14",
+   "note": "Two changes. (1) Scope: vendor_inclusion.provider_rule. A product is in scope only when the party that provides it, as named on the vendor's own legal pages, is not a private individual. The legal pages of all 40 products were read on 14 December 2026. One product is moved out of scope: HelpRange, whose terms say the service is provided by a named person and whose company page says it is not a separate limited company. This rule was written after the run of 12 December 2026 was published and it changes the order: HelpRange was first under the main rule in that run. The run it replaces stays published under Earlier runs with its files unchanged. The four registered methods were run once on 12 December 2026 on the 40 products of spec 3.2.0; they are not computed again, and their pages are kept as the record of that run. The rules of the registered methods (methods.registered) are unchanged. (2) Capability pages: profile.cost_with_item. Each row now also shows the scenarios covered and the median total over the plans that include the item, because the median over all plans can be a plan without it. This changes no coverage, no total and no position in the main order. The main order, the stability report and the methods M1 to M6 are computed again under this version on 39 products."
   }
  ],
  "sections": [
@@ -1075,7 +1083,14 @@
   ],
   "P11_reading": "Counted as yes only when the quoted words say the vendor itself is certified, attested, audited or holds a report. Words that say the product complies with a standard, is ready for an audit, or that its hosting provider is certified are recorded as not stated. Where a vendor's compliance wording was read, it is still shown on the product page. The check is mechanical: the quote must contain one of certif, attest, audit, accredit or report.",
   "P08_reading": "Counted as yes when the vendor's page states either half: bulk, folder, zip or drag-and-drop upload of many files, or automatic indexing of the room. The detail says which half was found. Shown on the site as bulk upload or auto-indexing.",
-  "used_by_methods": "From 3.1.0 the methods block counts the sixteen profile items in a capability score. That score enters the capability breadth method and the benchmark index, and nothing else. The main order, coverage and totals still do not read the profile. From 3.2.0 the rank intervals method recomputes the index, its capability score included, on resampled scenarios, and the disclosure rate method shows the number of profile items stated beside its rate. The rate itself does not read the profile."
+  "used_by_methods": "From 3.1.0 the methods block counts the sixteen profile items in a capability score. That score enters the capability breadth method and the benchmark index, and nothing else. The main order, coverage and totals still do not read the profile. From 3.2.0 the rank intervals method recomputes the index, its capability score included, on resampled scenarios, and the disclosure rate method shows the number of profile items stated beside its rate. The rate itself does not read the profile.",
+  "cost_with_item": {
+   "purpose": "A capability page used to show each product's median total over all its plans, which can be a plan that does not include the item. This block prices the item where the vendor ties it to named plans.",
+   "plans_that_count": "For a product whose pages state the item, the plans that count are the plans with a published price that the product's plan note for that item names as including it at no extra charge. The reading of each note is recorded in data/capability_plans.json next to the note it was read from. When the note names no plan, every plan of the product counts. When an item has more than one form (for example bulk upload or automatic indexing, a custom logo or a custom domain), a plan counts if it includes any form the item counts. A paid add-on does not count, and a plan sold by quote has no total.",
+   "total": "Each scenario is priced by the main price rule over the plans that count only, with the scenario's own requirements unchanged. The page shows how many scenarios the product then covers and the median of those totals.",
+   "favouring_reading": "Where a note can be read two ways, the reading that lets more of the product's plans count is taken, for every product.",
+   "not_scored": "These figures change no coverage, no total and no position in the main order. Capability pages stay in the main order."
+  }
  },
  "derived_pages": {
   "purpose": "Pages that re-read the published results for one question a buyer asks. They add no data and no rule. This block fixes which of them exist, so the set of these pages is fixed by rule and not picked page by page.",
@@ -1087,7 +1102,7 @@
    "no_winner": "The page declares no winner and gives no rating. It states counts and totals.",
    "context": "The page also names the three products first by the main order rule over the scenarios the pair both cover, whichever products those are."
   },
-  "capability_pages": "One page for each profile item, listing the products whose own pages state it, in the main order. Defined by profile.use.",
+  "capability_pages": "One page for each profile item, listing the products whose own pages state it, in the main order. Defined by profile.use. From spec 3.3.0 each row also carries the scenarios covered and the median total over the plans that include the item (profile.cost_with_item).",
   "not_scored": "None of these pages changes coverage, a total or the main order.",
   "feature_pages": "One page for each of the seven scored features: every product for which the vendor states the feature for a plan, in the main order, with the lowest-priced published plan that states it, the vendor's words and the source. Products that state it only for a plan sold by quote, products whose pages say it is not included, and products whose pages do not say are listed separately.",
   "pricing_models_page": "One page that groups every product by the unit its vendor charges for (the pricing model as collected), in the main order inside each group, with each product's published list price.",

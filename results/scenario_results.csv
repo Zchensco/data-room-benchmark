@@ -6,7 +6,6 @@ S01,Pre-seed: share a deck and a few documents,Pitchwise,yes,48.00,Pro,monthly,1
 S01,Pre-seed: share a deck and a few documents,Plox,yes,48.00,Pro,monthly,1,2,USD,48.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
 S01,Pre-seed: share a deck and a few documents,ONYX,yes,50.00,Scale,monthly,1,2,USD,50.00,documents_limit_not_stated,,https://onyxdataroom.com/upgrades,2026-12-09
 S01,Pre-seed: share a deck and a few documents,Peony,yes,88.00,Business,monthly,1,2,USD,88.00,,,https://www.peony.ink/pricing,2026-12-09
-S01,Pre-seed: share a deck and a few documents,HelpRange,yes,98.00,Pro,monthly,1,2,USD,98.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S01,Pre-seed: share a deck and a few documents,PandaDoc,yes,130.00,Business,monthly,1,2,USD,130.00,viewers_limit_not_stated; documents_limit_not_stated,,https://support.pandadoc.com/en/articles/9715033-compare-subscription-plan-features,2026-12-09
 S01,Pre-seed: share a deck and a few documents,Visible,yes,138.00,Base,monthly,1,2,USD,138.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://visible.vc/pricing/,2026-12-09
 S01,Pre-seed: share a deck and a few documents,Orangedox,yes,150.00,Starter,monthly,1,2,USD,150.00,storage_limit_not_stated; documents_limit_not_stated,,https://www.orangedox.com/pricing,2026-12-09
@@ -44,7 +43,6 @@ S02,"Pre-seed: small room with a deck, model and cap table",Pitchwise,yes,72.00,
 S02,"Pre-seed: small room with a deck, model and cap table",Plox,yes,72.00,Pro,monthly,1,3,USD,72.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
 S02,"Pre-seed: small room with a deck, model and cap table",Pitchroom,yes,81.34,Startup,monthly,1,3,EUR,75.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://www.pitchroom.net/pricing,2026-12-09
 S02,"Pre-seed: small room with a deck, model and cap table",Peony,yes,132.00,Business,monthly,1,3,USD,132.00,,,https://www.peony.ink/pricing,2026-12-09
-S02,"Pre-seed: small room with a deck, model and cap table",HelpRange,yes,147.00,Pro,monthly,1,3,USD,147.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S02,"Pre-seed: small room with a deck, model and cap table",PandaDoc,yes,195.00,Business,monthly,1,3,USD,195.00,viewers_limit_not_stated; documents_limit_not_stated,,https://support.pandadoc.com/en/articles/9715033-compare-subscription-plan-features,2026-12-09
 S02,"Pre-seed: small room with a deck, model and cap table",Orangedox,yes,285.00,Business,monthly,1,3,USD,285.00,documents_limit_not_stated,,https://www.orangedox.com/pricing,2026-12-09
 S02,"Pre-seed: small room with a deck, model and cap table",Visible,yes,447.00,Core,monthly,1,3,USD,447.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://visible.vc/pricing/,2026-12-09
@@ -79,7 +77,6 @@ S02,"Pre-seed: small room with a deck, model and cap table",ShareFile,no,,Virtua
 S02,"Pre-seed: small room with a deck, model and cap table",ShareVault,no,,,,1,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S02,"Pre-seed: small room with a deck, model and cap table",SmartRoom,no,,"Special VDR pricing, per transaction",one_time,1,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
 S02,"Pre-seed: small room with a deck, model and cap table",Virtual Vaults,no,,Basic (1-month term),monthly,1,,EUR,,,feature not stated for this plan or not included: F3_page_analytics=not_stated,https://virtualvaults.com/pricing,2026-12-09
-S03,"Seed round, solo founder",HelpRange,yes,147.00,Pro,monthly,1,3,USD,147.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S03,"Seed round, solo founder",Peony,yes,225.00,Data Room,monthly,1,3,USD,225.00,,,https://www.peony.ink/pricing,2026-12-09
 S03,"Seed round, solo founder",Papermark,yes,537.00,Data Rooms,monthly,1,3,USD,537.00,,,https://www.papermark.com/pricing,2026-12-09
 S03,"Seed round, solo founder",Plox,yes,597.00,Data Rooms,monthly,1,3,USD,597.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
@@ -119,7 +116,6 @@ S03,"Seed round, solo founder",ShareFile,no,,Virtual Data Room,monthly,1,,USD,,,
 S03,"Seed round, solo founder",ShareVault,no,,,,1,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S03,"Seed round, solo founder",SmartRoom,no,,"Special VDR pricing, per transaction",one_time,1,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
 S03,"Seed round, solo founder",Virtual Vaults,no,,Basic (1-month term),monthly,1,,EUR,,,feature not stated for this plan or not included: F3_page_analytics=not_stated,https://virtualvaults.com/pricing,2026-12-09
-S04,"Seed round, two founders",HelpRange,yes,196.00,Pro,monthly,2,4,USD,196.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S04,"Seed round, two founders",Peony,yes,600.00,Data Room,monthly,2,4,USD,600.00,,,https://www.peony.ink/pricing,2026-12-09
 S04,"Seed round, two founders",Papermark,yes,716.00,Data Rooms,monthly,2,4,USD,716.00,,,https://www.papermark.com/pricing,2026-12-09
 S04,"Seed round, two founders",Plox,yes,796.00,Data Rooms,monthly,2,4,USD,796.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
@@ -160,7 +156,6 @@ S04,"Seed round, two founders",ShareVault,no,,,,2,,,,,no published price: quote_
 S04,"Seed round, two founders",SmartRoom,no,,"Special VDR pricing, per transaction",one_time,2,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
 S04,"Seed round, two founders",Virtual Vaults,no,,Basic (1-month term),monthly,2,,EUR,,,feature not stated for this plan or not included: F3_page_analytics=not_stated,https://virtualvaults.com/pricing,2026-12-09
 S05,Bridge or extension round,Mage,yes,0.00,Mage Data Room,monthly,1,2,USD,0.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://magelegal.com/dataroom,2026-12-09
-S05,Bridge or extension round,HelpRange,yes,98.00,Pro,monthly,1,2,USD,98.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S05,Bridge or extension round,PandaDoc,yes,130.00,Business,monthly,1,2,USD,130.00,viewers_limit_not_stated; documents_limit_not_stated,,https://support.pandadoc.com/en/articles/9715033-compare-subscription-plan-features,2026-12-09
 S05,Bridge or extension round,Pitchwise,yes,138.00,Teams,monthly,1,2,USD,138.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://www.pitchwise.se/pricing,2026-12-09
 S05,Bridge or extension round,Peony,yes,150.00,Data Room,monthly,1,2,USD,150.00,,,https://www.peony.ink/pricing,2026-12-09
@@ -199,7 +194,6 @@ S05,Bridge or extension round,Pitchroom,no,,Free,monthly,1,,EUR,,,feature not st
 S05,Bridge or extension round,SecureDocs,no,,3 Month Plan,monthly,1,,USD,,,"feature not stated for this plan or not included: F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S05,Bridge or extension round,ShareVault,no,,,,1,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S05,Bridge or extension round,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,1,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S06,Series A due diligence,HelpRange,yes,294.00,Pro,monthly,2,6,USD,294.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S06,Series A due diligence,Peony,yes,900.00,Data Room,monthly,2,6,USD,900.00,,,https://www.peony.ink/pricing,2026-12-09
 S06,Series A due diligence,Papermark,yes,1074.00,Data Rooms,monthly,2,6,USD,1074.00,,,https://www.papermark.com/pricing,2026-12-09
 S06,Series A due diligence,Plox,yes,1194.00,Data Rooms,monthly,2,6,USD,1194.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
@@ -239,7 +233,6 @@ S06,Series A due diligence,ShareFile,no,,Virtual Data Room,monthly,2,,USD,,,feat
 S06,Series A due diligence,ShareVault,no,,,,2,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S06,Series A due diligence,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,2,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
 S06,Series A due diligence,Virtual Vaults,no,,Basic (1-month term),monthly,2,,EUR,,,feature not stated for this plan or not included: F3_page_analytics=not_stated,https://virtualvaults.com/pricing,2026-12-09
-S07,Series A with outside counsel managing the room,HelpRange,yes,294.00,Pro,monthly,3,6,USD,294.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S07,Series A with outside counsel managing the room,Papermark,yes,1074.00,Data Rooms,monthly,3,6,USD,1074.00,,,https://www.papermark.com/pricing,2026-12-09
 S07,Series A with outside counsel managing the room,Plox,yes,1194.00,Data Rooms,monthly,3,6,USD,1194.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
 S07,Series A with outside counsel managing the room,Peony,yes,1350.00,Data Room,monthly,3,6,USD,1350.00,,,https://www.peony.ink/pricing,2026-12-09
@@ -279,7 +272,6 @@ S07,Series A with outside counsel managing the room,ShareFile,no,,Virtual Data R
 S07,Series A with outside counsel managing the room,ShareVault,no,,,,3,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S07,Series A with outside counsel managing the room,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,3,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
 S07,Series A with outside counsel managing the room,Virtual Vaults,no,,Basic (1-month term),monthly,3,,EUR,,,feature not stated for this plan or not included: F3_page_analytics=not_stated,https://virtualvaults.com/pricing,2026-12-09
-S08,Series B due diligence,HelpRange,yes,294.00,Pro,monthly,3,6,USD,294.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S08,Series B due diligence,Papermark,yes,1074.00,Data Rooms,monthly,3,6,USD,1074.00,,,https://www.papermark.com/pricing,2026-12-09
 S08,Series B due diligence,Plox,yes,1194.00,Data Rooms,monthly,3,6,USD,1194.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
 S08,Series B due diligence,Peony,yes,1350.00,Data Room,monthly,3,6,USD,1350.00,,,https://www.peony.ink/pricing,2026-12-09
@@ -320,7 +312,6 @@ S08,Series B due diligence,ShareVault,no,,,,3,,,,,no published price: quote_only
 S08,Series B due diligence,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,3,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
 S08,Series B due diligence,Virtual Vaults,no,,Basic (1-month term),monthly,3,,EUR,,,feature not stated for this plan or not included: F3_page_analytics=not_stated,https://virtualvaults.com/pricing,2026-12-09
 S09,Ongoing investor updates and board materials,Mage,yes,0.00,Mage Data Room,monthly,1,12,USD,0.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://magelegal.com/dataroom,2026-12-09
-S09,Ongoing investor updates and board materials,HelpRange,yes,470.00,Pro,annual,1,12,USD,470.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S09,Ongoing investor updates and board materials,Pitchwise,yes,576.00,Teams,annual,1,12,USD,576.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://www.pitchwise.se/pricing,2026-12-09
 S09,Ongoing investor updates and board materials,PandaDoc,yes,588.00,Business,annual,1,12,USD,588.00,viewers_limit_not_stated; documents_limit_not_stated,,https://support.pandadoc.com/en/articles/9715033-compare-subscription-plan-features,2026-12-09
 S09,Ongoing investor updates and board materials,Peony,yes,624.00,Data Room,annual,1,12,USD,624.00,,,https://www.peony.ink/pricing,2026-12-09
@@ -359,7 +350,6 @@ S09,Ongoing investor updates and board materials,Pitchroom,no,,Free,monthly,1,,E
 S09,Ongoing investor updates and board materials,SecureDocs,no,,3 Month Plan,monthly,1,,USD,,,"feature not stated for this plan or not included: F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S09,Ongoing investor updates and board materials,ShareVault,no,,,,1,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S09,Ongoing investor updates and board materials,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,1,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S10,Emerging VC fund raising from LPs,HelpRange,yes,441.00,Pro,monthly,2,9,USD,441.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S10,Emerging VC fund raising from LPs,Peony,yes,1248.00,Data Room,annual,2,12,USD,1248.00,,,https://www.peony.ink/pricing,2026-12-09
 S10,Emerging VC fund raising from LPs,Papermark,yes,1428.00,Data Rooms,annual,2,12,USD,1428.00,,,https://www.papermark.com/pricing,2026-12-09
 S10,Emerging VC fund raising from LPs,Plox,yes,1791.00,Data Rooms,monthly,2,9,USD,1791.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
@@ -399,7 +389,6 @@ S10,Emerging VC fund raising from LPs,ShareFile,no,,Virtual Data Room,monthly,2,
 S10,Emerging VC fund raising from LPs,ShareVault,no,,,,2,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S10,Emerging VC fund raising from LPs,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,2,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
 S10,Emerging VC fund raising from LPs,Virtual Vaults,no,,Basic (1-month term),monthly,2,,EUR,,,feature not stated for this plan or not included: F3_page_analytics=not_stated,https://virtualvaults.com/pricing,2026-12-09
-S11,Secondary share sale or tender offer,HelpRange,yes,147.00,Pro,monthly,2,3,USD,147.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S11,Secondary share sale or tender offer,Peony,yes,450.00,Data Room,monthly,2,3,USD,450.00,,,https://www.peony.ink/pricing,2026-12-09
 S11,Secondary share sale or tender offer,Papermark,yes,537.00,Data Rooms,monthly,2,3,USD,537.00,,,https://www.papermark.com/pricing,2026-12-09
 S11,Secondary share sale or tender offer,Plox,yes,597.00,Data Rooms,monthly,2,3,USD,597.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
@@ -439,7 +428,6 @@ S11,Secondary share sale or tender offer,Rounds,no,,Fast,monthly,2,,USD,,,"featu
 S11,Secondary share sale or tender offer,SecureDocs,no,,3 Month Plan,monthly,2,,USD,,,"feature not stated for this plan or not included: F5_dynamic_watermark=not_stated, F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S11,Secondary share sale or tender offer,ShareVault,no,,,,2,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S11,Secondary share sale or tender offer,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,2,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S12,Small startup sale or acqui-hire,HelpRange,yes,294.00,Pro,monthly,2,6,USD,294.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S12,Small startup sale or acqui-hire,Peony,yes,900.00,Data Room,monthly,2,6,USD,900.00,,,https://www.peony.ink/pricing,2026-12-09
 S12,Small startup sale or acqui-hire,Papermark,yes,1074.00,Data Rooms,monthly,2,6,USD,1074.00,,,https://www.papermark.com/pricing,2026-12-09
 S12,Small startup sale or acqui-hire,Plox,yes,1194.00,Data Rooms,monthly,2,6,USD,1194.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
@@ -486,7 +474,6 @@ S13,Angel or SAFE round with a handful of investors,Pitchwise,yes,24.00,Pro,mont
 S13,Angel or SAFE round with a handful of investors,Plox,yes,24.00,Pro,monthly,1,1,USD,24.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
 S13,Angel or SAFE round with a handful of investors,ONYX,yes,25.00,Scale,monthly,1,1,USD,25.00,documents_limit_not_stated,,https://onyxdataroom.com/upgrades,2026-12-09
 S13,Angel or SAFE round with a handful of investors,Peony,yes,44.00,Business,monthly,1,1,USD,44.00,,,https://www.peony.ink/pricing,2026-12-09
-S13,Angel or SAFE round with a handful of investors,HelpRange,yes,49.00,Pro,monthly,1,1,USD,49.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S13,Angel or SAFE round with a handful of investors,PandaDoc,yes,65.00,Business,monthly,1,1,USD,65.00,viewers_limit_not_stated; documents_limit_not_stated,,https://support.pandadoc.com/en/articles/9715033-compare-subscription-plan-features,2026-12-09
 S13,Angel or SAFE round with a handful of investors,Visible,yes,69.00,Base,monthly,1,1,USD,69.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://visible.vc/pricing/,2026-12-09
 S13,Angel or SAFE round with a handful of investors,Orangedox,yes,75.00,Starter,monthly,1,1,USD,75.00,storage_limit_not_stated; documents_limit_not_stated,,https://www.orangedox.com/pricing,2026-12-09
@@ -525,7 +512,6 @@ S14,Accelerator demo day: deck and one-pager sent to a large investor list,Plox,
 S14,Accelerator demo day: deck and one-pager sent to a large investor list,ONYX,yes,50.00,Scale,monthly,1,2,USD,50.00,documents_limit_not_stated,,https://onyxdataroom.com/upgrades,2026-12-09
 S14,Accelerator demo day: deck and one-pager sent to a large investor list,Pitchroom,yes,54.23,Startup,monthly,1,2,EUR,50.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://www.pitchroom.net/pricing,2026-12-09
 S14,Accelerator demo day: deck and one-pager sent to a large investor list,Peony,yes,88.00,Business,monthly,1,2,USD,88.00,,,https://www.peony.ink/pricing,2026-12-09
-S14,Accelerator demo day: deck and one-pager sent to a large investor list,HelpRange,yes,98.00,Pro,monthly,1,2,USD,98.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S14,Accelerator demo day: deck and one-pager sent to a large investor list,PandaDoc,yes,130.00,Business,monthly,1,2,USD,130.00,viewers_limit_not_stated; documents_limit_not_stated,,https://support.pandadoc.com/en/articles/9715033-compare-subscription-plan-features,2026-12-09
 S14,Accelerator demo day: deck and one-pager sent to a large investor list,Orangedox,yes,190.00,Business,monthly,1,2,USD,190.00,documents_limit_not_stated,,https://www.orangedox.com/pricing,2026-12-09
 S14,Accelerator demo day: deck and one-pager sent to a large investor list,Visible,yes,298.00,Core,monthly,1,2,USD,298.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://visible.vc/pricing/,2026-12-09
@@ -559,7 +545,6 @@ S14,Accelerator demo day: deck and one-pager sent to a large investor list,Share
 S14,Accelerator demo day: deck and one-pager sent to a large investor list,ShareVault,no,,,,1,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S14,Accelerator demo day: deck and one-pager sent to a large investor list,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,1,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
 S14,Accelerator demo day: deck and one-pager sent to a large investor list,Virtual Vaults,no,,Basic (1-month term),monthly,1,,EUR,,,feature not stated for this plan or not included: F3_page_analytics=not_stated,https://virtualvaults.com/pricing,2026-12-09
-S15,Venture debt facility: lender diligence,HelpRange,yes,147.00,Pro,monthly,2,3,USD,147.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S15,Venture debt facility: lender diligence,Peony,yes,450.00,Data Room,monthly,2,3,USD,450.00,,,https://www.peony.ink/pricing,2026-12-09
 S15,Venture debt facility: lender diligence,Papermark,yes,537.00,Data Rooms,monthly,2,3,USD,537.00,,,https://www.papermark.com/pricing,2026-12-09
 S15,Venture debt facility: lender diligence,Plox,yes,597.00,Data Rooms,monthly,2,3,USD,597.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
@@ -599,7 +584,6 @@ S15,Venture debt facility: lender diligence,Rounds,no,,Fast,monthly,2,,USD,,,"fe
 S15,Venture debt facility: lender diligence,SecureDocs,no,,3 Month Plan,monthly,2,,USD,,,"feature not stated for this plan or not included: F5_dynamic_watermark=not_stated, F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S15,Venture debt facility: lender diligence,ShareVault,no,,,,2,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S15,Venture debt facility: lender diligence,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,2,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S16,Series A room kept open through closing and the first board year,HelpRange,yes,470.00,Pro,annual,2,12,USD,470.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S16,Series A room kept open through closing and the first board year,Peony,yes,1248.00,Data Room,annual,2,12,USD,1248.00,,,https://www.peony.ink/pricing,2026-12-09
 S16,Series A room kept open through closing and the first board year,Papermark,yes,1428.00,Data Rooms,annual,2,12,USD,1428.00,,,https://www.papermark.com/pricing,2026-12-09
 S16,Series A room kept open through closing and the first board year,Plox,yes,1908.00,Data Rooms,annual,2,12,USD,1908.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
@@ -639,7 +623,6 @@ S16,Series A room kept open through closing and the first board year,ShareFile,n
 S16,Series A room kept open through closing and the first board year,ShareVault,no,,,,2,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S16,Series A room kept open through closing and the first board year,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,2,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
 S16,Series A room kept open through closing and the first board year,Virtual Vaults,no,,Basic (1-month term),monthly,2,,EUR,,,feature not stated for this plan or not included: F3_page_analytics=not_stated,https://virtualvaults.com/pricing,2026-12-09
-S17,Sale of a small business with a broker,HelpRange,yes,294.00,Pro,monthly,2,6,USD,294.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S17,Sale of a small business with a broker,Peony,yes,900.00,Data Room,monthly,2,6,USD,900.00,,,https://www.peony.ink/pricing,2026-12-09
 S17,Sale of a small business with a broker,Papermark,yes,1074.00,Data Rooms,monthly,2,6,USD,1074.00,,,https://www.papermark.com/pricing,2026-12-09
 S17,Sale of a small business with a broker,Plox,yes,1194.00,Data Rooms,monthly,2,6,USD,1194.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
@@ -679,7 +662,6 @@ S17,Sale of a small business with a broker,Rounds,no,,Fast,monthly,2,,USD,,,"fea
 S17,Sale of a small business with a broker,SecureDocs,no,,3 Month Plan,monthly,2,,USD,,,"feature not stated for this plan or not included: F5_dynamic_watermark=not_stated, F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S17,Sale of a small business with a broker,ShareVault,no,,,,2,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S17,Sale of a small business with a broker,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,2,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S18,Sell-side M&A: lower mid-market auction run by a banker,HelpRange,yes,294.00,Pro,monthly,5,6,USD,294.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S18,Sell-side M&A: lower mid-market auction run by a banker,Visible,yes,1494.00,Growth,monthly,5,6,USD,1494.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://visible.vc/pricing/,2026-12-09
 S18,Sell-side M&A: lower mid-market auction run by a banker,Plox,yes,1554.00,Data Rooms,monthly,5,6,USD,1554.00,extra_seats:2; viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
 S18,Sell-side M&A: lower mid-market auction run by a banker,Papermark,yes,1782.00,Data Rooms,monthly,5,6,USD,1782.00,extra_seats:2,,https://www.papermark.com/pricing,2026-12-09
@@ -719,7 +701,6 @@ S18,Sell-side M&A: lower mid-market auction run by a banker,Rounds,no,,Fast,mont
 S18,Sell-side M&A: lower mid-market auction run by a banker,SecureDocs,no,,3 Month Plan,monthly,5,,USD,,,"feature not stated for this plan or not included: F5_dynamic_watermark=not_stated, F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S18,Sell-side M&A: lower mid-market auction run by a banker,ShareVault,no,,,,5,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S18,Sell-side M&A: lower mid-market auction run by a banker,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,5,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S19,Buy-side diligence: buyer's room for its advisers,HelpRange,yes,147.00,Pro,monthly,3,3,USD,147.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S19,Buy-side diligence: buyer's room for its advisers,Pitchwise,yes,207.00,Teams,monthly,3,3,USD,207.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://www.pitchwise.se/pricing,2026-12-09
 S19,Buy-side diligence: buyer's room for its advisers,Papermark,yes,537.00,Data Rooms,monthly,3,3,USD,537.00,,,https://www.papermark.com/pricing,2026-12-09
 S19,Buy-side diligence: buyer's room for its advisers,PandaDoc,yes,585.00,Business,monthly,3,3,USD,585.00,viewers_limit_not_stated; documents_limit_not_stated,,https://support.pandadoc.com/en/articles/9715033-compare-subscription-plan-features,2026-12-09
@@ -759,7 +740,6 @@ S19,Buy-side diligence: buyer's room for its advisers,Rounds,no,,Ultrafast,month
 S19,Buy-side diligence: buyer's room for its advisers,SecureDocs,no,,3 Month Plan,monthly,3,,USD,,,"feature not stated for this plan or not included: F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S19,Buy-side diligence: buyer's room for its advisers,ShareVault,no,,,,3,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S19,Buy-side diligence: buyer's room for its advisers,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,3,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S20,Mid-market sale with several bidder groups and a long close,HelpRange,yes,441.00,Pro,monthly,8,9,USD,441.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S20,Mid-market sale with several bidder groups and a long close,Visible,yes,2241.00,Growth,monthly,8,9,USD,2241.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://visible.vc/pricing/,2026-12-09
 S20,Mid-market sale with several bidder groups and a long close,Plox,yes,3141.00,Data Rooms,monthly,8,9,USD,3141.00,extra_seats:5; viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
 S20,Mid-market sale with several bidder groups and a long close,Papermark,yes,3768.00,Data Rooms,annual,8,12,USD,3768.00,extra_seats:5,,https://www.papermark.com/pricing,2026-12-09
@@ -799,7 +779,6 @@ S20,Mid-market sale with several bidder groups and a long close,Rounds,no,,Fast,
 S20,Mid-market sale with several bidder groups and a long close,SecureDocs,no,,3 Month Plan,monthly,8,,USD,,,"feature not stated for this plan or not included: F5_dynamic_watermark=not_stated, F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S20,Mid-market sale with several bidder groups and a long close,ShareVault,no,,,,8,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S20,Mid-market sale with several bidder groups and a long close,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,8,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S21,Private equity fund raise: LP data room,HelpRange,yes,470.00,Pro,annual,3,12,USD,470.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S21,Private equity fund raise: LP data room,Papermark,yes,1428.00,Data Rooms,annual,3,12,USD,1428.00,,,https://www.papermark.com/pricing,2026-12-09
 S21,Private equity fund raise: LP data room,Peony,yes,1872.00,Data Room,annual,3,12,USD,1872.00,,,https://www.peony.ink/pricing,2026-12-09
 S21,Private equity fund raise: LP data room,Plox,yes,1908.00,Data Rooms,annual,3,12,USD,1908.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
@@ -839,7 +818,6 @@ S21,Private equity fund raise: LP data room,ShareFile,no,,Virtual Data Room,mont
 S21,Private equity fund raise: LP data room,ShareVault,no,,,,3,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S21,Private equity fund raise: LP data room,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,3,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
 S21,Private equity fund raise: LP data room,Virtual Vaults,no,,Basic (1-month term),monthly,3,,EUR,,,feature not stated for this plan or not included: F3_page_analytics=not_stated,https://virtualvaults.com/pricing,2026-12-09
-S22,Quarterly LP reporting portal kept open all year,HelpRange,yes,470.00,Pro,annual,2,12,USD,470.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S22,Quarterly LP reporting portal kept open all year,Pitchwise,yes,576.00,Teams,annual,2,12,USD,576.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://www.pitchwise.se/pricing,2026-12-09
 S22,Quarterly LP reporting portal kept open all year,PandaDoc,yes,1176.00,Business,annual,2,12,USD,1176.00,viewers_limit_not_stated; documents_limit_not_stated,,https://support.pandadoc.com/en/articles/9715033-compare-subscription-plan-features,2026-12-09
 S22,Quarterly LP reporting portal kept open all year,Peony,yes,1248.00,Data Room,annual,2,12,USD,1248.00,,,https://www.peony.ink/pricing,2026-12-09
@@ -879,7 +857,6 @@ S22,Quarterly LP reporting portal kept open all year,Rounds,no,,Ultrafast,monthl
 S22,Quarterly LP reporting portal kept open all year,SecureDocs,no,,3 Month Plan,monthly,2,,USD,,,"feature not stated for this plan or not included: F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S22,Quarterly LP reporting portal kept open all year,ShareVault,no,,,,2,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S22,Quarterly LP reporting portal kept open all year,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,2,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S23,Sale of a single commercial property,HelpRange,yes,196.00,Pro,monthly,2,4,USD,196.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S23,Sale of a single commercial property,Peony,yes,600.00,Data Room,monthly,2,4,USD,600.00,,,https://www.peony.ink/pricing,2026-12-09
 S23,Sale of a single commercial property,Papermark,yes,716.00,Data Rooms,monthly,2,4,USD,716.00,,,https://www.papermark.com/pricing,2026-12-09
 S23,Sale of a single commercial property,Plox,yes,796.00,Data Rooms,monthly,2,4,USD,796.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
@@ -919,7 +896,6 @@ S23,Sale of a single commercial property,Rounds,no,,Fast,monthly,2,,USD,,,"featu
 S23,Sale of a single commercial property,SecureDocs,no,,3 Month Plan,monthly,2,,USD,,,"feature not stated for this plan or not included: F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S23,Sale of a single commercial property,ShareVault,no,,,,2,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S23,Sale of a single commercial property,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,2,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S24,Commercial property portfolio sale,HelpRange,yes,294.00,Pro,monthly,4,6,USD,294.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S24,Commercial property portfolio sale,Plox,yes,1374.00,Data Rooms,monthly,4,6,USD,1374.00,extra_seats:1; viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
 S24,Commercial property portfolio sale,Papermark,yes,1428.00,Data Rooms,monthly,4,6,USD,1428.00,extra_seats:1,,https://www.papermark.com/pricing,2026-12-09
 S24,Commercial property portfolio sale,Visible,yes,1494.00,Growth,monthly,4,6,USD,1494.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://visible.vc/pricing/,2026-12-09
@@ -959,7 +935,6 @@ S24,Commercial property portfolio sale,Rounds,no,,Fast,monthly,4,,USD,,,"feature
 S24,Commercial property portfolio sale,SecureDocs,no,,3 Month Plan,monthly,4,,USD,,,"feature not stated for this plan or not included: F5_dynamic_watermark=not_stated, F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S24,Commercial property portfolio sale,ShareVault,no,,,,4,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S24,Commercial property portfolio sale,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,4,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S25,Property refinancing: lender diligence on one asset,HelpRange,yes,147.00,Pro,monthly,2,3,USD,147.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S25,Property refinancing: lender diligence on one asset,Pitchwise,yes,207.00,Teams,monthly,2,3,USD,207.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://www.pitchwise.se/pricing,2026-12-09
 S25,Property refinancing: lender diligence on one asset,PandaDoc,yes,390.00,Business,monthly,2,3,USD,390.00,viewers_limit_not_stated; documents_limit_not_stated,,https://support.pandadoc.com/en/articles/9715033-compare-subscription-plan-features,2026-12-09
 S25,Property refinancing: lender diligence on one asset,Peony,yes,450.00,Data Room,monthly,2,3,USD,450.00,,,https://www.peony.ink/pricing,2026-12-09
@@ -999,7 +974,6 @@ S25,Property refinancing: lender diligence on one asset,Rounds,no,,Ultrafast,mon
 S25,Property refinancing: lender diligence on one asset,SecureDocs,no,,3 Month Plan,monthly,2,,USD,,,"feature not stated for this plan or not included: F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S25,Property refinancing: lender diligence on one asset,ShareVault,no,,,,2,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S25,Property refinancing: lender diligence on one asset,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,2,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S26,Syndicated or club loan: borrower room for lenders,HelpRange,yes,196.00,Pro,monthly,3,4,USD,196.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S26,Syndicated or club loan: borrower room for lenders,Papermark,yes,716.00,Data Rooms,monthly,3,4,USD,716.00,,,https://www.papermark.com/pricing,2026-12-09
 S26,Syndicated or club loan: borrower room for lenders,Plox,yes,796.00,Data Rooms,monthly,3,4,USD,796.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
 S26,Syndicated or club loan: borrower room for lenders,Peony,yes,900.00,Data Room,monthly,3,4,USD,900.00,,,https://www.peony.ink/pricing,2026-12-09
@@ -1039,7 +1013,6 @@ S26,Syndicated or club loan: borrower room for lenders,Rounds,no,,Fast,monthly,3
 S26,Syndicated or club loan: borrower room for lenders,SecureDocs,no,,3 Month Plan,monthly,3,,USD,,,"feature not stated for this plan or not included: F5_dynamic_watermark=not_stated, F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S26,Syndicated or club loan: borrower room for lenders,ShareVault,no,,,,3,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S26,Syndicated or club loan: borrower room for lenders,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,3,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S27,Restructuring or distressed sale,HelpRange,yes,294.00,Pro,monthly,4,6,USD,294.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S27,Restructuring or distressed sale,Plox,yes,1374.00,Data Rooms,monthly,4,6,USD,1374.00,extra_seats:1; viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
 S27,Restructuring or distressed sale,Papermark,yes,1428.00,Data Rooms,monthly,4,6,USD,1428.00,extra_seats:1,,https://www.papermark.com/pricing,2026-12-09
 S27,Restructuring or distressed sale,Visible,yes,1494.00,Growth,monthly,4,6,USD,1494.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://visible.vc/pricing/,2026-12-09
@@ -1079,7 +1052,6 @@ S27,Restructuring or distressed sale,Rounds,no,,Fast,monthly,4,,USD,,,"feature n
 S27,Restructuring or distressed sale,SecureDocs,no,,3 Month Plan,monthly,4,,USD,,,"feature not stated for this plan or not included: F5_dynamic_watermark=not_stated, F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S27,Restructuring or distressed sale,ShareVault,no,,,,4,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S27,Restructuring or distressed sale,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,4,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S28,Biotech out-licensing: partnering room for several evaluators,HelpRange,yes,441.00,Pro,monthly,2,9,USD,441.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S28,Biotech out-licensing: partnering room for several evaluators,Peony,yes,1248.00,Data Room,annual,2,12,USD,1248.00,,,https://www.peony.ink/pricing,2026-12-09
 S28,Biotech out-licensing: partnering room for several evaluators,Papermark,yes,1428.00,Data Rooms,annual,2,12,USD,1428.00,,,https://www.papermark.com/pricing,2026-12-09
 S28,Biotech out-licensing: partnering room for several evaluators,Plox,yes,1791.00,Data Rooms,monthly,2,9,USD,1791.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
@@ -1120,7 +1092,6 @@ S28,Biotech out-licensing: partnering room for several evaluators,ShareVault,no,
 S28,Biotech out-licensing: partnering room for several evaluators,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,2,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
 S28,Biotech out-licensing: partnering room for several evaluators,Virtual Vaults,no,,Basic (1-month term),monthly,2,,EUR,,,feature not stated for this plan or not included: F3_page_analytics=not_stated,https://virtualvaults.com/pricing,2026-12-09
 S29,Technology or IP licence to a single counterparty,Mage,yes,0.00,Mage Data Room,monthly,1,3,USD,0.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://magelegal.com/dataroom,2026-12-09
-S29,Technology or IP licence to a single counterparty,HelpRange,yes,147.00,Pro,monthly,1,3,USD,147.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S29,Technology or IP licence to a single counterparty,Peony,yes,225.00,Data Room,monthly,1,3,USD,225.00,,,https://www.peony.ink/pricing,2026-12-09
 S29,Technology or IP licence to a single counterparty,Papermark,yes,537.00,Data Rooms,monthly,1,3,USD,537.00,,,https://www.papermark.com/pricing,2026-12-09
 S29,Technology or IP licence to a single counterparty,Orangedox,yes,585.00,Teams,monthly,1,3,USD,585.00,storage_limit_not_stated; documents_limit_not_stated,,https://www.orangedox.com/pricing,2026-12-09
@@ -1159,7 +1130,6 @@ S29,Technology or IP licence to a single counterparty,Rounds,no,,Fast,monthly,1,
 S29,Technology or IP licence to a single counterparty,SecureDocs,no,,3 Month Plan,monthly,1,,USD,,,"feature not stated for this plan or not included: F5_dynamic_watermark=not_stated, F6_revoke_expire=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S29,Technology or IP licence to a single counterparty,ShareVault,no,,,,1,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S29,Technology or IP licence to a single counterparty,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,1,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S30,Audit or regulatory request: documents for an outside auditor,HelpRange,yes,147.00,Pro,monthly,2,3,USD,147.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S30,Audit or regulatory request: documents for an outside auditor,Pitchwise,yes,207.00,Teams,monthly,2,3,USD,207.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://www.pitchwise.se/pricing,2026-12-09
 S30,Audit or regulatory request: documents for an outside auditor,PandaDoc,yes,390.00,Business,monthly,2,3,USD,390.00,viewers_limit_not_stated; documents_limit_not_stated,,https://support.pandadoc.com/en/articles/9715033-compare-subscription-plan-features,2026-12-09
 S30,Audit or regulatory request: documents for an outside auditor,Peony,yes,450.00,Data Room,monthly,2,3,USD,450.00,,,https://www.peony.ink/pricing,2026-12-09
@@ -1199,7 +1169,6 @@ S30,Audit or regulatory request: documents for an outside auditor,Rounds,no,,Ult
 S30,Audit or regulatory request: documents for an outside auditor,SecureDocs,no,,3 Month Plan,monthly,2,,USD,,,"feature not stated for this plan or not included: F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S30,Audit or regulatory request: documents for an outside auditor,ShareVault,no,,,,2,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S30,Audit or regulatory request: documents for an outside auditor,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,2,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S31,Law firm matter room shared with client and co-counsel,HelpRange,yes,470.00,Pro,annual,3,12,USD,470.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S31,Law firm matter room shared with client and co-counsel,Pitchwise,yes,576.00,Teams,annual,3,12,USD,576.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://www.pitchwise.se/pricing,2026-12-09
 S31,Law firm matter room shared with client and co-counsel,Papermark,yes,1428.00,Data Rooms,annual,3,12,USD,1428.00,,,https://www.papermark.com/pricing,2026-12-09
 S31,Law firm matter room shared with client and co-counsel,Peony,yes,1872.00,Data Room,annual,3,12,USD,1872.00,,,https://www.peony.ink/pricing,2026-12-09
@@ -1239,7 +1208,6 @@ S31,Law firm matter room shared with client and co-counsel,Rounds,no,,Fast,month
 S31,Law firm matter room shared with client and co-counsel,SecureDocs,no,,3 Month Plan,monthly,3,,USD,,,"feature not stated for this plan or not included: F5_dynamic_watermark=not_stated, F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S31,Law firm matter room shared with client and co-counsel,ShareVault,no,,,,3,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S31,Law firm matter room shared with client and co-counsel,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,3,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S32,Board portal: board packs for directors for a year,HelpRange,yes,470.00,Pro,annual,2,12,USD,470.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S32,Board portal: board packs for directors for a year,Pitchwise,yes,576.00,Teams,annual,2,12,USD,576.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://www.pitchwise.se/pricing,2026-12-09
 S32,Board portal: board packs for directors for a year,PandaDoc,yes,1176.00,Business,annual,2,12,USD,1176.00,viewers_limit_not_stated; documents_limit_not_stated,,https://support.pandadoc.com/en/articles/9715033-compare-subscription-plan-features,2026-12-09
 S32,Board portal: board packs for directors for a year,Peony,yes,1248.00,Data Room,annual,2,12,USD,1248.00,,,https://www.peony.ink/pricing,2026-12-09
@@ -1279,7 +1247,6 @@ S32,Board portal: board packs for directors for a year,Rounds,no,,Ultrafast,mont
 S32,Board portal: board packs for directors for a year,SecureDocs,no,,3 Month Plan,monthly,2,,USD,,,"feature not stated for this plan or not included: F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S32,Board portal: board packs for directors for a year,ShareVault,no,,,,2,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S32,Board portal: board packs for directors for a year,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,2,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S33,SPV raise: one deal offered to a syndicate of investors,HelpRange,yes,98.00,Pro,monthly,1,2,USD,98.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S33,SPV raise: one deal offered to a syndicate of investors,Peony,yes,150.00,Data Room,monthly,1,2,USD,150.00,,,https://www.peony.ink/pricing,2026-12-09
 S33,SPV raise: one deal offered to a syndicate of investors,Papermark,yes,358.00,Data Rooms,monthly,1,2,USD,358.00,,,https://www.papermark.com/pricing,2026-12-09
 S33,SPV raise: one deal offered to a syndicate of investors,Plox,yes,398.00,Data Rooms,monthly,1,2,USD,398.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
@@ -1319,7 +1286,6 @@ S33,SPV raise: one deal offered to a syndicate of investors,ShareFile,no,,Virtua
 S33,SPV raise: one deal offered to a syndicate of investors,ShareVault,no,,,,1,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S33,SPV raise: one deal offered to a syndicate of investors,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,1,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
 S33,SPV raise: one deal offered to a syndicate of investors,Virtual Vaults,no,,Basic (1-month term),monthly,1,,EUR,,,feature not stated for this plan or not included: F3_page_analytics=not_stated,https://virtualvaults.com/pricing,2026-12-09
-S34,Continuation fund: GP-led secondary with existing LPs and new buyers,HelpRange,yes,294.00,Pro,monthly,4,6,USD,294.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S34,Continuation fund: GP-led secondary with existing LPs and new buyers,Plox,yes,1374.00,Data Rooms,monthly,4,6,USD,1374.00,extra_seats:1; viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
 S34,Continuation fund: GP-led secondary with existing LPs and new buyers,Papermark,yes,1428.00,Data Rooms,monthly,4,6,USD,1428.00,extra_seats:1,,https://www.papermark.com/pricing,2026-12-09
 S34,Continuation fund: GP-led secondary with existing LPs and new buyers,Visible,yes,1494.00,Growth,monthly,4,6,USD,1494.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://visible.vc/pricing/,2026-12-09
@@ -1359,7 +1325,6 @@ S34,Continuation fund: GP-led secondary with existing LPs and new buyers,Rounds,
 S34,Continuation fund: GP-led secondary with existing LPs and new buyers,SecureDocs,no,,3 Month Plan,monthly,4,,USD,,,"feature not stated for this plan or not included: F5_dynamic_watermark=not_stated, F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S34,Continuation fund: GP-led secondary with existing LPs and new buyers,ShareVault,no,,,,4,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S34,Continuation fund: GP-led secondary with existing LPs and new buyers,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,4,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S35,Carve-out: sale of a business unit by its parent company,HelpRange,yes,470.00,Pro,annual,6,12,USD,470.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S35,Carve-out: sale of a business unit by its parent company,Visible,yes,2388.00,Growth,annual,6,12,USD,2388.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://visible.vc/pricing/,2026-12-09
 S35,Carve-out: sale of a business unit by its parent company,Papermark,yes,2832.00,Data Rooms,annual,6,12,USD,2832.00,extra_seats:3,,https://www.papermark.com/pricing,2026-12-09
 S35,Carve-out: sale of a business unit by its parent company,Plox,yes,2988.00,Data Rooms,annual,6,12,USD,2988.00,extra_seats:3; viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09
@@ -1399,7 +1364,6 @@ S35,Carve-out: sale of a business unit by its parent company,Rounds,no,,Fast,mon
 S35,Carve-out: sale of a business unit by its parent company,SecureDocs,no,,3 Month Plan,monthly,6,,USD,,,"feature not stated for this plan or not included: F5_dynamic_watermark=not_stated, F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S35,Carve-out: sale of a business unit by its parent company,ShareVault,no,,,,6,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S35,Carve-out: sale of a business unit by its parent company,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,6,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S36,Construction loan: lender diligence and draw documents through the build,HelpRange,yes,882.00,Pro,monthly,2,18,USD,882.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S36,Construction loan: lender diligence and draw documents through the build,Pitchwise,yes,1152.00,Teams,annual,2,24,USD,1152.00,storage_limit_not_stated; viewers_limit_not_stated; documents_limit_not_stated,,https://www.pitchwise.se/pricing,2026-12-09
 S36,Construction loan: lender diligence and draw documents through the build,PandaDoc,yes,2340.00,Business,monthly,2,18,USD,2340.00,viewers_limit_not_stated; documents_limit_not_stated,,https://support.pandadoc.com/en/articles/9715033-compare-subscription-plan-features,2026-12-09
 S36,Construction loan: lender diligence and draw documents through the build,Peony,yes,2496.00,Data Room,annual,2,24,USD,2496.00,,,https://www.peony.ink/pricing,2026-12-09
@@ -1439,7 +1403,6 @@ S36,Construction loan: lender diligence and draw documents through the build,Rou
 S36,Construction loan: lender diligence and draw documents through the build,SecureDocs,no,,3 Month Plan,monthly,2,,USD,,,"feature not stated for this plan or not included: F6_revoke_expire=not_stated, F7_folder_permissions=not_stated",https://www.onit.com/products/clm/securedocs/,2026-12-09
 S36,Construction loan: lender diligence and draw documents through the build,ShareVault,no,,,,2,,,,,no published price: quote_only,https://sharevault.com/pricing/,2026-12-09
 S36,Construction loan: lender diligence and draw documents through the build,SmartRoom,no,,"Special VDR pricing, per transaction",one_time,2,,USD,,,no published price for this plan,https://smartroom.com/see-if-you-qualify-for-special-vdr-pricing/,2026-12-09
-S37,Real estate syndication: sponsor raising equity from 200 passive investors,HelpRange,yes,196.00,Pro,monthly,2,4,USD,196.00,storage_limit_not_stated,,https://www.helprange.com/pricing,2026-12-09
 S37,Real estate syndication: sponsor raising equity from 200 passive investors,Peony,yes,600.00,Data Room,monthly,2,4,USD,600.00,,,https://www.peony.ink/pricing,2026-12-09
 S37,Real estate syndication: sponsor raising equity from 200 passive investors,Papermark,yes,716.00,Data Rooms,monthly,2,4,USD,716.00,,,https://www.papermark.com/pricing,2026-12-09
 S37,Real estate syndication: sponsor raising equity from 200 passive investors,Plox,yes,796.00,Data Rooms,monthly,2,4,USD,796.00,viewers_limit_not_stated; documents_limit_not_stated,,https://www.tryplox.com/pricing,2026-12-09

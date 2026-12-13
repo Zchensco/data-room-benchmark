@@ -1,0 +1,325 @@
+{
+ "read_date": "2026-12-14",
+ "products": {
+  "Ansarada": {
+   "id": "ansarada",
+   "type": "company",
+   "provider": "Ansarada Pty Limited (ACN 131 899 397)",
+   "url": "https://www.ansarada.com/legal-policies/terms-conditions",
+   "read_date": "2026-12-14",
+   "quote": "by Ansarada Pty Limited (ACN 131 899 397)"
+  },
+  "Brainloop": {
+   "id": "brainloop",
+   "type": "company",
+   "provider": "Brainloop GmbH",
+   "url": "https://brainloop.com/en-gb/legal-notice/",
+   "read_date": "2026-12-14",
+   "quote": "Responsible for this website is the Brainloop GmbH."
+  },
+  "CapLinked": {
+   "id": "caplinked",
+   "type": "company",
+   "provider": "CapLinked, Inc.",
+   "url": "https://www.caplinked.com/terms-of-use/",
+   "read_date": "2026-12-14",
+   "quote": "the website and online service of CapLinked, Inc."
+  },
+  "Carta": {
+   "id": "carta",
+   "type": "not_read",
+   "provider": "",
+   "url": "https://carta.com/legal/terms-of-service/",
+   "read_date": "2026-12-14",
+   "note": "The legal pages answered HTTP 403 to the reader on the read date."
+  },
+  "Clinked": {
+   "id": "clinked",
+   "type": "company",
+   "provider": "Rabbitsoft Ltd, trading as Clinked",
+   "url": "https://www.clinked.com/clinked-terms-of-service",
+   "read_date": "2026-12-14",
+   "quote": "Rabbitsoft Ltd, trading as Clinked"
+  },
+  "Datasite": {
+   "id": "datasite",
+   "type": "company",
+   "provider": "Datasite LLC",
+   "url": "https://www.datasite.com/en/legal/privacy-notice",
+   "read_date": "2026-12-14",
+   "quote": "is operated by Datasite LLC"
+  },
+  "DealRoom": {
+   "id": "dealroom",
+   "type": "company",
+   "provider": "DealRoom Technologies, Inc.",
+   "url": "https://dealroom.net/product/terms",
+   "read_date": "2026-12-14",
+   "quote": "DealRoom Technologies, Inc."
+  },
+  "DFIN": {
+   "id": "dfin-venue",
+   "type": "company",
+   "provider": "Donnelley Financial LLC",
+   "url": "https://www.dfinsolutions.com/terms-of-use",
+   "read_date": "2026-12-14",
+   "quote": "Donnelley Financial LLC"
+  },
+  "Digify": {
+   "id": "digify",
+   "type": "company",
+   "provider": "Digify, Inc. (US customers), Digify Pte Ltd (all others)",
+   "url": "https://digify.com/terms.html",
+   "read_date": "2026-12-14",
+   "quote": "you are entering into this contract with Digify Pte Ltd, a company registered in Singapore."
+  },
+  "Diligent": {
+   "id": "diligent",
+   "type": "company",
+   "provider": "Diligent Corporation",
+   "url": "https://www.diligent.com/legal/terms-of-use",
+   "read_date": "2026-12-14",
+   "quote": "they are a binding agreement between you and Diligent Corporation"
+  },
+  "Dillien": {
+   "id": "dillien",
+   "type": "company",
+   "provider": "Dillien AS",
+   "url": "https://dillien.com/user-terms",
+   "read_date": "2026-12-14",
+   "quote": "provided by Dillien AS, a limited liability company registered in Norway"
+  },
+  "DocSend": {
+   "id": "docsend",
+   "type": "not_read",
+   "provider": "",
+   "url": "https://www.docsend.com/terms-of-service/",
+   "read_date": "2026-12-14",
+   "note": "The legal pages answered HTTP 403 to the reader on the read date."
+  },
+  "Drooms": {
+   "id": "drooms",
+   "type": "company",
+   "provider": "Drooms GmbH and Drooms AG",
+   "url": "https://drooms.com/imprint/",
+   "read_date": "2026-12-14",
+   "quote": "is a joint website of Drooms GmbH and Drooms AG."
+  },
+  "EthosData": {
+   "id": "ethosdata",
+   "type": "company",
+   "provider": "EthosData Limited",
+   "url": "https://www.ethosdata.com/terms-and-conditions/",
+   "read_date": "2026-12-14",
+   "quote": "EthosData Limited with company registration number: 06343947"
+  },
+  "Firmex": {
+   "id": "firmex",
+   "type": "company",
+   "provider": "Firmex Inc.",
+   "url": "https://www.firmex.com/legal-policies/",
+   "read_date": "2026-12-14",
+   "quote": "is operated by Firmex Inc."
+  },
+  "FirmRoom": {
+   "id": "firmroom",
+   "type": "company",
+   "provider": "DealRoom Inc.",
+   "url": "https://firmroom.com/terms",
+   "read_date": "2026-12-14",
+   "quote": "DealRoom Inc."
+  },
+  "FORDATA": {
+   "id": "fordata",
+   "type": "company",
+   "provider": "FORDATA sp.z o.o",
+   "url": "https://fordatagroup.com/privacy-policy/",
+   "read_date": "2026-12-14",
+   "quote": "The administrator of personal data is: FORDATA sp.z o.o"
+  },
+  "HelpRange": {
+   "id": "helprange",
+   "type": "individual",
+   "provider": "a sole proprietorship; the person is named on the vendor's company page",
+   "url": "https://www.helprange.com/company",
+   "read_date": "2026-12-14",
+   "quote": "HelpRange is not a separate limited company: the sole proprietorship below is the contracting party."
+  },
+  "iDeals": {
+   "id": "ideals",
+   "type": "company",
+   "provider": "an entity from the Ideals Group of companies",
+   "url": "https://www.idealsvdr.com/terms-and-conditions-of-services/",
+   "read_date": "2026-12-14",
+   "quote": "by an entity from the Ideals Group of companies"
+  },
+  "Imprima": {
+   "id": "imprima",
+   "type": "company",
+   "provider": "Imprima (Nederland) B.V.",
+   "url": "https://www.imprima.com/privacy-notice",
+   "read_date": "2026-12-14",
+   "quote": "Imprima (Nederland) B.V., De Boelelaan 7, 1083 HJ Amsterdam, Netherlands, is the principal controller"
+  },
+  "Intralinks": {
+   "id": "intralinks",
+   "type": "not_read",
+   "provider": "",
+   "url": "https://www.intralinks.com/terms-of-use",
+   "read_date": "2026-12-14",
+   "note": "a statement was recorded but its quote could not be verified against the saved page"
+  },
+  "Locklizard": {
+   "id": "locklizard",
+   "type": "company",
+   "provider": "Locklizard Limited",
+   "url": "https://www.locklizard.com/contact/",
+   "read_date": "2026-12-14",
+   "quote": "Locklizard Limited, 20-22 Wenlock Road"
+  },
+  "Mage": {
+   "id": "mage",
+   "type": "company",
+   "provider": "Entori, Inc. doing business as Mage Legal",
+   "url": "https://magelegal.com/terms",
+   "read_date": "2026-12-14",
+   "quote": "Entori, Inc. doing business as Mage Legal"
+  },
+  "Onehub": {
+   "id": "onehub",
+   "type": "company",
+   "provider": "Onehub Inc., a Delaware corporation",
+   "url": "https://www.onehub.com/privacy-policy",
+   "read_date": "2026-12-14",
+   "quote": "Onehub Inc., a Delaware corporation"
+  },
+  "ONLYOFFICE": {
+   "id": "onlyoffice",
+   "type": "company",
+   "provider": "Ascensio System SIA",
+   "url": "https://www.onlyoffice.com/legalterms",
+   "read_date": "2026-12-14",
+   "quote": "a legal agreement between you and Ascensio System SIA"
+  },
+  "ONYX": {
+   "id": "onyx",
+   "type": "not_named",
+   "provider": "",
+   "url": "https://onyxdataroom.com/terms",
+   "read_date": "2026-12-14",
+   "quote": "the laws of the jurisdiction in which ONYX operates"
+  },
+  "Orangedox": {
+   "id": "orangedox",
+   "type": "company",
+   "provider": "Orangedox Media Inc",
+   "url": "https://www.orangedox.com/terms/service",
+   "read_date": "2026-12-14",
+   "quote": "an Orangedox Media Inc company"
+  },
+  "PandaDoc": {
+   "id": "pandadoc",
+   "type": "not_read",
+   "provider": "",
+   "url": "https://www.pandadoc.com/privacy-notice/",
+   "read_date": "2026-12-14",
+   "note": "a statement was recorded but its quote could not be verified against the saved page"
+  },
+  "Papermark": {
+   "id": "papermark",
+   "type": "not_named",
+   "provider": "",
+   "url": "https://www.papermark.com/terms",
+   "read_date": "2026-12-14",
+   "quote": "constitute an agreement between Papermark"
+  },
+  "Peony": {
+   "id": "peony",
+   "type": "company",
+   "provider": "Peony (US) Inc.",
+   "url": "https://www.peony.ink/privacy",
+   "read_date": "2026-12-14",
+   "quote": "This Privacy Policy describes how Peony (US) Inc."
+  },
+  "Pitchroom": {
+   "id": "pitchroom",
+   "type": "company",
+   "provider": "Pitchroom ApS",
+   "url": "https://www.pitchroom.net/terms",
+   "read_date": "2026-12-14",
+   "quote": "provided by Pitchroom ApS"
+  },
+  "Pitchwise": {
+   "id": "pitchwise",
+   "type": "company",
+   "provider": "Bantaba AB",
+   "url": "https://www.pitchwise.se/terms",
+   "read_date": "2026-12-14",
+   "quote": "developed and operated by Bantaba AB, a Swedish limited liability company"
+  },
+  "Plox": {
+   "id": "plox",
+   "type": "company",
+   "provider": "Respawn Technologies Private Limited",
+   "url": "https://www.tryplox.com/terms-and-conditions",
+   "read_date": "2026-12-14",
+   "quote": "Respawn Technologies Private Limited"
+  },
+  "Rounds": {
+   "id": "rounds",
+   "type": "company",
+   "provider": "HUBSAAS Limited, Hong Kong, trading as Resilience",
+   "url": "https://rounds.vc/terms",
+   "read_date": "2026-12-14",
+   "quote": "These terms are an agreement with HUBSAAS Limited, Hong Kong, trading as Resilience"
+  },
+  "SecureDocs": {
+   "id": "securedocs",
+   "type": "company",
+   "provider": "Onit, Inc.",
+   "url": "https://www.onit.com/privacy-cookies/",
+   "read_date": "2026-12-14",
+   "quote": "Onit, Inc., doing business as Onit, BusyLamp, SecureDocs"
+  },
+  "ShareFile": {
+   "id": "sharefile",
+   "type": "company",
+   "provider": "Progress Software Corporation",
+   "url": "https://www.sharefile.com/",
+   "read_date": "2026-12-14",
+   "quote": "Progress Software Corporation and/or its subsidiaries or affiliates"
+  },
+  "ShareVault": {
+   "id": "sharevault",
+   "type": "not_read",
+   "provider": "",
+   "url": "https://sharevault.com/privacy-policy",
+   "read_date": "2026-12-14",
+   "note": "a statement was recorded but its quote could not be verified against the saved page"
+  },
+  "SmartRoom": {
+   "id": "smartroom",
+   "type": "company",
+   "provider": "SmartCloud, LLC, d/b/a SmartRoom",
+   "url": "https://smartroom.com/site-access-agreement/",
+   "read_date": "2026-12-14",
+   "quote": "SmartCloud, LLC, a Delaware Limited Liability Company d/b/a SmartRoom"
+  },
+  "Virtual Vaults": {
+   "id": "virtual-vaults",
+   "type": "company",
+   "provider": "Virtual Vaults Nederland B.V.",
+   "url": "https://www.virtualvaults.com/terms/terms-of-use",
+   "read_date": "2026-12-14",
+   "quote": "Virtual Vaults is Virtual Vaults Nederland B.V."
+  },
+  "Visible": {
+   "id": "visible",
+   "type": "company",
+   "provider": "Visible.vc, Inc.",
+   "url": "https://visible.vc/terms/",
+   "read_date": "2026-12-14",
+   "quote": "operated by Visible.vc, Inc."
+  }
+ }
+}
